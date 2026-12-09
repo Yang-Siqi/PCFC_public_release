@@ -1,0 +1,342 @@
+{
+ "_about": "Fields of the build report of the published Figure 5 v14 (authors' run, 2026-11-19) that figures/_lib/clinical/plot_figure5_v17.py compares with: page size, the forest-plot rows of B, the row labels, and for C-E n, the source statistics and the sha256 fingerprint of each plotted point set (no participant values). File paths of the authors' machine were left out.",
+ "figure": "Figure 5 (main) v14: v13b (black points, magenta fits and bands in C-E, scatter glyph in A, B key inside the plot, row 2 up 5.2 mm) without zero lines in C-E, rho with significance stars and a star key, x labels without '(points)'",
+ "page_mm": [
+  178.0,
+  129.3
+ ],
+ "rho_lim": 0.35,
+ "scatter_y_range": [
+  -2.5,
+  5.5
+ ],
+ "rows": [
+  {
+   "task_id": "ASD_FIQ",
+   "label": "FIQ",
+   "n": 564,
+   "y_row": 0.0,
+   "y_mm": 8.3
+  },
+  {
+   "task_id": "ASD_VIQ",
+   "label": "VIQ",
+   "n": 503,
+   "y_row": 1.0,
+   "y_mm": 12.899999999999999
+  },
+  {
+   "task_id": "ASD_PIQ",
+   "label": "PIQ",
+   "n": 513,
+   "y_row": 2.0,
+   "y_mm": 17.5
+  },
+  {
+   "task_id": "ASD_ADOS_TOTAL",
+   "label": "Total",
+   "n": 368,
+   "y_row": 3.4347826086956523,
+   "y_mm": 24.099999999999998
+  },
+  {
+   "task_id": "ASD_ADOS_COMM",
+   "label": "Communication",
+   "n": 347,
+   "y_row": 4.434782608695652,
+   "y_mm": 28.7
+  },
+  {
+   "task_id": "ASD_ADOS_SOCIAL",
+   "label": "Social",
+   "n": 348,
+   "y_row": 5.434782608695652,
+   "y_mm": 33.3
+  },
+  {
+   "task_id": "ASD_ADOS_STEREO_BEHAV",
+   "label": "Stereotyped",
+   "n": 312,
+   "y_row": 6.434782608695652,
+   "y_mm": 37.9
+  },
+  {
+   "task_id": "ASD_ADOS_GOTHAM_SOCAFFECT",
+   "label": "Gotham SA",
+   "n": 361,
+   "y_row": 7.434782608695652,
+   "y_mm": 42.5
+  },
+  {
+   "task_id": "ASD_ADOS_GOTHAM_RRB",
+   "label": "Gotham RRB",
+   "n": 364,
+   "y_row": 8.434782608695652,
+   "y_mm": 47.099999999999994
+  },
+  {
+   "task_id": "ASD_ADOS_GOTHAM_TOTAL",
+   "label": "Gotham total",
+   "n": 367,
+   "y_row": 9.434782608695652,
+   "y_mm": 51.699999999999996
+  },
+  {
+   "task_id": "ASD_ADOS_GOTHAM_SEVERITY",
+   "label": "CSS",
+   "n": 367,
+   "y_row": 10.434782608695652,
+   "y_mm": 56.3
+  }
+ ],
+ "blocks": [
+  {
+   "panel": "B",
+   "tag": "a_qmax",
+   "box_mm": [
+    116.0,
+    6.0,
+    60.0,
+    52.599999999999994
+   ],
+   "xlim": [
+    -0.35,
+    0.35
+   ],
+   "xticks": [
+    -0.3,
+    -0.2,
+    -0.1,
+    0.0,
+    0.1,
+    0.2,
+    0.3
+   ],
+   "marker": "^",
+   "marker_pt": 4.2,
+   "fill_rule": "filled = permutation P < 0.05 (uncorrected; stated in the legend, the key prints 'P < 0.05')",
+   "rows": [
+    {
+     "task_id": "ASD_FIQ",
+     "rho": -0.0783312759837236,
+     "ci": [
+      -0.1648814139130525,
+      0.0046469863720211
+     ],
+     "p_perm": 0.0694930506949305,
+     "filled": false
+    },
+    {
+     "task_id": "ASD_VIQ",
+     "rho": -0.1138687699264477,
+     "ci": [
+      -0.2010608084570569,
+      -0.0166125831605792
+     ],
+     "p_perm": 0.0150984901509849,
+     "filled": true
+    },
+    {
+     "task_id": "ASD_PIQ",
+     "rho": -0.0214660201492707,
+     "ci": [
+      -0.1020689899183114,
+      0.072627309564393
+     ],
+     "p_perm": 0.6322367763223677,
+     "filled": false
+    },
+    {
+     "task_id": "ASD_ADOS_TOTAL",
+     "rho": 0.1244267960390775,
+     "ci": [
+      0.0198622013234634,
+      0.2362300889751898
+     ],
+     "p_perm": 0.0215978402159784,
+     "filled": true
+    },
+    {
+     "task_id": "ASD_ADOS_COMM",
+     "rho": 0.1647510855023755,
+     "ci": [
+      0.0556208294749148,
+      0.2809736390074339
+     ],
+     "p_perm": 0.003999600039996,
+     "filled": true
+    },
+    {
+     "task_id": "ASD_ADOS_SOCIAL",
+     "rho": 0.0887899072519345,
+     "ci": [
+      -0.031341735726426,
+      0.2070628069015831
+     ],
+     "p_perm": 0.1140885911408859,
+     "filled": false
+    },
+    {
+     "task_id": "ASD_ADOS_STEREO_BEHAV",
+     "rho": 0.1334658017367611,
+     "ci": [
+      0.024328717998118,
+      0.2563081106893781
+     ],
+     "p_perm": 0.0231976802319768,
+     "filled": true
+    },
+    {
+     "task_id": "ASD_ADOS_GOTHAM_SOCAFFECT",
+     "rho": 0.0813557592731465,
+     "ci": [
+      -0.0295694166135338,
+      0.1863451780286805
+     ],
+     "p_perm": 0.1274872512748725,
+     "filled": false
+    },
+    {
+     "task_id": "ASD_ADOS_GOTHAM_RRB",
+     "rho": 0.0889887198729041,
+     "ci": [
+      -0.0099119720282364,
+      0.2013842549684513
+     ],
+     "p_perm": 0.1016898310168983,
+     "filled": false
+    },
+    {
+     "task_id": "ASD_ADOS_GOTHAM_TOTAL",
+     "rho": 0.1229583453906673,
+     "ci": [
+      0.0260925785803286,
+      0.2407175731680897
+     ],
+     "p_perm": 0.0214978502149785,
+     "filled": true
+    },
+    {
+     "task_id": "ASD_ADOS_GOTHAM_SEVERITY",
+     "rho": 0.124886628691729,
+     "ci": [
+      0.0252154341010835,
+      0.2325887472473666
+     ],
+     "p_perm": 0.0180981901809819,
+     "filled": true
+    }
+   ]
+  }
+ ],
+ "schematic": {
+  "brain_mm": [
+   44.5,
+   80.11
+  ]
+ },
+ "scatter": [
+  {
+   "task_id": "ASD_ADOS_COMM",
+   "panel": "C",
+   "n": 347,
+   "n_points": 347,
+   "axes_mm": [
+    11.0,
+    80.2,
+    48.5,
+    40.0
+   ],
+   "printed": {
+    "title": "ADOS communication (n = 347)",
+    "stat": "ρ = 0.16**"
+   },
+   "source_values": {
+    "rho": 0.1647510855023755,
+    "ci_lo": 0.0556208294749148,
+    "ci_hi": 0.2809736390074339,
+    "p_perm": 0.003999600039996
+   },
+   "display_ols_slope_sign": 1,
+   "slope_sign_matches_rho": true,
+   "band": {
+    "kind": "95% confidence band of the display OLS fit (fitted mean), from the plotted adjusted points",
+    "t_quantile": 1.966864,
+    "df": 345,
+    "x_range": "adjusted-score data range"
+   },
+   "x_range_rule": "adjusted-score data range padded 5%",
+   "x_tick_step": 2,
+   "bin_means": "none (removed in v4)",
+   "drawn_points_sha256": "d24558e9c40e738e2f253ad718aa9755f29c77f0d79b5c17386ce0042e93258b"
+  },
+  {
+   "task_id": "ASD_ADOS_GOTHAM_SEVERITY",
+   "panel": "D",
+   "n": 367,
+   "n_points": 367,
+   "axes_mm": [
+    69.25,
+    80.2,
+    48.5,
+    40.0
+   ],
+   "printed": {
+    "title": "ADOS CSS (n = 367)",
+    "stat": "ρ = 0.12*"
+   },
+   "source_values": {
+    "rho": 0.124886628691729,
+    "ci_lo": 0.0252154341010835,
+    "ci_hi": 0.2325887472473666,
+    "p_perm": 0.0180981901809819
+   },
+   "display_ols_slope_sign": 1,
+   "slope_sign_matches_rho": true,
+   "band": {
+    "kind": "95% confidence band of the display OLS fit (fitted mean), from the plotted adjusted points",
+    "t_quantile": 1.966485,
+    "df": 365,
+    "x_range": "adjusted-score data range"
+   },
+   "x_range_rule": "adjusted-score data range padded 5%",
+   "x_tick_step": 2,
+   "bin_means": "none (removed in v4)",
+   "drawn_points_sha256": "d7d4a99d058f9d88e86918f355dadd883736f0247f4a6c8fea58c6bc39d573bc"
+  },
+  {
+   "task_id": "ASD_VIQ",
+   "panel": "E",
+   "n": 503,
+   "n_points": 503,
+   "axes_mm": [
+    127.5,
+    80.2,
+    48.5,
+    40.0
+   ],
+   "printed": {
+    "title": "Verbal IQ (n = 503)",
+    "stat": "ρ = −0.11*"
+   },
+   "source_values": {
+    "rho": -0.1138687699264477,
+    "ci_lo": -0.2010608084570569,
+    "ci_hi": -0.0166125831605792,
+    "p_perm": 0.0150984901509849
+   },
+   "display_ols_slope_sign": -1,
+   "slope_sign_matches_rho": true,
+   "band": {
+    "kind": "95% confidence band of the display OLS fit (fitted mean), from the plotted adjusted points",
+    "t_quantile": 1.96471,
+    "df": 501,
+    "x_range": "adjusted-score data range"
+   },
+   "x_range_rule": "adjusted-score data range padded 5%",
+   "x_tick_step": 25,
+   "bin_means": "none (removed in v4)",
+   "drawn_points_sha256": "c975f1a395a340a4f9d9a70a02d1640515c31e592746e4baa9aab08d098effc1"
+  }
+ ]
+}

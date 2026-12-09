@@ -1,0 +1,14 @@
+item,value
+genes_in_ranking:SFARI_all,893
+genes_in_ranking:SPARK_genelist_Apr2017,52
+genes_in_ranking:FMRP_Steinberg2013_TableS14,79
+genes_in_ranking:ASD_RDNV_Sanders2019_ASD65,42
+genes_in_ranking:Grove2019_GWAS_MAGMA_top25,14
+go_slim_terms_tested,2399
+other_disorder_sets_tested,15
+ranked_genes,10415
+ahba_donors,6
+brainspan_donors,13
+brainspan_age_min_years,8
+brainspan_age_max_years,40
+brainspan_regions_matched,10

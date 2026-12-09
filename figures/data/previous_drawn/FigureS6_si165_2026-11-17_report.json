@@ -1,0 +1,415 @@
+{
+  "a": {
+    "x_range": [
+      -0.75,
+      0.85
+    ],
+    "shared_x": "q and r_AB share one x range",
+    "rows": [
+      "header",
+      "pooled_cv",
+      "combat_b",
+      "transfer_I_to_II",
+      "transfer_II_to_I",
+      "sep",
+      "header",
+      "pooled_cv",
+      "combat_b",
+      "transfer_I_to_II",
+      "transfer_II_to_I"
+    ],
+    "values": {
+      "max/q/pooled_cv": {
+        "estimate": 0.556940948373584,
+        "ci": [
+          0.4517995950033372,
+          0.6654161762000298
+        ],
+        "n": 1392,
+        "null_q05_q95": null,
+        "y_row": 1.0
+      },
+      "max/q/combat_b": {
+        "estimate": 0.5973162159234878,
+        "ci": [
+          0.4925926865963667,
+          0.7050125194279687
+        ],
+        "n": 1392,
+        "null_q05_q95": null,
+        "y_row": 1.8
+      },
+      "max/q/transfer_I_to_II": {
+        "estimate": 0.4866997397336168,
+        "ci": [
+          0.3295291753144887,
+          0.6459874091466193
+        ],
+        "n": 638,
+        "null_q05_q95": [
+          -0.1749603711382686,
+          0.1934580360697009
+        ],
+        "y_row": 2.8
+      },
+      "max/q/transfer_II_to_I": {
+        "estimate": 0.6354553534374203,
+        "ci": [
+          0.5021554120352786,
+          0.7758719709899562
+        ],
+        "n": 754,
+        "null_q05_q95": [
+          -0.1501278409740843,
+          0.0988314212351908
+        ],
+        "y_row": 3.8
+      },
+      "min/q/pooled_cv": {
+        "estimate": -0.3481351418890708,
+        "ci": [
+          -0.454907501681384,
+          -0.2464592700653465
+        ],
+        "n": 1392,
+        "null_q05_q95": null,
+        "y_row": 6.5
+      },
+      "min/q/combat_b": {
+        "estimate": -0.3693020744637798,
+        "ci": [
+          -0.469825711640896,
+          -0.2688020953248385
+        ],
+        "n": 1392,
+        "null_q05_q95": null,
+        "y_row": 7.3
+      },
+      "min/q/transfer_I_to_II": {
+        "estimate": -0.2399562938205294,
+        "ci": [
+          -0.3890664939969146,
+          -0.0965018438585625
+        ],
+        "n": 638,
+        "null_q05_q95": [
+          -0.1755397878607415,
+          0.0361370778731333
+        ],
+        "y_row": 8.3
+      },
+      "min/q/transfer_II_to_I": {
+        "estimate": -0.2369189519654176,
+        "ci": [
+          -0.37292178772523,
+          -0.0996835141033806
+        ],
+        "n": 754,
+        "null_q05_q95": [
+          -0.1681767002887762,
+          0.1488349680433294
+        ],
+        "y_row": 9.3
+      },
+      "max/r_AB/pooled_cv": {
+        "estimate": -0.4054518957760119,
+        "ci": [
+          -0.5116831640993491,
+          -0.2994711841486085
+        ],
+        "n": 1392,
+        "null_q05_q95": null,
+        "y_row": 1.0
+      },
+      "max/r_AB/combat_b": {
+        "estimate": -0.3997405808078609,
+        "ci": [
+          -0.5247883235700641,
+          -0.2828874082712742
+        ],
+        "n": 1391,
+        "null_q05_q95": null,
+        "y_row": 1.8
+      },
+      "max/r_AB/transfer_I_to_II": {
+        "estimate": -0.3030230715771501,
+        "ci": [
+          -0.4636124456387618,
+          -0.1448520555947178
+        ],
+        "n": 638,
+        "null_q05_q95": [
+          -0.1357556288492828,
+          0.1054062036557604
+        ],
+        "y_row": 2.8
+      },
+      "max/r_AB/transfer_II_to_I": {
+        "estimate": -0.4880481373657882,
+        "ci": [
+          -0.6289675741904596,
+          -0.3506713581484993
+        ],
+        "n": 754,
+        "null_q05_q95": [
+          -0.1404351114047522,
+          -0.050723981290419
+        ],
+        "y_row": 3.8
+      },
+      "min/r_AB/pooled_cv": {
+        "estimate": 0.1563267803639918,
+        "ci": [
+          0.0506674475623708,
+          0.2607566159070901
+        ],
+        "n": 1392,
+        "null_q05_q95": null,
+        "y_row": 6.5
+      },
+      "min/r_AB/combat_b": {
+        "estimate": 0.1603889569920263,
+        "ci": [
+          0.0570060062791329,
+          0.2594321951170855
+        ],
+        "n": 1391,
+        "null_q05_q95": null,
+        "y_row": 7.3
+      },
+      "min/r_AB/transfer_I_to_II": {
+        "estimate": 0.1013183298527519,
+        "ci": [
+          -0.0479133574786113,
+          0.243819745606424
+        ],
+        "n": 638,
+        "null_q05_q95": [
+          -0.06282853981752,
+          0.0939363967978389
+        ],
+        "y_row": 8.3
+      },
+      "min/r_AB/transfer_II_to_I": {
+        "estimate": 0.0646139968134024,
+        "ci": [
+          -0.0702081653008192,
+          0.1966679993895327
+        ],
+        "n": 754,
+        "null_q05_q95": [
+          -0.1601946675674355,
+          -0.0207047921687681
+        ],
+        "y_row": 9.3
+      }
+    },
+    "row_labels": {
+      "pooled_cv": "Pooled CV",
+      "combat_b": "ComBat",
+      "transfer_I_to_II": "ABIDE I \u2192 II",
+      "transfer_II_to_I": "ABIDE II \u2192 I"
+    },
+    "x_caption": "ASD \u2212 TD (pooled SD)",
+    "panel_letter": null,
+    "null_bands": "transfer rows only: full-protocol label-shuffle refits (q_rAB_null_summary.csv)"
+  },
+  "status": "SI text-width re-render of the installed Fig. S6 (plot_figS06_v2.py); same data, marks and labels",
+  "page_mm": [
+    165.1,
+    55.3
+  ],
+  "png_dpi": 600,
+  "outputs": [
+    "fig3_group_effect_clinical/figures/FigureS6_si165_2026-11-17.png",
+    "fig3_group_effect_clinical/figures/FigureS6_si165_2026-11-17.pdf",
+    "fig3_group_effect_clinical/figures/FigureS6_si165_2026-11-17.svg"
+  ],
+  "layout": {
+    "offcanvas": [],
+    "overlaps": [],
+    "min_font_pt": 6.5,
+    "below_floor": [],
+    "ok": true
+  },
+  "fonts_pt": {
+    "tick": 6.5,
+    "row_label": 7.0,
+    "row_label_combat": 6.5,
+    "x_caption": 7.5,
+    "key": 7.0,
+    "column_titles_and_headers": 8.0,
+    "separate_subscripts": [
+      7.0
+    ]
+  },
+  "min_font_regular_pt": 6.5,
+  "min_font_subscript_pt": 7.0,
+  "text_sizes": [
+    {
+      "text": "q",
+      "pt": 8.0
+    },
+    {
+      "text": "r",
+      "pt": 8.0
+    },
+    {
+      "text": "v",
+      "pt": 8.0
+    },
+    {
+      "text": "Pooled CV (n = 1,392)",
+      "pt": 7.0
+    },
+    {
+      "text": "ComBat",
+      "pt": 6.5
+    },
+    {
+      "text": "ABIDE I \u2192 II (n = 638)",
+      "pt": 7.0
+    },
+    {
+      "text": "ABIDE II \u2192 I (n = 754)",
+      "pt": 7.0
+    },
+    {
+      "text": "v",
+      "pt": 8.0
+    },
+    {
+      "text": "Pooled CV (n = 1,392)",
+      "pt": 7.0
+    },
+    {
+      "text": "ComBat",
+      "pt": 6.5
+    },
+    {
+      "text": "ABIDE I \u2192 II (n = 638)",
+      "pt": 7.0
+    },
+    {
+      "text": "ABIDE II \u2192 I (n = 754)",
+      "pt": 7.0
+    },
+    {
+      "text": "ASD \u2212 TD (pooled SD)",
+      "pt": 7.5
+    },
+    {
+      "text": "Label-shuffle null, 5\u201395% (transfer rows)",
+      "pt": 7.0
+    },
+    {
+      "text": "\u22120.5",
+      "pt": 6.5
+    },
+    {
+      "text": "0",
+      "pt": 6.5
+    },
+    {
+      "text": "0.5",
+      "pt": 6.5
+    },
+    {
+      "text": "\u22120.5",
+      "pt": 6.5
+    },
+    {
+      "text": "0",
+      "pt": 6.5
+    },
+    {
+      "text": "0.5",
+      "pt": 6.5
+    }
+  ],
+  "checks": {
+    "pdf_width_pt": 468.0,
+    "pdf_width_ok": true,
+    "png_width_px": 3900,
+    "png_width_expected_px": 3900.0,
+    "png_width_ok": true,
+    "png_dpi": 599.9988,
+    "layout_ok": true,
+    "min_regular_pt": 6.5,
+    "min_regular_ok": true,
+    "separate_subscripts": [
+      {
+        "text": "AB",
+        "pt": 7.0,
+        "base_text": "r",
+        "base_pt": 8.0,
+        "ratio": 0.875
+      },
+      {
+        "text": "max",
+        "pt": 7.0,
+        "base_text": "v",
+        "base_pt": 8.0,
+        "ratio": 0.875
+      },
+      {
+        "text": "min",
+        "pt": 7.0,
+        "base_text": "v",
+        "base_pt": 8.0,
+        "ratio": 0.875
+      }
+    ],
+    "separate_subscripts_ok": true,
+    "svg_text_elements": 23,
+    "svg_text_kept_as_text": true,
+    "rc_pdf_fonttype": 42,
+    "rc_svg_fonttype": "none",
+    "x_ticks": {
+      "q": [
+        -0.5,
+        0.0,
+        0.5
+      ],
+      "r_AB": [
+        -0.5,
+        0.0,
+        0.5
+      ]
+    },
+    "x_ticklabels": [
+      "\u22120.5",
+      "0",
+      "0.5"
+    ]
+  },
+  "geometry_mm": {
+    "boxes": {
+      "q": [
+        39.5,
+        5.2,
+        57.5,
+        37.8
+      ],
+      "r_AB": [
+        104.0,
+        5.2,
+        57.5,
+        37.8
+      ]
+    },
+    "row_label_right": 37.5,
+    "header_x": 3.5,
+    "caption_dy": 6.4,
+    "key_dy": 10.9
+  },
+  "derived_from": "code/plot_figS06_v2.py (installed SI Fig. S6, 108 x 64 mm); only page size, boxes, text positions and font sizes changed",
+  "colours": {
+    "pcfc": "#BD4DA3",
+    "null": "#D9D9D9"
+  },
+  "markers": "v_max filled triangle, v_min open triangle; ComBat small open diamond (sizes unchanged)",
+  "sources": [
+    "fig3a_group_effects.csv"
+  ]
+}

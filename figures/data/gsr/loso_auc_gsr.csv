@@ -1,0 +1,18 @@
+model,score,n,AUC,ci_low,ci_high,description
+B,covariate_plus,1392,0.6136528028933093,0.5854439841877287,0.6402888578157198,one held-out-site OOF probability per subject; fixed-prediction site x Dx bootstrap
+M0,covariate_plus,1392,0.615072122460995,0.5861567454476639,0.6414062302872281,one held-out-site OOF probability per subject; fixed-prediction site x Dx bootstrap
+S_strength,covariate_plus,1392,0.6405757180705665,0.6127514824004374,0.6664674187308129,one held-out-site OOF probability per subject; fixed-prediction site x Dx bootstrap
+M1,covariate_plus,1392,0.6496194120862946,0.6251618549981076,0.6731404285293747,one held-out-site OOF probability per subject; fixed-prediction site x Dx bootstrap
+M2,covariate_plus,1392,0.7344800033643131,0.7104114449724547,0.7592451848269481,one held-out-site OOF probability per subject; fixed-prediction site x Dx bootstrap
+M3,covariate_plus,1392,0.7154548130703562,0.6897264918625678,0.7408066991883594,one held-out-site OOF probability per subject; fixed-prediction site x Dx bootstrap
+vmax_only,covariate_plus,1392,0.7046238277471719,0.6793467450271248,0.7301733146894318,one held-out-site OOF probability per subject; fixed-prediction site x Dx bootstrap
+vmin_only,covariate_plus,1392,0.6485806804323143,0.6207195424534252,0.6762891101391985,one held-out-site OOF probability per subject; fixed-prediction site x Dx bootstrap
+PCFC_L2_frozen_reselected,covariate_plus,1392,0.7180558475966188,0.6919081437402751,0.7434285504016149,one held-out-site OOF probability per subject; fixed-prediction site x Dx bootstrap
+M0,brain_only,1392,0.5538605492241053,0.5236295681063122,0.5798673724715084,one held-out-site OOF probability per subject; fixed-prediction site x Dx bootstrap
+S_strength,brain_only,1392,0.5869611842381934,0.5583363997644981,0.6148381450018925,one held-out-site OOF probability per subject; fixed-prediction site x Dx bootstrap
+M1,brain_only,1392,0.6071302409689222,0.5823937087345977,0.6319546133142688,one held-out-site OOF probability per subject; fixed-prediction site x Dx bootstrap
+M2,brain_only,1392,0.7013877791328483,0.6750513583413935,0.7268833319315362,one held-out-site OOF probability per subject; fixed-prediction site x Dx bootstrap
+M3,brain_only,1392,0.6744921989991168,0.6469524580512217,0.7017675785356827,one held-out-site OOF probability per subject; fixed-prediction site x Dx bootstrap
+vmax_only,brain_only,1392,0.6613587619327979,0.6332994448883468,0.6895713129231674,one held-out-site OOF probability per subject; fixed-prediction site x Dx bootstrap
+vmin_only,brain_only,1392,0.5967975945161696,0.5687758631565667,0.6251153328567223,one held-out-site OOF probability per subject; fixed-prediction site x Dx bootstrap
+PCFC_L2_frozen_reselected,brain_only,1392,0.6778438958745112,0.6498705265149922,0.7057195950208167,one held-out-site OOF probability per subject; fixed-prediction site x Dx bootstrap

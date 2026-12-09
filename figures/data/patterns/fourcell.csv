@@ -1,0 +1,49 @@
+direction,delta_fc_source,set_relation_rule,set_relation,delta_fc_sign,cell_fig2,n_edges_foldmean,sum_C_foldmean,sum_C_min,sum_C_max,n_fits_same_sign,delta_q,drawn
+max,pooled_1392,per fit (sign of the fit's v_i v_j),within,higher,same_higher,792.6666666666666,0.1342939194372511,0.12008074018355351,0.14490126079665744,15.0,0.3760684305125667,True
+max,pooled_1392,per fit (sign of the fit's v_i v_j),within,lower,same_lower,1683.4,-0.2764005641557969,-0.3250551524807409,-0.24454447752347813,15.0,0.3760684305125667,True
+max,pooled_1392,per fit (sign of the fit's v_i v_j),between,higher,opposite_higher,565.3333333333334,-0.05500581511571171,-0.08102702275834037,-0.041005376133245175,15.0,0.3760684305125667,True
+max,pooled_1392,per fit (sign of the fit's v_i v_j),between,lower,opposite_lower,1908.6,0.5731808903468243,0.39903477351337513,0.6603049923409685,15.0,0.3760684305125667,True
+max,pooled_1392,"average sets (panel b), fold-mean W",within,higher,same_higher,795.0,0.12430579095867407,,,,0.3760684305125668,False
+max,pooled_1392,"average sets (panel b), fold-mean W",within,lower,same_lower,1704.0,-0.22902115340379922,,,,0.3760684305125668,False
+max,pooled_1392,"average sets (panel b), fold-mean W",between,higher,opposite_higher,563.0,-0.04501768663713465,,,,0.3760684305125668,False
+max,pooled_1392,"average sets (panel b), fold-mean W",between,lower,opposite_lower,1888.0,0.5258014795948266,,,,0.3760684305125668,False
+max,ABIDE_I,per fit (sign of the fit's v_i v_j),within,higher,same_higher,645.7333333333333,0.10932739714429915,0.09628891021391299,0.11785327343700129,15.0,0.4167532597122649,False
+max,ABIDE_I,per fit (sign of the fit's v_i v_j),within,lower,same_lower,1830.3333333333333,-0.36994752208032017,-0.42746990356809655,-0.3200522683605963,15.0,0.4167532597122649,False
+max,ABIDE_I,per fit (sign of the fit's v_i v_j),between,higher,opposite_higher,458.26666666666665,-0.04356630497563361,-0.057238753530616325,-0.0324048579966553,15.0,0.4167532597122649,False
+max,ABIDE_I,per fit (sign of the fit's v_i v_j),between,lower,opposite_lower,2015.6666666666667,0.7209396896239196,0.5201018474269364,0.8275607798026865,15.0,0.4167532597122649,False
+max,ABIDE_I,"average sets (panel b), fold-mean W",within,higher,same_higher,640.0,0.10177473876060739,,,,0.41675325971226496,False
+max,ABIDE_I,"average sets (panel b), fold-mean W",within,lower,same_lower,1859.0,-0.30483374433912513,,,,0.41675325971226496,False
+max,ABIDE_I,"average sets (panel b), fold-mean W",between,higher,opposite_higher,464.0,-0.03601364659194184,,,,0.41675325971226496,False
+max,ABIDE_I,"average sets (panel b), fold-mean W",between,lower,opposite_lower,1987.0,0.6558259118827245,,,,0.41675325971226496,False
+max,ABIDE_II,per fit (sign of the fit's v_i v_j),within,higher,same_higher,1160.3333333333333,0.2422564299864884,0.2165746942139225,0.26740748919937407,15.0,0.32464455215741955,False
+max,ABIDE_II,per fit (sign of the fit's v_i v_j),within,lower,same_lower,1315.7333333333333,-0.22705730167063526,-0.2685119650088855,-0.20216781415766405,15.0,0.32464455215741955,False
+max,ABIDE_II,per fit (sign of the fit's v_i v_j),between,higher,opposite_higher,902.6666666666666,-0.12262778461494023,-0.1749629390716977,-0.09502042812977478,15.0,0.32464455215741955,False
+max,ABIDE_II,per fit (sign of the fit's v_i v_j),between,lower,opposite_lower,1571.2666666666667,0.4320732084565068,0.3024084487318645,0.4980948024561816,15.0,0.32464455215741955,False
+max,ABIDE_II,"average sets (panel b), fold-mean W",within,higher,same_higher,1189.0,0.21944240626737055,,,,0.32464455215741955,False
+max,ABIDE_II,"average sets (panel b), fold-mean W",within,lower,same_lower,1310.0,-0.1927238047477662,,,,0.32464455215741955,False
+max,ABIDE_II,"average sets (panel b), fold-mean W",between,higher,opposite_higher,874.0,-0.09981376089582246,,,,0.32464455215741955,False
+max,ABIDE_II,"average sets (panel b), fold-mean W",between,lower,opposite_lower,1577.0,0.39773971153363763,,,,0.32464455215741955,False
+min,pooled_1392,per fit (sign of the fit's v_i v_j),within,higher,same_higher,555.4,0.04445988105222385,0.02262568762582902,0.08628007657579612,15.0,-0.3323654868800755,True
+min,pooled_1392,per fit (sign of the fit's v_i v_j),within,lower,same_lower,1922.6666666666667,-0.499070745939153,-0.540625319625967,-0.36948769429285944,15.0,-0.3323654868800755,True
+min,pooled_1392,per fit (sign of the fit's v_i v_j),between,higher,opposite_higher,802.6,-0.16927738244850732,-0.21303029251679412,-0.13818430174998236,15.0,-0.3323654868800755,True
+min,pooled_1392,per fit (sign of the fit's v_i v_j),between,lower,opposite_lower,1669.3333333333333,0.2915227604553611,0.2332798696361887,0.3675767312555671,15.0,-0.3323654868800755,True
+min,pooled_1392,"average sets (panel b), fold-mean W",within,higher,same_higher,547.0,0.019755861704029813,,,,-0.3323654868800755,False
+min,pooled_1392,"average sets (panel b), fold-mean W",within,lower,same_lower,1928.0,-0.40317329167856875,,,,-0.3323654868800755,False
+min,pooled_1392,"average sets (panel b), fold-mean W",between,higher,opposite_higher,811.0,-0.14457336310031327,,,,-0.3323654868800755,False
+min,pooled_1392,"average sets (panel b), fold-mean W",between,lower,opposite_lower,1664.0,0.19562530619477675,,,,-0.3323654868800755,False
+min,ABIDE_I,per fit (sign of the fit's v_i v_j),within,higher,same_higher,447.0,0.039574995824832544,0.021837125538864778,0.07536396056948862,15.0,-0.33164371590685615,False
+min,ABIDE_I,per fit (sign of the fit's v_i v_j),within,lower,same_lower,2031.0666666666666,-0.610737992973625,-0.6664771866931355,-0.4723607488952012,15.0,-0.33164371590685615,False
+min,ABIDE_I,per fit (sign of the fit's v_i v_j),between,higher,opposite_higher,657.0,-0.14220757193630124,-0.17447339066327583,-0.1105579400246896,15.0,-0.33164371590685615,False
+min,ABIDE_I,per fit (sign of the fit's v_i v_j),between,lower,opposite_lower,1814.9333333333334,0.3817268531782376,0.31574817659318677,0.4832909462041015,15.0,-0.33164371590685615,False
+min,ABIDE_I,"average sets (panel b), fold-mean W",within,higher,same_higher,435.0,0.019128480240695613,,,,-0.33164371590685615,False
+min,ABIDE_I,"average sets (panel b), fold-mean W",within,lower,same_lower,2040.0,-0.4869172322760449,,,,-0.33164371590685615,False
+min,ABIDE_I,"average sets (panel b), fold-mean W",between,higher,opposite_higher,669.0,-0.1217610563521643,,,,-0.33164371590685615,False
+min,ABIDE_I,"average sets (panel b), fold-mean W",between,lower,opposite_lower,1806.0,0.25790609248065754,,,,-0.33164371590685615,False
+min,ABIDE_II,per fit (sign of the fit's v_i v_j),within,higher,same_higher,939.6666666666666,0.11387636007633953,0.0848723363727831,0.16977699152971262,15.0,-0.33816290321247394,False
+min,ABIDE_II,per fit (sign of the fit's v_i v_j),within,lower,same_lower,1538.4,-0.41189823632423933,-0.43612934929856895,-0.3024337857296201,15.0,-0.33816290321247394,False
+min,ABIDE_II,per fit (sign of the fit's v_i v_j),between,higher,opposite_higher,1123.3333333333333,-0.28771365055358067,-0.3598581584843654,-0.25209778760118673,15.0,-0.33816290321247394,False
+min,ABIDE_II,per fit (sign of the fit's v_i v_j),between,lower,opposite_lower,1348.6,0.24757262358900659,0.19799346874302837,0.29560129211756714,15.0,-0.33816290321247394,False
+min,ABIDE_II,"average sets (panel b), fold-mean W",within,higher,same_higher,945.0,0.06487180568240822,,,,-0.338162903212474,False
+min,ABIDE_II,"average sets (panel b), fold-mean W",within,lower,same_lower,1530.0,-0.3343127167624862,,,,-0.338162903212474,False
+min,ABIDE_II,"average sets (panel b), fold-mean W",between,higher,opposite_higher,1118.0,-0.23870909615964936,,,,-0.338162903212474,False
+min,ABIDE_II,"average sets (panel b), fold-mean W",between,lower,opposite_lower,1357.0,0.1699871040272533,,,,-0.338162903212474,False

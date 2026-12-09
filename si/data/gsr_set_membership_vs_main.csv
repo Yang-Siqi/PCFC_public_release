@@ -1,0 +1,5 @@
+variant,direction,n_nodes_same_set_as_main,energy_weighted_same_set_pct,average_v_r_vs_main,global_sign_applied
+main_repro,max,100,100.0,0.9999999999999999,1.0
+main_repro,min,100,100.00000000000003,1.0,1.0
+gsr,max,93,99.79962417586475,0.9788217502066568,1.0
+gsr,min,80,97.42478468190974,0.9042615129242089,1.0

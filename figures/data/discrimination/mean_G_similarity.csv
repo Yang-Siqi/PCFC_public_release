@@ -1,0 +1,13 @@
+quantity,value,n,note
+edge_pearson_r_mean_G,0.3800990703906991,4950,4950 off-diagonal upper-triangle entries of the two fold-mean G
+edge_spearman_r_mean_G,0.3545940871854199,4950,"same entries, ranks"
+edge_pearson_r_same_fold_median,0.3307135942159953,15,"per-fit Pearson r of G_M3 vs G_M2 edges; min 0.2232, max 0.4256"
+node_strength_spearman_r,0.6526732673267326,100,sum_j!=i |G_bar_ij|
+edge_sign_agreement_fraction,0.618989898989899,4950,descriptive
+max_abs_G_PCFC_L2_offdiag,0.11467326536235972,4950,colour scale
+max_abs_G_fullFC_offdiag,0.08887808345085005,4950,colour scale
+sd_G_PCFC_L2_offdiag,0.015404334998960913,4950,
+sd_G_fullFC_offdiag,0.005970716803411557,4950,
+rank_G_PCFC_L2_per_fit,2.0,15,each fold G_M3 = beta_max v_max v_max' + beta_min v_min v_min'
+free_parameters_fullFC,4950.0,1,edge coefficients per fit
+free_parameters_PCFC_L2_readout,2.0,1,raw-q betas per fit (directions learned separately)

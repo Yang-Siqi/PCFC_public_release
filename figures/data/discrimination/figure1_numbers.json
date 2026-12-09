@@ -1,0 +1,97 @@
+{
+  "n_total": 1392,
+  "n_ASD": 602,
+  "n_TD": 790,
+  "n_sites": 35,
+  "n_boot": 2000,
+  "boot_seed": 20261027,
+  "releases": {
+    "ABIDE_I": {
+      "n": 754,
+      "n_ASD": 340
+    },
+    "ABIDE_II": {
+      "n": 638,
+      "n_ASD": 262
+    }
+  },
+  "release_labels": [
+    "ABIDE_I",
+    "ABIDE_II"
+  ],
+  "release_display": [
+    "ABIDE I",
+    "ABIDE II"
+  ],
+  "p": 100,
+  "n_edges": 4950,
+  "n_cv_units": 15,
+  "blocks": {
+    "Internal CV": {
+      "n": 1392,
+      "n_ASD": 602,
+      "n_sites": 35,
+      "models": [
+        "covariates",
+        "meanFC",
+        "ROI_meanFC",
+        "ROI_variance",
+        "fullFC",
+        "PCFC_L2",
+        "vmax_only",
+        "vmin_only",
+        "PCFC_L2_frozen_reselected"
+      ]
+    },
+    "Leave-site-out": {
+      "n": 1392,
+      "n_ASD": 602,
+      "n_sites": 35,
+      "models": [
+        "covariates",
+        "meanFC",
+        "ROI_meanFC",
+        "ROI_variance",
+        "fullFC",
+        "PCFC_L2",
+        "vmax_only",
+        "vmin_only",
+        "PCFC_L2_frozen_reselected"
+      ]
+    },
+    "Transfer ABIDE I -> ABIDE II": {
+      "n": 638,
+      "n_ASD": 262,
+      "n_sites": 14,
+      "models": [
+        "covariates",
+        "meanFC",
+        "ROI_meanFC",
+        "ROI_variance",
+        "fullFC",
+        "PCFC_L2",
+        "vmax_only",
+        "vmin_only"
+      ],
+      "fit_release": "ABIDE_I",
+      "eval_release": "ABIDE_II"
+    },
+    "Transfer ABIDE II -> ABIDE I": {
+      "n": 754,
+      "n_ASD": 340,
+      "n_sites": 21,
+      "models": [
+        "covariates",
+        "meanFC",
+        "ROI_meanFC",
+        "ROI_variance",
+        "fullFC",
+        "PCFC_L2",
+        "vmax_only",
+        "vmin_only"
+      ],
+      "fit_release": "ABIDE_II",
+      "eval_release": "ABIDE_I"
+    }
+  }
+}

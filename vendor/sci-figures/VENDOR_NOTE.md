@@ -1,0 +1,12 @@
+# vendor/sci-figures
+
+Subset of the authors' house-style figure toolkit (packages `scifig`, `brainfig` and the assets they read) used by the figures of this paper: only the files that are imported or read when the figures are drawn. The toolkit's own code and style files are published here under the MIT licence of this repository (`LICENSE`); the bundled atlas and surface files keep their own terms (`THIRD_PARTY.md`).
+
+- Source: `<sci-figures toolkit>`
+- Copy date: 2026-11-07; reduced on 2026-12-02 to the subset used by the figures of this paper
+- Files: 25
+- Total bytes: 2413187
+
+Every file here is imported or read when `figures/make_all.py` draws Figs. 4 and 5 and SI Appendix, Figs. S1 to S5, S7 to S11, S13 and S14, with the render caches in `figures/out/_cache` present and with them removed (traced 2026-12-02 and, for the figure set of the submitted paper, 2026-12-09). Modules are copied whole and unchanged, so a module keeps functions that no figure calls. Not included: the chart-family modules of `scifig` (`corr`, `dist`, `evol`, `flow`, `part`, `rank`, `sci`, `sig`) and its `lint` and `sheet` modules, the style presets other than `house`, `occasions.json`, the region library of `brainfig.regions` (`assets/regions/`), the atlas node table and network labels (`assets/atlas/schaefer100_7net/nodes.csv`, `network_labels.json`), `scripts/figkit`, the CLIs in `scripts/*.py`, the Workbench scene template, the very-inflated surfaces, docs, examples and evals. Functions that need these files (for example `scifig.charts()`, `scifig.style.occasion()`, the other style presets, `brainfig.atlas.load_atlas()` on this folder and `brainfig.regions`) do not work from this copy; no figure calls them.
+
+`scripts/` and `assets/` are kept side by side because the packages resolve their assets as `Path(__file__).resolve().parents[2] / 'assets'`. Add `vendor/sci-figures/scripts` to `sys.path` (see `release_paths.SCIFIG`). The glass-brain outlines are read from the installed nilearn (`brainfig.glass.schematic`); nilearn is a required dependency (`environment.yml`, `requirements.txt`), and Figs. 4 and 5 and SI Appendix, Figs. S2, S7, S9, S10, S13 and S14 fail without it. Figs. 1 to 3 and SI Appendix, Figs. S6 and S12 use a second copy of part of the toolkit in `vendor/core` (`vendor/core/VENDOR_PROVENANCE.md`). Licences and attributions of the fs_LR surfaces and the Schaefer atlas: `THIRD_PARTY.md`.

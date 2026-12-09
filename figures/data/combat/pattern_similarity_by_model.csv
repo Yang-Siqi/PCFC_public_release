@@ -1,0 +1,241 @@
+direction,comparison,model,model2,abs_r
+v_max,"ComBat vs main, same split",combined_r1f0,combined_r1f0,0.9482578675882238
+v_max,"ComBat vs main, same split",combined_r1f1,combined_r1f1,0.9972819977492372
+v_max,"ComBat vs main, same split",combined_r1f2,combined_r1f2,0.8346611106779549
+v_max,"ComBat vs main, same split",combined_r1f3,combined_r1f3,0.9978028437371298
+v_max,"ComBat vs main, same split",combined_r1f4,combined_r1f4,0.8318617250018969
+v_max,"ComBat vs main, same split",combined_r2f0,combined_r2f0,0.9048229498845218
+v_max,"ComBat vs main, same split",combined_r2f1,combined_r2f1,0.8385391815563527
+v_max,"ComBat vs main, same split",combined_r2f2,combined_r2f2,0.9978840967959041
+v_max,"ComBat vs main, same split",combined_r2f3,combined_r2f3,0.9973935365285723
+v_max,"ComBat vs main, same split",combined_r2f4,combined_r2f4,0.9988607208969233
+v_max,"ComBat vs main, same split",combined_r3f0,combined_r3f0,0.9972629759623696
+v_max,"ComBat vs main, same split",combined_r3f1,combined_r3f1,0.9951021588824752
+v_max,"ComBat vs main, same split",combined_r3f2,combined_r3f2,0.9984104602867017
+v_max,"ComBat vs main, same split",combined_r3f3,combined_r3f3,0.9977623784558645
+v_max,"ComBat vs main, same split",combined_r3f4,combined_r3f4,0.998338165909031
+v_max,"Main, pairs of splits",combined_r1f0,combined_r1f1,0.9174595946712681
+v_max,"Main, pairs of splits",combined_r1f0,combined_r1f2,0.8941284957448876
+v_max,"Main, pairs of splits",combined_r1f0,combined_r1f3,0.8889968401550933
+v_max,"Main, pairs of splits",combined_r1f0,combined_r1f4,0.9094668587363519
+v_max,"Main, pairs of splits",combined_r1f0,combined_r2f0,0.9631676853394416
+v_max,"Main, pairs of splits",combined_r1f0,combined_r2f1,0.9025434418715553
+v_max,"Main, pairs of splits",combined_r1f0,combined_r2f2,0.9087080222301699
+v_max,"Main, pairs of splits",combined_r1f0,combined_r2f3,0.9096391600467356
+v_max,"Main, pairs of splits",combined_r1f0,combined_r2f4,0.8937659517139048
+v_max,"Main, pairs of splits",combined_r1f0,combined_r3f0,0.9199464024975368
+v_max,"Main, pairs of splits",combined_r1f0,combined_r3f1,0.7655890856713099
+v_max,"Main, pairs of splits",combined_r1f0,combined_r3f2,0.9676048931603113
+v_max,"Main, pairs of splits",combined_r1f0,combined_r3f3,0.9293800162239879
+v_max,"Main, pairs of splits",combined_r1f0,combined_r3f4,0.975915137302295
+v_max,"Main, pairs of splits",combined_r1f1,combined_r1f2,0.7844604092790367
+v_max,"Main, pairs of splits",combined_r1f1,combined_r1f3,0.7762615930481587
+v_max,"Main, pairs of splits",combined_r1f1,combined_r1f4,0.9418228973887901
+v_max,"Main, pairs of splits",combined_r1f1,combined_r2f0,0.907566881422655
+v_max,"Main, pairs of splits",combined_r1f1,combined_r2f1,0.7845384641816983
+v_max,"Main, pairs of splits",combined_r1f1,combined_r2f2,0.9491774173591658
+v_max,"Main, pairs of splits",combined_r1f1,combined_r2f3,0.9635342901650101
+v_max,"Main, pairs of splits",combined_r1f1,combined_r2f4,0.7929656799249539
+v_max,"Main, pairs of splits",combined_r1f1,combined_r3f0,0.9563694985842967
+v_max,"Main, pairs of splits",combined_r1f1,combined_r3f1,0.8704719317334969
+v_max,"Main, pairs of splits",combined_r1f1,combined_r3f2,0.9076975747575541
+v_max,"Main, pairs of splits",combined_r1f1,combined_r3f3,0.9592314616601127
+v_max,"Main, pairs of splits",combined_r1f1,combined_r3f4,0.9017557034847643
+v_max,"Main, pairs of splits",combined_r1f2,combined_r1f3,0.9668209062233365
+v_max,"Main, pairs of splits",combined_r1f2,combined_r1f4,0.7922778825905074
+v_max,"Main, pairs of splits",combined_r1f2,combined_r2f0,0.8934664535715794
+v_max,"Main, pairs of splits",combined_r1f2,combined_r2f1,0.9715376328290936
+v_max,"Main, pairs of splits",combined_r1f2,combined_r2f2,0.7842049709260651
+v_max,"Main, pairs of splits",combined_r1f2,combined_r2f3,0.7774218522614407
+v_max,"Main, pairs of splits",combined_r1f2,combined_r2f4,0.9737359855166718
+v_max,"Main, pairs of splits",combined_r1f2,combined_r3f0,0.8029253626141186
+v_max,"Main, pairs of splits",combined_r1f2,combined_r3f1,0.5943529655750949
+v_max,"Main, pairs of splits",combined_r1f2,combined_r3f2,0.9027655073854105
+v_max,"Main, pairs of splits",combined_r1f2,combined_r3f3,0.799260342762475
+v_max,"Main, pairs of splits",combined_r1f2,combined_r3f4,0.895038221783593
+v_max,"Main, pairs of splits",combined_r1f3,combined_r1f4,0.787664737161428
+v_max,"Main, pairs of splits",combined_r1f3,combined_r2f0,0.8867832981248199
+v_max,"Main, pairs of splits",combined_r1f3,combined_r2f1,0.9659331027328116
+v_max,"Main, pairs of splits",combined_r1f3,combined_r2f2,0.7760291899681643
+v_max,"Main, pairs of splits",combined_r1f3,combined_r2f3,0.7804698535207991
+v_max,"Main, pairs of splits",combined_r1f3,combined_r2f4,0.966424806839885
+v_max,"Main, pairs of splits",combined_r1f3,combined_r3f0,0.7904751242471867
+v_max,"Main, pairs of splits",combined_r1f3,combined_r3f1,0.5902647531542465
+v_max,"Main, pairs of splits",combined_r1f3,combined_r3f2,0.8937977202005895
+v_max,"Main, pairs of splits",combined_r1f3,combined_r3f3,0.7909457300347582
+v_max,"Main, pairs of splits",combined_r1f3,combined_r3f4,0.9025473753612074
+v_max,"Main, pairs of splits",combined_r1f4,combined_r2f0,0.9109205522116935
+v_max,"Main, pairs of splits",combined_r1f4,combined_r2f1,0.8029584688472642
+v_max,"Main, pairs of splits",combined_r1f4,combined_r2f2,0.955679771938109
+v_max,"Main, pairs of splits",combined_r1f4,combined_r2f3,0.9451672255385256
+v_max,"Main, pairs of splits",combined_r1f4,combined_r2f4,0.8058035762478633
+v_max,"Main, pairs of splits",combined_r1f4,combined_r3f0,0.9573684699164898
+v_max,"Main, pairs of splits",combined_r1f4,combined_r3f1,0.8815474552376958
+v_max,"Main, pairs of splits",combined_r1f4,combined_r3f2,0.9087722156257859
+v_max,"Main, pairs of splits",combined_r1f4,combined_r3f3,0.9620862739064381
+v_max,"Main, pairs of splits",combined_r1f4,combined_r3f4,0.8916699883744402
+v_max,"Main, pairs of splits",combined_r2f0,combined_r2f1,0.8777595819266856
+v_max,"Main, pairs of splits",combined_r2f0,combined_r2f2,0.8846441316669782
+v_max,"Main, pairs of splits",combined_r2f0,combined_r2f3,0.8993439248146948
+v_max,"Main, pairs of splits",combined_r2f0,combined_r2f4,0.885631845389891
+v_max,"Main, pairs of splits",combined_r2f0,combined_r3f0,0.9139772919646545
+v_max,"Main, pairs of splits",combined_r2f0,combined_r3f1,0.7644283837530043
+v_max,"Main, pairs of splits",combined_r2f0,combined_r3f2,0.9601885394237188
+v_max,"Main, pairs of splits",combined_r2f0,combined_r3f3,0.920649464175454
+v_max,"Main, pairs of splits",combined_r2f0,combined_r3f4,0.9490781761805815
+v_max,"Main, pairs of splits",combined_r2f1,combined_r2f2,0.7847848066333879
+v_max,"Main, pairs of splits",combined_r2f1,combined_r2f3,0.776919259237865
+v_max,"Main, pairs of splits",combined_r2f1,combined_r2f4,0.9534287306330064
+v_max,"Main, pairs of splits",combined_r2f1,combined_r3f0,0.7976867795298227
+v_max,"Main, pairs of splits",combined_r2f1,combined_r3f1,0.6010175442510755
+v_max,"Main, pairs of splits",combined_r2f1,combined_r3f2,0.8988357206179177
+v_max,"Main, pairs of splits",combined_r2f1,combined_r3f3,0.7968295745757007
+v_max,"Main, pairs of splits",combined_r2f1,combined_r3f4,0.9048058962079114
+v_max,"Main, pairs of splits",combined_r2f2,combined_r2f3,0.9281669189787813
+v_max,"Main, pairs of splits",combined_r2f2,combined_r2f4,0.7936895354856403
+v_max,"Main, pairs of splits",combined_r2f2,combined_r3f0,0.9544300020611912
+v_max,"Main, pairs of splits",combined_r2f2,combined_r3f1,0.8794348973050565
+v_max,"Main, pairs of splits",combined_r2f2,combined_r3f2,0.9048928497880981
+v_max,"Main, pairs of splits",combined_r2f2,combined_r3f3,0.9490596446901703
+v_max,"Main, pairs of splits",combined_r2f2,combined_r3f4,0.8893608962550087
+v_max,"Main, pairs of splits",combined_r2f3,combined_r2f4,0.7682552903164807
+v_max,"Main, pairs of splits",combined_r2f3,combined_r3f0,0.9496747324500099
+v_max,"Main, pairs of splits",combined_r2f3,combined_r3f1,0.8934321678219033
+v_max,"Main, pairs of splits",combined_r2f3,combined_r3f2,0.8948959770277757
+v_max,"Main, pairs of splits",combined_r2f3,combined_r3f3,0.9491277871219088
+v_max,"Main, pairs of splits",combined_r2f3,combined_r3f4,0.8942781121159783
+v_max,"Main, pairs of splits",combined_r2f4,combined_r3f0,0.8108563547733477
+v_max,"Main, pairs of splits",combined_r2f4,combined_r3f1,0.6000072454681807
+v_max,"Main, pairs of splits",combined_r2f4,combined_r3f2,0.8979047794503225
+v_max,"Main, pairs of splits",combined_r2f4,combined_r3f3,0.8081070118741164
+v_max,"Main, pairs of splits",combined_r2f4,combined_r3f4,0.8911412917564386
+v_max,"Main, pairs of splits",combined_r3f0,combined_r3f1,0.8592007492408077
+v_max,"Main, pairs of splits",combined_r3f0,combined_r3f2,0.9051286479552277
+v_max,"Main, pairs of splits",combined_r3f0,combined_r3f3,0.9533465500323784
+v_max,"Main, pairs of splits",combined_r3f0,combined_r3f4,0.8870858450161105
+v_max,"Main, pairs of splits",combined_r3f1,combined_r3f2,0.7430677014124691
+v_max,"Main, pairs of splits",combined_r3f1,combined_r3f3,0.8688713438842439
+v_max,"Main, pairs of splits",combined_r3f1,combined_r3f4,0.7256094735985733
+v_max,"Main, pairs of splits",combined_r3f2,combined_r3f3,0.9042932757459166
+v_max,"Main, pairs of splits",combined_r3f2,combined_r3f4,0.9681479234122866
+v_max,"Main, pairs of splits",combined_r3f3,combined_r3f4,0.9045246696975796
+v_min,"ComBat vs main, same split",combined_r1f0,combined_r1f0,0.9334263607594683
+v_min,"ComBat vs main, same split",combined_r1f1,combined_r1f1,0.9832309149470186
+v_min,"ComBat vs main, same split",combined_r1f2,combined_r1f2,0.8293253455194337
+v_min,"ComBat vs main, same split",combined_r1f3,combined_r1f3,0.9884527750580523
+v_min,"ComBat vs main, same split",combined_r1f4,combined_r1f4,0.7824348658117405
+v_min,"ComBat vs main, same split",combined_r2f0,combined_r2f0,0.8632507637475803
+v_min,"ComBat vs main, same split",combined_r2f1,combined_r2f1,0.8383513204365746
+v_min,"ComBat vs main, same split",combined_r2f2,combined_r2f2,0.9917043670904674
+v_min,"ComBat vs main, same split",combined_r2f3,combined_r2f3,0.9932347411347563
+v_min,"ComBat vs main, same split",combined_r2f4,combined_r2f4,0.983032329720798
+v_min,"ComBat vs main, same split",combined_r3f0,combined_r3f0,0.990898258167985
+v_min,"ComBat vs main, same split",combined_r3f1,combined_r3f1,0.9895504015615677
+v_min,"ComBat vs main, same split",combined_r3f2,combined_r3f2,0.9962398076996813
+v_min,"ComBat vs main, same split",combined_r3f3,combined_r3f3,0.9951798044039107
+v_min,"ComBat vs main, same split",combined_r3f4,combined_r3f4,0.9951525229231976
+v_min,"Main, pairs of splits",combined_r1f0,combined_r1f1,0.8633227383329647
+v_min,"Main, pairs of splits",combined_r1f0,combined_r1f2,0.8428965657077551
+v_min,"Main, pairs of splits",combined_r1f0,combined_r1f3,0.8538365245680762
+v_min,"Main, pairs of splits",combined_r1f0,combined_r1f4,0.8584499990790121
+v_min,"Main, pairs of splits",combined_r1f0,combined_r2f0,0.9097439660970836
+v_min,"Main, pairs of splits",combined_r1f0,combined_r2f1,0.8517119640617509
+v_min,"Main, pairs of splits",combined_r1f0,combined_r2f2,0.8845778291146354
+v_min,"Main, pairs of splits",combined_r1f0,combined_r2f3,0.8877032048729772
+v_min,"Main, pairs of splits",combined_r1f0,combined_r2f4,0.8542534175742125
+v_min,"Main, pairs of splits",combined_r1f0,combined_r3f0,0.5945628991172183
+v_min,"Main, pairs of splits",combined_r1f0,combined_r3f1,0.6125327071729938
+v_min,"Main, pairs of splits",combined_r1f0,combined_r3f2,0.9340503305198344
+v_min,"Main, pairs of splits",combined_r1f0,combined_r3f3,0.8915557861791968
+v_min,"Main, pairs of splits",combined_r1f0,combined_r3f4,0.9331100197516483
+v_min,"Main, pairs of splits",combined_r1f1,combined_r1f2,0.7761209394768633
+v_min,"Main, pairs of splits",combined_r1f1,combined_r1f3,0.8093281322670103
+v_min,"Main, pairs of splits",combined_r1f1,combined_r1f4,0.8594265561942726
+v_min,"Main, pairs of splits",combined_r1f1,combined_r2f0,0.8398615933154349
+v_min,"Main, pairs of splits",combined_r1f1,combined_r2f1,0.7761095051449075
+v_min,"Main, pairs of splits",combined_r1f1,combined_r2f2,0.9047561569800113
+v_min,"Main, pairs of splits",combined_r1f1,combined_r2f3,0.9063721598251683
+v_min,"Main, pairs of splits",combined_r1f1,combined_r2f4,0.8040355611552557
+v_min,"Main, pairs of splits",combined_r1f1,combined_r3f0,0.5107714836805486
+v_min,"Main, pairs of splits",combined_r1f1,combined_r3f1,0.6905144322145723
+v_min,"Main, pairs of splits",combined_r1f1,combined_r3f2,0.8870325220620958
+v_min,"Main, pairs of splits",combined_r1f1,combined_r3f3,0.8877507102339537
+v_min,"Main, pairs of splits",combined_r1f1,combined_r3f4,0.9029346051558773
+v_min,"Main, pairs of splits",combined_r1f2,combined_r1f3,0.8754598464544787
+v_min,"Main, pairs of splits",combined_r1f2,combined_r1f4,0.7819210503404115
+v_min,"Main, pairs of splits",combined_r1f2,combined_r2f0,0.7681219039153782
+v_min,"Main, pairs of splits",combined_r1f2,combined_r2f1,0.8843035342372946
+v_min,"Main, pairs of splits",combined_r1f2,combined_r2f2,0.806379010492069
+v_min,"Main, pairs of splits",combined_r1f2,combined_r2f3,0.7480946914752371
+v_min,"Main, pairs of splits",combined_r1f2,combined_r2f4,0.8985411849317282
+v_min,"Main, pairs of splits",combined_r1f2,combined_r3f0,0.3626361097699624
+v_min,"Main, pairs of splits",combined_r1f2,combined_r3f1,0.5984894046274454
+v_min,"Main, pairs of splits",combined_r1f2,combined_r3f2,0.8155769497264066
+v_min,"Main, pairs of splits",combined_r1f2,combined_r3f3,0.8132994522680465
+v_min,"Main, pairs of splits",combined_r1f2,combined_r3f4,0.8355192164762186
+v_min,"Main, pairs of splits",combined_r1f3,combined_r1f4,0.7499004483532838
+v_min,"Main, pairs of splits",combined_r1f3,combined_r2f0,0.8665773300885498
+v_min,"Main, pairs of splits",combined_r1f3,combined_r2f1,0.9378891390795526
+v_min,"Main, pairs of splits",combined_r1f3,combined_r2f2,0.7802927787429751
+v_min,"Main, pairs of splits",combined_r1f3,combined_r2f3,0.7493372488172981
+v_min,"Main, pairs of splits",combined_r1f3,combined_r2f4,0.9438046760777329
+v_min,"Main, pairs of splits",combined_r1f3,combined_r3f0,0.5506627439442131
+v_min,"Main, pairs of splits",combined_r1f3,combined_r3f1,0.4997314980568822
+v_min,"Main, pairs of splits",combined_r1f3,combined_r3f2,0.8939039172845862
+v_min,"Main, pairs of splits",combined_r1f3,combined_r3f3,0.7940753760566484
+v_min,"Main, pairs of splits",combined_r1f3,combined_r3f4,0.894098450309622
+v_min,"Main, pairs of splits",combined_r1f4,combined_r2f0,0.824451198124453
+v_min,"Main, pairs of splits",combined_r1f4,combined_r2f1,0.7527593785462825
+v_min,"Main, pairs of splits",combined_r1f4,combined_r2f2,0.9112163493385581
+v_min,"Main, pairs of splits",combined_r1f4,combined_r2f3,0.8955176467488095
+v_min,"Main, pairs of splits",combined_r1f4,combined_r2f4,0.750887958266021
+v_min,"Main, pairs of splits",combined_r1f4,combined_r3f0,0.5616595673413414
+v_min,"Main, pairs of splits",combined_r1f4,combined_r3f1,0.7652695682082562
+v_min,"Main, pairs of splits",combined_r1f4,combined_r3f2,0.8443282183976684
+v_min,"Main, pairs of splits",combined_r1f4,combined_r3f3,0.8819069384006332
+v_min,"Main, pairs of splits",combined_r1f4,combined_r3f4,0.8588745676629026
+v_min,"Main, pairs of splits",combined_r2f0,combined_r2f1,0.8330425862261954
+v_min,"Main, pairs of splits",combined_r2f0,combined_r2f2,0.7764557355218981
+v_min,"Main, pairs of splits",combined_r2f0,combined_r2f3,0.8202725341986088
+v_min,"Main, pairs of splits",combined_r2f0,combined_r2f4,0.8353146699658834
+v_min,"Main, pairs of splits",combined_r2f0,combined_r3f0,0.6927159607099549
+v_min,"Main, pairs of splits",combined_r2f0,combined_r3f1,0.5152623764357961
+v_min,"Main, pairs of splits",combined_r2f0,combined_r3f2,0.9289246590723319
+v_min,"Main, pairs of splits",combined_r2f0,combined_r3f3,0.8006981191861189
+v_min,"Main, pairs of splits",combined_r2f0,combined_r3f4,0.9346549418821988
+v_min,"Main, pairs of splits",combined_r2f1,combined_r2f2,0.7661283216914448
+v_min,"Main, pairs of splits",combined_r2f1,combined_r2f3,0.7449644877773689
+v_min,"Main, pairs of splits",combined_r2f1,combined_r2f4,0.8710051747484444
+v_min,"Main, pairs of splits",combined_r2f1,combined_r3f0,0.6164538782847551
+v_min,"Main, pairs of splits",combined_r2f1,combined_r3f1,0.5393601406640949
+v_min,"Main, pairs of splits",combined_r2f1,combined_r3f2,0.8599577241582604
+v_min,"Main, pairs of splits",combined_r2f1,combined_r3f3,0.7858320675053307
+v_min,"Main, pairs of splits",combined_r2f1,combined_r3f4,0.8612615704036075
+v_min,"Main, pairs of splits",combined_r2f2,combined_r2f3,0.9081933206414209
+v_min,"Main, pairs of splits",combined_r2f2,combined_r2f4,0.7692997167730852
+v_min,"Main, pairs of splits",combined_r2f2,combined_r3f0,0.506206825304587
+v_min,"Main, pairs of splits",combined_r2f2,combined_r3f1,0.7497367354207697
+v_min,"Main, pairs of splits",combined_r2f2,combined_r3f2,0.8595563531017169
+v_min,"Main, pairs of splits",combined_r2f2,combined_r3f3,0.9347158984462136
+v_min,"Main, pairs of splits",combined_r2f2,combined_r3f4,0.8518094807750138
+v_min,"Main, pairs of splits",combined_r2f3,combined_r2f4,0.7133550860399416
+v_min,"Main, pairs of splits",combined_r2f3,combined_r3f0,0.5924333536576631
+v_min,"Main, pairs of splits",combined_r2f3,combined_r3f1,0.7505552234669319
+v_min,"Main, pairs of splits",combined_r2f3,combined_r3f2,0.862237280322369
+v_min,"Main, pairs of splits",combined_r2f3,combined_r3f3,0.8811484528877163
+v_min,"Main, pairs of splits",combined_r2f3,combined_r3f4,0.8857348921635887
+v_min,"Main, pairs of splits",combined_r2f4,combined_r3f0,0.4209190804141328
+v_min,"Main, pairs of splits",combined_r2f4,combined_r3f1,0.4857955336928036
+v_min,"Main, pairs of splits",combined_r2f4,combined_r3f2,0.8727679509302191
+v_min,"Main, pairs of splits",combined_r2f4,combined_r3f3,0.7923044998822381
+v_min,"Main, pairs of splits",combined_r2f4,combined_r3f4,0.8736201320676348
+v_min,"Main, pairs of splits",combined_r3f0,combined_r3f1,0.3852857729454019
+v_min,"Main, pairs of splits",combined_r3f0,combined_r3f2,0.5925417645393511
+v_min,"Main, pairs of splits",combined_r3f0,combined_r3f3,0.4975683916462997
+v_min,"Main, pairs of splits",combined_r3f0,combined_r3f4,0.6018561747192243
+v_min,"Main, pairs of splits",combined_r3f1,combined_r3f2,0.5443254666944439
+v_min,"Main, pairs of splits",combined_r3f1,combined_r3f3,0.6965346347577928
+v_min,"Main, pairs of splits",combined_r3f1,combined_r3f4,0.6053369355853848
+v_min,"Main, pairs of splits",combined_r3f2,combined_r3f3,0.8201056865262902
+v_min,"Main, pairs of splits",combined_r3f2,combined_r3f4,0.9368228664958291
+v_min,"Main, pairs of splits",combined_r3f3,combined_r3f4,0.8448545438223107

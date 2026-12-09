@@ -1,0 +1,315 @@
+{
+  "written": "2026-10-30T16:39:09",
+  "seconds": 7.7,
+  "inputs": {
+    "assoc": {
+      "path": "<authors' results folder>\\fig4_clinical\\data\\assoc_all_tasks.csv",
+      "sha256": "451d562cdb5f7397523fde8271f8e14a3077a65f6a639e3197e3227358a66f73"
+    },
+    "assoc_manifest": {
+      "path": "<authors' results folder>\\fig4_clinical\\report\\compute_manifest.json",
+      "sha256": "41a247e3f933a4743b2c4cb4b120071bc8eb1f2ccf0e560dc3192aebf30a45fa"
+    },
+    "asdcore": {
+      "path": "<authors' results folder>\\fig4_clinical\\behavior_direction_similarity\\clinical1392\\data\\asdcore_tasks_clinical1392.csv",
+      "sha256": "e6106cdadb6b4a976431e74903f020725608af479a99e7444a60059892b19027"
+    },
+    "orientation": {
+      "path": "<authors' results folder>\\fig4_clinical\\behavior_direction_similarity\\clinical1392\\data\\asdcore_orientation_clinical1392.csv",
+      "sha256": "61ed91b46e739745703225b238299651e61e1c183c74505e8a1dd890911ff38e"
+    },
+    "dx_average": {
+      "path": "<authors' results folder>\\fig2_two_directions\\data\\average_loading.csv",
+      "sha256": "8e6b836f4df1f58880957331e6ba1a3c13ff52ea4719109a2ec6481da70b0388"
+    },
+    "q_groups": {
+      "path": "<authors' results folder>\\fig2_two_directions\\data\\q_oof_group_summary.csv",
+      "sha256": "5b0c9d1bbfb94c654493530b9c27f76527866002d875f3765b293b988e64ae7c"
+    },
+    "vmax_render": {
+      "path": "<authors' results folder>\\fig_neuro_context\\_cache\\render\\2bcc5f4676a52cfa.npz",
+      "sha256": "777b0459e11f330278cea4528f7650b919c70f4b85a5b68facac81e5aa4fbb92"
+    },
+    "pred_metrics": {
+      "path": "<authors' lab folder>\\ASD_PCFC_final_all_2026_11\\data\\analysis_clinical_all_20261027\\results\\metrics_subject_average.csv",
+      "sha256": "f174c339ae1e8f6f29cd5dfa90241c84d671b524f526eaaa4398e83069a224d7"
+    },
+    "pred_task_meta": {
+      "path": "<authors' results folder>\\fig4_clinical\\behavior_direction_similarity\\clinical1392\\data\\task_meta_clinical1392.csv",
+      "sha256": "8874f8ad37f80e254037eb138832a38c28f91ba9183bcc287befc27739fca9a1"
+    },
+    "pred_protocol": {
+      "path": "<authors' lab folder>\\ASD_PCFC_final_all_2026_11\\data\\analysis_clinical_all_20261027\\report\\protocol.json",
+      "sha256": "579c8708bfd05d23278f5cb26d1a1996036534ed6e9e325bf78c820325284a03"
+    },
+    "pred_acceptance": {
+      "path": "<authors' lab folder>\\ASD_PCFC_final_all_2026_11\\data\\analysis_clinical_all_20261027\\report\\run_acceptance.json",
+      "sha256": "42bd5b17a7b927f576c3ba2c00569689d122ef666cd51844daa17e1ccf4b3540"
+    },
+    "pred_code": {
+      "path": "<authors' lab folder>\\ASD_PCFC_final_all_2026_11\\data\\analysis_clinical_all_20261027\\code\\run_clinical.py",
+      "sha256": "897745f101f044db9aaad90e4f946db9f4cbe6ca09073ae4c269d499a3491d9c"
+    },
+    "pred_targets": {
+      "path": "<authors' lab folder>\\ASD_PCFC_final_all_2026_11\\data\\analysis_clinical_all_20261027\\plan\\data\\clinical_targets.npz",
+      "sha256": "e11e6f6494e41b5c2760e51852144da06b760fd25723bbd06e349dc04673b852"
+    },
+    "oof_subject_average__ASD_FIQ": {
+      "path": "<authors' lab folder>\\ASD_PCFC_final_all_2026_11\\data\\analysis_clinical_all_20261027\\results\\tasks\\ASD_FIQ\\oof_subject_average.csv",
+      "sha256": "8059e039c4ff561b30e8096cfcc6d72164e22d04f4738f689db80da37e9fea50"
+    },
+    "oof_per_repeat__ASD_FIQ": {
+      "path": "<authors' lab folder>\\ASD_PCFC_final_all_2026_11\\data\\analysis_clinical_all_20261027\\results\\tasks\\ASD_FIQ\\oof_per_repeat.csv",
+      "sha256": "42f4f23d0cbb4995f4e1384df6a48e5d1daa0622dc509244170aa581083622e0"
+    },
+    "oof_subject_average__ASD_VIQ": {
+      "path": "<authors' lab folder>\\ASD_PCFC_final_all_2026_11\\data\\analysis_clinical_all_20261027\\results\\tasks\\ASD_VIQ\\oof_subject_average.csv",
+      "sha256": "0babb4c896ef6897f8bf332fd87e5d3158577b3150fbd50ede182df3c77cd9d7"
+    },
+    "oof_per_repeat__ASD_VIQ": {
+      "path": "<authors' lab folder>\\ASD_PCFC_final_all_2026_11\\data\\analysis_clinical_all_20261027\\results\\tasks\\ASD_VIQ\\oof_per_repeat.csv",
+      "sha256": "aa4f6b80fe933f4afe00215a3adcaea5514d40381f3cabebb333afaa6f8db01a"
+    },
+    "oof_subject_average__ASD_PIQ": {
+      "path": "<authors' lab folder>\\ASD_PCFC_final_all_2026_11\\data\\analysis_clinical_all_20261027\\results\\tasks\\ASD_PIQ\\oof_subject_average.csv",
+      "sha256": "d4d9a2cb409f24ba1180f9059a0b3a3212d6daebe00b3af487ed24c7b63f50c1"
+    },
+    "oof_per_repeat__ASD_PIQ": {
+      "path": "<authors' lab folder>\\ASD_PCFC_final_all_2026_11\\data\\analysis_clinical_all_20261027\\results\\tasks\\ASD_PIQ\\oof_per_repeat.csv",
+      "sha256": "a6b8a8bd5d944058ffe4b26c460ad300015fa1b2ba28f7e33425ef7263db8ce8"
+    },
+    "oof_subject_average__ASD_ADOS_TOTAL": {
+      "path": "<authors' lab folder>\\ASD_PCFC_final_all_2026_11\\data\\analysis_clinical_all_20261027\\results\\tasks\\ASD_ADOS_TOTAL\\oof_subject_average.csv",
+      "sha256": "c8494d911d11d8a76c1c7c145bff3faa9143ee1b9b420b627c497b8504b817e8"
+    },
+    "oof_per_repeat__ASD_ADOS_TOTAL": {
+      "path": "<authors' lab folder>\\ASD_PCFC_final_all_2026_11\\data\\analysis_clinical_all_20261027\\results\\tasks\\ASD_ADOS_TOTAL\\oof_per_repeat.csv",
+      "sha256": "3f1a31b3bf0fffa54a716b6fd55dcf8c59aa9da26682658661da5b1176923f6d"
+    },
+    "oof_subject_average__ASD_ADOS_COMM": {
+      "path": "<authors' lab folder>\\ASD_PCFC_final_all_2026_11\\data\\analysis_clinical_all_20261027\\results\\tasks\\ASD_ADOS_COMM\\oof_subject_average.csv",
+      "sha256": "05c2ef0bb74709b9a7c64421cb5ef439fdc1651c900aaceb27ddaa471182d54e"
+    },
+    "oof_per_repeat__ASD_ADOS_COMM": {
+      "path": "<authors' lab folder>\\ASD_PCFC_final_all_2026_11\\data\\analysis_clinical_all_20261027\\results\\tasks\\ASD_ADOS_COMM\\oof_per_repeat.csv",
+      "sha256": "c7d30e02d4ce264502b4908ee75768ff2cd651a7f4e588a669536993931f0eb5"
+    },
+    "oof_subject_average__ASD_ADOS_SOCIAL": {
+      "path": "<authors' lab folder>\\ASD_PCFC_final_all_2026_11\\data\\analysis_clinical_all_20261027\\results\\tasks\\ASD_ADOS_SOCIAL\\oof_subject_average.csv",
+      "sha256": "6d38b92404ccfb28abf2826a4153dbf1310d0fff171da8d81d2a6a7e7e88de98"
+    },
+    "oof_per_repeat__ASD_ADOS_SOCIAL": {
+      "path": "<authors' lab folder>\\ASD_PCFC_final_all_2026_11\\data\\analysis_clinical_all_20261027\\results\\tasks\\ASD_ADOS_SOCIAL\\oof_per_repeat.csv",
+      "sha256": "4c8c3f5f2e09918cb3e35597eefa737c8a98f6d8d09c02f2213e572fe1bedf25"
+    },
+    "oof_subject_average__ASD_ADOS_STEREO_BEHAV": {
+      "path": "<authors' lab folder>\\ASD_PCFC_final_all_2026_11\\data\\analysis_clinical_all_20261027\\results\\tasks\\ASD_ADOS_STEREO_BEHAV\\oof_subject_average.csv",
+      "sha256": "ddb04435e577f5b3aea20ad1861bdf3b00a4f55e361b963a98524e8e314a26d1"
+    },
+    "oof_per_repeat__ASD_ADOS_STEREO_BEHAV": {
+      "path": "<authors' lab folder>\\ASD_PCFC_final_all_2026_11\\data\\analysis_clinical_all_20261027\\results\\tasks\\ASD_ADOS_STEREO_BEHAV\\oof_per_repeat.csv",
+      "sha256": "0bcfc8061dc33045a4d0248a87df50f8b45dfcf2f50f0e11b2448c0c20c54e90"
+    },
+    "oof_subject_average__ASD_ADOS_GOTHAM_SOCAFFECT": {
+      "path": "<authors' lab folder>\\ASD_PCFC_final_all_2026_11\\data\\analysis_clinical_all_20261027\\results\\tasks\\ASD_ADOS_GOTHAM_SOCAFFECT\\oof_subject_average.csv",
+      "sha256": "10df8e4e9e41d6f56a9634d500da47babddbea30e93be1f09f546ab50af874a1"
+    },
+    "oof_per_repeat__ASD_ADOS_GOTHAM_SOCAFFECT": {
+      "path": "<authors' lab folder>\\ASD_PCFC_final_all_2026_11\\data\\analysis_clinical_all_20261027\\results\\tasks\\ASD_ADOS_GOTHAM_SOCAFFECT\\oof_per_repeat.csv",
+      "sha256": "51e125118f99d4a208521d16f0f00fbdcdb9c555bd6973ed6ee4351c70686293"
+    },
+    "oof_subject_average__ASD_ADOS_GOTHAM_RRB": {
+      "path": "<authors' lab folder>\\ASD_PCFC_final_all_2026_11\\data\\analysis_clinical_all_20261027\\results\\tasks\\ASD_ADOS_GOTHAM_RRB\\oof_subject_average.csv",
+      "sha256": "5d97aa7ab7eaafe831be9b9bb9ef39ad3ff3cb0a32bf0eba004bba1709464c9a"
+    },
+    "oof_per_repeat__ASD_ADOS_GOTHAM_RRB": {
+      "path": "<authors' lab folder>\\ASD_PCFC_final_all_2026_11\\data\\analysis_clinical_all_20261027\\results\\tasks\\ASD_ADOS_GOTHAM_RRB\\oof_per_repeat.csv",
+      "sha256": "4be815cded1ae73b277379dace5e5c8c3515caa3c650dca97a7802bcd884e27c"
+    },
+    "oof_subject_average__ASD_ADOS_GOTHAM_TOTAL": {
+      "path": "<authors' lab folder>\\ASD_PCFC_final_all_2026_11\\data\\analysis_clinical_all_20261027\\results\\tasks\\ASD_ADOS_GOTHAM_TOTAL\\oof_subject_average.csv",
+      "sha256": "bc1de73bb2bebefc106878a2fbc4e27c0c5fe10a8f692dad59f4cc0d0ccb4477"
+    },
+    "oof_per_repeat__ASD_ADOS_GOTHAM_TOTAL": {
+      "path": "<authors' lab folder>\\ASD_PCFC_final_all_2026_11\\data\\analysis_clinical_all_20261027\\results\\tasks\\ASD_ADOS_GOTHAM_TOTAL\\oof_per_repeat.csv",
+      "sha256": "309bf119d407319ffdf39178ac0198c040a7a3d497a080b3bcfc4fae26c94d02"
+    },
+    "oof_subject_average__ASD_ADOS_GOTHAM_SEVERITY": {
+      "path": "<authors' lab folder>\\ASD_PCFC_final_all_2026_11\\data\\analysis_clinical_all_20261027\\results\\tasks\\ASD_ADOS_GOTHAM_SEVERITY\\oof_subject_average.csv",
+      "sha256": "678cc67bc81868b7fb22c20a676eed28d1ad6c10278e2a5db3f388b0d100d717"
+    },
+    "oof_per_repeat__ASD_ADOS_GOTHAM_SEVERITY": {
+      "path": "<authors' lab folder>\\ASD_PCFC_final_all_2026_11\\data\\analysis_clinical_all_20261027\\results\\tasks\\ASD_ADOS_GOTHAM_SEVERITY\\oof_per_repeat.csv",
+      "sha256": "0e1ccb4b163a6ddb11cc9376b5a7dafe7224b214811f35cd9844482911763efd"
+    }
+  },
+  "outputs": [
+    "<authors' results folder>\\fig4_clinical\\figure4_iq_ados\\data\\figure4_iq_ados_values.csv"
+  ],
+  "checks": {
+    "frozen_assoc_vs_asdcore_raw_max_abs_diff": 0.0,
+    "prediction_null": {
+      "exists": false,
+      "protocol_no_permutation": true,
+      "acceptance_no_permutation": true,
+      "files_named_perm_shuffle_null": 0
+    },
+    "prediction_r_recomputed_vs_saved_max_abs_diff": 1.3877787807814457e-15,
+    "prediction_r_vs_task_meta_max_abs_diff": 0.0,
+    "prediction_repeat_average_rederived_max_abs_diff": 4.263256414560601e-14,
+    "prediction_participants_equal_task_mask": true,
+    "prediction_targets_npz_sha256_equals_figure4_input": "e11e6f6494e41b5c2760e51852144da06b760fd25723bbd06e349dc04673b852",
+    "task_meta_saved_intervals_empty": true,
+    "q_group_difference_sign": {
+      "max": 1,
+      "min": -1
+    },
+    "expected_numbers_verified": [
+      "ASD_ADOS_COMM q_max rho 0.165 p 0.004",
+      "ASD_ADOS_GOTHAM_SOCAFFECT q_min rho 0.122 p 0.022",
+      "ASD_VIQ q_max rho -0.114 p 0.015",
+      "ASD_FIQ pcfc r 0.165",
+      "ASD_VIQ pcfc r 0.079",
+      "ASD_PIQ pcfc r 0.065",
+      "ASD_ADOS_TOTAL pcfc r 0.081",
+      "ASD_ADOS_COMM pcfc r 0.051",
+      "ASD_ADOS_SOCIAL pcfc r 0.065",
+      "ASD_ADOS_STEREO_BEHAV pcfc r 0.013",
+      "ASD_ADOS_GOTHAM_SOCAFFECT pcfc r 0.131",
+      "ASD_ADOS_GOTHAM_RRB pcfc r -0.142",
+      "ASD_ADOS_GOTHAM_TOTAL pcfc r 0.078",
+      "ASD_ADOS_GOTHAM_SEVERITY pcfc r 0.135",
+      "ASD_ADOS_COMM fullfc r -0.005",
+      "ASD_FIQ fullfc r 0.247"
+    ]
+  },
+  "legend_facts": {
+    "n_cohort": 1392,
+    "n_asd": 602,
+    "n_td": 790,
+    "n_range": {
+      "min": 312,
+      "max": 564
+    },
+    "n_scores": 11,
+    "n_ados": 8,
+    "n_boot": 2000,
+    "n_perm": 10000,
+    "filled_a": {
+      "max": [
+        "ASD_VIQ",
+        "ASD_ADOS_TOTAL",
+        "ASD_ADOS_COMM",
+        "ASD_ADOS_STEREO_BEHAV",
+        "ASD_ADOS_GOTHAM_TOTAL",
+        "ASD_ADOS_GOTHAM_SEVERITY"
+      ],
+      "min": [
+        "ASD_ADOS_GOTHAM_SOCAFFECT"
+      ]
+    },
+    "pred": {
+      "outer_folds": 5,
+      "repeats": 3,
+      "inner_folds": 4,
+      "covariates": [
+        "age",
+        "sex_code",
+        "original full mean_FD",
+        "training-only site dummies"
+      ],
+      "selection": "Minimum pooled inner MSE, matching original unified engine; not best outer r or best repeat",
+      "definition": "Pearson corr(y - averaged covariate OOF prediction, averaged full-model OOF prediction - averaged covariate OOF prediction)",
+      "models": {
+        "fullfc": {
+          "model": "M2",
+          "source_method": "Full FC",
+          "display": "Full FC"
+        },
+        "pcfc": {
+          "model": "M3",
+          "source_method": "PCFC-L2 Corr",
+          "display": "PCFC-L2"
+        }
+      },
+      "bootstrap": {
+        "n_boot": 2000,
+        "strata": "site (all participants autistic)",
+        "interval": "percentile 2.5 / 97.5",
+        "seed": "SeedSequence(20260901, spawn_key=(4, display order))",
+        "shared_resamples": "the same resamples for both models",
+        "re_residualised": "r = corr(y - b, p - b) recomputed from the drawn participants; b is the saved out-of-fold covariate-only prediction, so there is no in-sample fit"
+      },
+      "n_boot": 2000,
+      "null_exists": false,
+      "ci_side": {
+        "fullfc": {
+          "ASD_FIQ": "above 0",
+          "ASD_VIQ": "includes 0",
+          "ASD_PIQ": "above 0",
+          "ASD_ADOS_TOTAL": "includes 0",
+          "ASD_ADOS_COMM": "includes 0",
+          "ASD_ADOS_SOCIAL": "includes 0",
+          "ASD_ADOS_STEREO_BEHAV": "includes 0",
+          "ASD_ADOS_GOTHAM_SOCAFFECT": "includes 0",
+          "ASD_ADOS_GOTHAM_RRB": "includes 0",
+          "ASD_ADOS_GOTHAM_TOTAL": "includes 0",
+          "ASD_ADOS_GOTHAM_SEVERITY": "above 0"
+        },
+        "pcfc": {
+          "ASD_FIQ": "above 0",
+          "ASD_VIQ": "includes 0",
+          "ASD_PIQ": "includes 0",
+          "ASD_ADOS_TOTAL": "includes 0",
+          "ASD_ADOS_COMM": "includes 0",
+          "ASD_ADOS_SOCIAL": "includes 0",
+          "ASD_ADOS_STEREO_BEHAV": "includes 0",
+          "ASD_ADOS_GOTHAM_SOCAFFECT": "above 0",
+          "ASD_ADOS_GOTHAM_RRB": "below 0",
+          "ASD_ADOS_GOTHAM_TOTAL": "includes 0",
+          "ASD_ADOS_GOTHAM_SEVERITY": "above 0"
+        }
+      },
+      "n_ci_includes_0": {
+        "fullfc": 8,
+        "pcfc": 7
+      },
+      "ados_r_min": -0.1420902152091458,
+      "ados_r_max": 0.1352527757330612,
+      "iq_fullfc_above0": [
+        "ASD_FIQ",
+        "ASD_PIQ"
+      ],
+      "iq_fullfc_r": {
+        "ASD_FIQ": 0.2472409584287312,
+        "ASD_VIQ": -0.0153437958394666,
+        "ASD_PIQ": 0.1429864495531593
+      },
+      "r_range": {
+        "fullfc": [
+          -0.0700911071486035,
+          0.2472409584287312
+        ],
+        "pcfc": [
+          -0.1420902152091458,
+          0.165170735543724
+        ]
+      },
+      "same_participants_as_frozen_projection": true
+    },
+    "display": {
+      "rho_lim": 0.35,
+      "ticks": [
+        -0.3,
+        -0.2,
+        -0.1,
+        0.0,
+        0.1,
+        0.2,
+        0.3
+      ],
+      "rho_rule": "symmetric about 0: largest |interval bound| over Figure 4, S10a and S10b rounded up to 0.05"
+    }
+  },
+  "note": "aggregate values only; participant-level out-of-fold predictions read in memory, none written; no multiple-comparison correction; data/figure4b_transfer_values.csv is no longer written"
+}

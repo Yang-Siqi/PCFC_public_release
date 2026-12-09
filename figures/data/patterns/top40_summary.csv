@@ -1,0 +1,7 @@
+direction,k,part,n_edges,share_abs_C,sum_C,share_signed_delta_q,n_lower,n_higher,n_C_positive,n_C_negative,n_LL,n_LR,n_RR,n_nodes,sum_abs_C_all_edges,rule
+max,40,all,40,0.15083927447819692,0.14061190181232458,0.3738997756888979,35,5,40,0,1,28,11,19,0.9321968850536294,"top 40 |C| per direction (display rule, not a test)"
+max,40,between,35,0.1356820694118638,0.12648240246336978,0.3363281578594065,35,0,35,0,1,28,6,19,0.9321968850536294,"top 40 |C| per direction (display rule, not a test)"
+max,40,within,5,0.015157205066333097,0.014129499348954803,0.03757161782949141,0,5,5,0,0,0,5,5,0.9321968850536294,"top 40 |C| per direction (display rule, not a test)"
+min,40,all,40,0.1321881637523605,-0.09633878277493425,0.28985796232716343,33,7,2,38,6,21,13,19,0.786143635228493,"top 40 |C| per direction (display rule, not a test)"
+min,40,between,9,0.0330625598750902,-0.018411820198637394,0.055396305950625876,2,7,2,7,0,4,5,10,0.786143635228493,"top 40 |C| per direction (display rule, not a test)"
+min,40,within,31,0.09912560387727029,-0.07792696257629686,0.23446165637653754,31,0,0,31,6,17,8,15,0.786143635228493,"top 40 |C| per direction (display rule, not a test)"

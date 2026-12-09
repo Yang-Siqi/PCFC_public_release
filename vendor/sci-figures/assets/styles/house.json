@@ -1,0 +1,7 @@
+{
+  "_order": 0,
+  "_about": "The house style (tokens.json as it is): boxed panels 0.8 pt, brick / steel sign pair, single-hue ramps, the seven-slot group palette.",
+  "_palette": "house groups (this skill's own order); brick / steel sign pair; single-hue paper ramps",
+  "_provenance": "assets/tokens.json. The values are the SNM manuscript's figure specification; `groups` is this skill's own order, stepped until a colour validator passed it (references/style-guide.md). Research note style_palettes.md, table D: the sign red equals ggsci JAMA #B24745 and the sign blue equals the first Tableau 10 colour #4E79A7.",
+  "_notes": "Colour vision: the group order passed this skill's own validator (deuteranopia, protanopia; method in references/style-guide.md); no external claim exists. Greyscale: groups lie at L* 45-59 and the sign pair at L* 45 vs 50 [computed in the research note], so neither separates in greyscale; where a greyscale reader must recover the sign, carry it in position or in numbers."
+}

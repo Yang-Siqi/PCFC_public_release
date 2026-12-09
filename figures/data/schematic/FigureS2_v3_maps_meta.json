@@ -1,0 +1,152 @@
+{
+ "figure": "Figure S2 v3 (draft)",
+ "date": "2026-11-30",
+ "template": "whole-cohort group-balanced mean FC: equal-weight mean of ASD and TD mean FC, 1,392 participants, 100 Schaefer parcels",
+ "panel_A": {
+  "R": 100,
+  "R_selected_counts_pooled_15_fits": {
+   "100": 11,
+   "50": 4
+  },
+  "modes_shown": [
+   1,
+   2,
+   3,
+   100
+  ],
+  "k_shown": {
+   "k_1": -0.027985308734754542,
+   "k_2": 0.08206408497493772,
+   "k_3": -0.03293225801258008,
+   "k_100": -0.06898089947953387
+  },
+  "eigenvalues_shown": {
+   "lambda_1": 33.37237601555474,
+   "lambda_2": 8.671863201886971,
+   "lambda_3": 5.679345800853297,
+   "lambda_100": 0.07914030378439271
+  },
+  "k_range": [
+   -0.2041535837149509,
+   0.34397710802885856
+  ],
+  "sum_k2": 0.9999999999999999,
+  "reconstruction_max_abs_err": 3.191891195797325e-16,
+  "v_max": "average v_max (pooled 1,392, mean of the 15 sign-aligned CV fits), unit length"
+ },
+ "toy_modes": {
+  "rule": "two eigenmodes with the largest |k| of v_max (as v2); lower index = mode i; each signed so that k > 0 (also in A)",
+  "mode_i": {
+   "eigenmode": 8,
+   "sign_applied": -1.0,
+   "eigenvalue": 2.1326872283055494,
+   "k": 0.31321531315984064
+  },
+  "mode_j": {
+   "eigenmode": 25,
+   "sign_applied": -1.0,
+   "eigenvalue": 0.557126532936486,
+   "k": 0.34397710802885856
+  },
+  "top2_share_of_vmax": 0.21642408324571408,
+  "theta_of_fitted_vmax_in_ij_plane": 47.67993883275941
+ },
+ "toy_vs_fitted": {
+  "r_toy_vmax_with_fitted_vmax": 0.4571724225033782,
+  "r_toy_vmin_with_fitted_vmin": -0.0015846705545981693,
+  "k_vmin_on_modes_ij": [
+   0.16776603044216903,
+   0.10527949312703246
+  ]
+ },
+ "angles_deg": {
+  "theta_m90": -90.0,
+  "theta_m45": -45.0,
+  "theta_0": 0.0,
+  "theta_p45": 45.0,
+  "theta_p90": 90.0,
+  "theta_vmax": 58.34860072474934,
+  "theta_vmin": -58.34860072474934
+ },
+ "colour_limit": 0.12,
+ "clipped_fraction": {
+  "u_1": 0.02,
+  "u_2": 0.25,
+  "u_3": 0.17,
+  "u_100": 0.14,
+  "v_max_unit": 0.17,
+  "theta_m90": 0.24,
+  "theta_m45": 0.21,
+  "theta_0": 0.21,
+  "theta_p45": 0.23,
+  "theta_p90": 0.24,
+  "theta_vmax": 0.23,
+  "theta_vmin": 0.22
+ },
+ "spec": {
+  "Q_I": 1.0,
+  "Q_J": 0.38,
+  "RHO": 0.66,
+  "C_TD": 0.0,
+  "C_ASD": 0.4068513241959525,
+  "THETA_MAX": 58.34860072474934,
+  "THETA_MIN": -58.34860072474934,
+  "LAMBDA_MAX": 0.24812030075187969,
+  "LAMBDA_MIN": -0.4925373134328359,
+  "checks": {
+   "lambda_min": -0.4925373134328359,
+   "lambda_max": 0.24812030075187977,
+   "theta_min": -58.34860072474933,
+   "theta_max": 58.34860072474933,
+   "grid_theta_max": 58.34899999999999,
+   "grid_theta_min": -58.349000000000004,
+   "q_equal_at_0": 0.0,
+   "q_equal_at_90": 5.551115123125783e-17,
+   "q_equal_at_m90": 5.551115123125783e-17,
+   "period_180_max_err": 1.2212453270876722e-15,
+   "sinusoid_max_err": 4.440892098500626e-16,
+   "q_asd_range": [
+    0.17850415447996354,
+    1.2014958455200366
+   ],
+   "q_td_range": [
+    0.38,
+    1.0
+   ]
+  }
+ },
+ "checks": {
+  "eigenvalues_vs_file_max_abs": 1.4210854715202004e-14,
+  "eigenmodes_1_9_vs_file_max_abs": 1.4155343563970746e-15
+ },
+ "inputs": {
+  "template_fc": {
+   "path": "fig1_information_audit/data/template_FC_wholecohort_1392.csv",
+   "md5": "49f4f70003f15193343bbda27286b2a2"
+  },
+  "template_eigenvalues": {
+   "path": "fig1_information_audit/data/template_eigenvalues_wholecohort_1392.csv",
+   "md5": "0e59d99ad5555fa5c36df690ce5c93e7"
+  },
+  "template_eigenmodes_1_9": {
+   "path": "fig1_information_audit/data/template_eigenmodes_1_9_wholecohort_1392.csv",
+   "md5": "ce19fb25cc6f32f565092b7e094e2b0f"
+  },
+  "average_loading": {
+   "path": "core_code/results/abide1392/tables/fig2/average_loading.csv",
+   "md5": "71338b888b98c8a61dba30390cd34917"
+  },
+  "selected_settings_pooled": {
+   "path": "core_code/results/abide1392/tables/s1_selected_settings.csv",
+   "md5": "d734c5d62ce17bebf13d9d8c3da57f33"
+  },
+  "roi_order": {
+   "path": "common/roi_order.csv",
+   "md5": "648488b2956b118ed53e6ad0393546e2"
+  }
+ },
+ "outputs": [
+  "fig_si_schematic/data/FigureS2_v3_brain_maps.csv",
+  "fig_si_schematic/data/FigureS2_v3_coefficients.csv"
+ ]
+}

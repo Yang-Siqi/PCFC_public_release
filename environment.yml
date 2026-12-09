@@ -1,0 +1,17 @@
+name: pcfc
+channels:
+  - conda-forge
+dependencies:
+  - python=3.13.9
+  - numpy=2.3.5
+  - scipy=1.16.3
+  - pandas=2.3.3
+  - matplotlib=3.10.6
+  - nibabel=5.4.2
+  - scikit-image=0.25.2
+  - pillow=12.0.0
+  - pip
+  - pytest
+  - nilearn=0.12.1
+  - pip:
+      - PyMuPDF==1.27.2.3

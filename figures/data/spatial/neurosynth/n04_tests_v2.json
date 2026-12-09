@@ -1,0 +1,144 @@
+{
+  "frozen_utc": "2026-10-28T16:47:23.082796+00:00",
+  "inputs_unchanged_since_freeze_except_moran_nulls": {
+    "preregistration": true,
+    "terms_123": true,
+    "terms_supp5": true,
+    "terms_128_nearestvoxel": true,
+    "target_maps": true,
+    "reference_maps": true,
+    "spin_indices": true,
+    "moran_qa_stage1": true,
+    "average_loading": true
+  },
+  "moran_nulls": "<scratch folder>",
+  "moran_nulls_sha256": "27ccfbb5eebb1d692753f70074bbcdb0ccc1f8c58875f30a83ce314ef16b1e60",
+  "stage1": "<authors' release folder>/fig5_biology_context/data/stage1_tests_v2.csv",
+  "n_moran": 100000,
+  "orientation": {
+    "a_max": -1.0,
+    "v_max": -1.0,
+    "a_min": 1.0,
+    "v_min": 1.0
+  },
+  "spin_QA_limited": {
+    "a_max": false,
+    "v_max": false,
+    "a_min": true,
+    "v_min": false
+  },
+  "receptor_max_abs_diff_r_vs_stage1_v4": 9.020562075079397e-17,
+  "receptor_max_abs_diff_p_spin_vs_stage1_v4": 1.1102230246251565e-16,
+  "receptor_max_abs_diff_p_moran_vs_stage1_same_config": 1.1102230246251565e-16,
+  "receptor_max_abs_diff_p_moran_vs_v4_old_nulls_logged_only": 0.15930703606672555,
+  "receptor_n_nominal_p_spin_05": 9,
+  "receptor_expected_nominal": 4.0,
+  "r_GABAa_G1": -0.06089553833531822,
+  "receptor_amax_hits": [
+    [
+      "GABAa",
+      -0.3317,
+      0.0239,
+      0.0121
+    ],
+    [
+      "G1",
+      0.305,
+      0.0433,
+      0.0094
+    ]
+  ],
+  "decision": {
+    "criterion_A_any_F1_q_lt_05": true,
+    "criterion_B_profile_and_beyond_G1": true,
+    "B_parts": {
+      "S_top10_p_spin": 0.027997200279972004,
+      "S_top10_p_moran": 0.0013099869001309988,
+      "S_top10_partial_G1_p_spin": 0.0007999200079992001
+    },
+    "verdict": "MAIN",
+    "A_survivors": [
+      [
+        "communication",
+        0.554,
+        0.0394,
+        0.0015
+      ],
+      [
+        "inference",
+        0.341,
+        0.0394,
+        0.0329
+      ],
+      [
+        "interference",
+        -0.446,
+        0.0394,
+        0.0017
+      ],
+      [
+        "knowledge",
+        0.462,
+        0.0394,
+        0.0168
+      ],
+      [
+        "socialcognition",
+        0.505,
+        0.0394,
+        0.0019
+      ]
+    ]
+  },
+  "inputs": {
+    "fig_neuro_context/data/frozen_params_neurosynth.json": {
+      "path": "<authors' results folder>\\fig_neuro_context\\data\\frozen_params_neurosynth.json",
+      "md5": "c6c2d8e5998979a22bc1879bfc8ae8f0"
+    },
+    "fig_neuro_context/report/PREREGISTRATION.md": {
+      "path": "<authors' results folder>\\fig_neuro_context\\report\\PREREGISTRATION.md",
+      "md5": "00b63e796112d41b675c08b9011af634"
+    },
+    "fig_neuro_context/data/neurosynth_terms_123_schaefer100.csv": {
+      "path": "<authors' release folder>\\fig_neuro_context\\data\\neurosynth_terms_123_schaefer100.csv",
+      "md5": "059ee7805d84eb9ebdbc13f31d05d945"
+    },
+    "fig_neuro_context/data/neurosynth_terms_supp5_schaefer100.csv": {
+      "path": "<authors' results folder>\\fig_neuro_context\\data\\neurosynth_terms_supp5_schaefer100.csv",
+      "md5": "0e58ea28d182ace18fdf8d3f0f9e9269"
+    },
+    "fig_neuro_context/data/neurosynth_terms_128_nearestvoxel_schaefer100.csv": {
+      "path": "<authors' results folder>\\fig_neuro_context\\data\\neurosynth_terms_128_nearestvoxel_schaefer100.csv",
+      "md5": "4849aeec3147da45af690d5d85944745"
+    },
+    "fig5_biology_context/data/target_maps_all100.csv": {
+      "path": "<authors' release folder>\\fig5_biology_context\\data\\target_maps_all100.csv",
+      "md5": "b713fa979a9b4a827706e12f702a260f"
+    },
+    "fig5_biology_context/data/reference_maps_all100.csv": {
+      "path": "<authors' release folder>\\fig5_biology_context\\data\\reference_maps_all100.csv",
+      "md5": "ca5ed83e6a2da6a955ff8c599c138eaf"
+    },
+    "fig5_biology_context/data/spin_indices_stage1.npz": {
+      "path": "<authors' results folder>\\fig5_biology_context\\data\\spin_indices_stage1.npz",
+      "md5": "21553c601ad2f8a354e5b950e71d24d5"
+    },
+    "fig5_biology_context/data/moran_qa.csv": {
+      "path": "<authors' results folder>\\fig5_biology_context\\data\\moran_qa.csv",
+      "md5": "e2990f80e95ea38812c3dcfbe2129e8b"
+    },
+    "fig2_two_directions/data/average_loading.csv": {
+      "path": "<authors' release folder>\\fig2_two_directions\\data\\average_loading.csv",
+      "md5": "0058835225659dc0ed0d37fa0c6d3dd9"
+    },
+    "fig2_edges_to_patterns/v4/data/panel_c_receptor_tests.csv": {
+      "path": "<authors' results folder>\\fig2_edges_to_patterns\\v4\\data\\panel_c_receptor_tests.csv",
+      "md5": "1d88806742dbec99e0f03b6141c89935"
+    },
+    "fig_neuro_context/data/term_list_128.csv": {
+      "path": "<authors' results folder>\\fig_neuro_context\\data\\term_list_128.csv",
+      "md5": "a3378bc1f7c9da69147d80afb90f2137"
+    }
+  },
+  "seconds": 12.5
+}

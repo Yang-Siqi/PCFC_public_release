@@ -1,0 +1,32 @@
+part,row,Term,r,P_Moran,P_FDR,"r, G1 partialled"
+A,1,communication,0.55,<0.0001,0.005,0.54
+A,2,social cognition,0.50,<0.0001,0.002,0.42
+A,3,knowledge,0.46,0.0012,0.025,0.37
+A,4,morphology,0.39,0.0011,0.025,0.40
+A,5,face recognition,0.39,0.0035,0.049,0.39
+A,6,inference,0.34,0.0015,0.027,0.27
+A,7,effort,−0.32,0.0036,0.049,−0.32
+A,8,manipulation,−0.42,0.0006,0.018,−0.38
+A,9,interference,−0.45,0.00016,0.007,−0.43
+part,row,Term,r,P_Moran,P_FDR,"r, G1 partialled"
+B,1,expectancy,0.61,<0.0001,0.0002,0.62
+B,2,response inhibition,0.60,<0.0001,0.0002,0.60
+B,3,cognitive control,0.58,<0.0001,0.0002,0.63
+B,4,interference,0.57,<0.0001,0.0002,0.59
+B,5,working memory,0.55,<0.0001,0.0003,0.55
+B,6,maintenance,0.54,<0.0001,0.0002,0.53
+B,7,task difficulty,0.50,0.00013,0.001,0.49
+B,8,monitoring,0.47,<0.0001,0.0002,0.47
+B,9,response selection,0.47,<0.0001,0.0003,0.50
+B,10,rule,0.47,0.00012,0.001,0.47
+B,11,distraction,0.45,0.00019,0.001,0.45
+B,12,inhibition,0.44,<0.0001,0.0003,0.44
+B,13,updating,0.44,0.00047,0.003,0.44
+B,14,competition,0.39,<0.0001,0.0009,0.40
+B,15,attention †,0.38,0.0073,0.036,0.41
+B,16,sustained attention †,0.38,0.0036,0.021,0.38
+B,17,selective attention †,0.33,0.002,0.014,0.41
+B,18,strategy,0.33,0.0029,0.019,0.34
+B,19,other attention terms,,,,
+B,20,spatial attention †,0.27,0.015,0.065,0.33
+B,21,visual attention †,0.14,0.26,0.44,0.19

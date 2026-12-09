@@ -1,0 +1,736 @@
+feature,pair_id,model1,model2,r,value,metric,dimension
+full_fc_weights,combined_r1f0__combined_r1f1,combined_r1f0,combined_r1f1,0.8477285267943875,0.8477285267943875,Pearson r,4950
+pcfc_G,combined_r1f0__combined_r1f1,combined_r1f0,combined_r1f1,0.8042956572221259,0.8042956572221259,Pearson r,5050
+v_max,combined_r1f0__combined_r1f1,combined_r1f0,combined_r1f1,-0.9174595946712684,0.9174595946712684,absolute Pearson r,100
+v_min,combined_r1f0__combined_r1f1,combined_r1f0,combined_r1f1,0.8633227383329642,0.8633227383329642,absolute Pearson r,100
+fc_edge_loading,combined_r1f0__combined_r1f1,combined_r1f0,combined_r1f1,0.9460035677624795,0.9460035677624795,Pearson r,4950
+loading_max,combined_r1f0__combined_r1f1,combined_r1f0,combined_r1f1,-0.964189625287548,0.964189625287548,absolute Pearson r,100
+loading_min,combined_r1f0__combined_r1f1,combined_r1f0,combined_r1f1,0.9634481279118982,0.9634481279118982,absolute Pearson r,100
+full_fc_weights,combined_r1f0__combined_r1f2,combined_r1f0,combined_r1f2,0.8586206724336032,0.8586206724336032,Pearson r,4950
+pcfc_G,combined_r1f0__combined_r1f2,combined_r1f0,combined_r1f2,0.7694550041181313,0.7694550041181313,Pearson r,5050
+v_max,combined_r1f0__combined_r1f2,combined_r1f0,combined_r1f2,-0.8941284957448871,0.8941284957448871,absolute Pearson r,100
+v_min,combined_r1f0__combined_r1f2,combined_r1f0,combined_r1f2,-0.842896565707754,0.842896565707754,absolute Pearson r,100
+fc_edge_loading,combined_r1f0__combined_r1f2,combined_r1f0,combined_r1f2,0.9571738714334795,0.9571738714334795,Pearson r,4950
+loading_max,combined_r1f0__combined_r1f2,combined_r1f0,combined_r1f2,-0.9800702197130575,0.9800702197130575,absolute Pearson r,100
+loading_min,combined_r1f0__combined_r1f2,combined_r1f0,combined_r1f2,-0.9233296069003988,0.9233296069003988,absolute Pearson r,100
+full_fc_weights,combined_r1f0__combined_r1f3,combined_r1f0,combined_r1f3,0.7449214588510812,0.7449214588510812,Pearson r,4950
+pcfc_G,combined_r1f0__combined_r1f3,combined_r1f0,combined_r1f3,0.77353995446552,0.77353995446552,Pearson r,5050
+v_max,combined_r1f0__combined_r1f3,combined_r1f0,combined_r1f3,0.888996840155093,0.888996840155093,absolute Pearson r,100
+v_min,combined_r1f0__combined_r1f3,combined_r1f0,combined_r1f3,-0.8538365245680766,0.8538365245680766,absolute Pearson r,100
+fc_edge_loading,combined_r1f0__combined_r1f3,combined_r1f0,combined_r1f3,0.8890513154895996,0.8890513154895996,Pearson r,4950
+loading_max,combined_r1f0__combined_r1f3,combined_r1f0,combined_r1f3,0.9783470987519194,0.9783470987519194,absolute Pearson r,100
+loading_min,combined_r1f0__combined_r1f3,combined_r1f0,combined_r1f3,-0.9697263315270761,0.9697263315270761,absolute Pearson r,100
+full_fc_weights,combined_r1f0__combined_r1f4,combined_r1f0,combined_r1f4,0.8478028504964796,0.8478028504964796,Pearson r,4950
+pcfc_G,combined_r1f0__combined_r1f4,combined_r1f0,combined_r1f4,0.7965123312098216,0.7965123312098216,Pearson r,5050
+v_max,combined_r1f0__combined_r1f4,combined_r1f0,combined_r1f4,0.9094668587363526,0.9094668587363526,absolute Pearson r,100
+v_min,combined_r1f0__combined_r1f4,combined_r1f0,combined_r1f4,-0.8584499990790116,0.8584499990790116,absolute Pearson r,100
+fc_edge_loading,combined_r1f0__combined_r1f4,combined_r1f0,combined_r1f4,0.9193131980367067,0.9193131980367067,Pearson r,4950
+loading_max,combined_r1f0__combined_r1f4,combined_r1f0,combined_r1f4,0.9661263292971628,0.9661263292971628,absolute Pearson r,100
+loading_min,combined_r1f0__combined_r1f4,combined_r1f0,combined_r1f4,-0.9546132654498515,0.9546132654498515,absolute Pearson r,100
+full_fc_weights,combined_r1f0__combined_r2f0,combined_r1f0,combined_r2f0,0.8841084757476824,0.8841084757476824,Pearson r,4950
+pcfc_G,combined_r1f0__combined_r2f0,combined_r1f0,combined_r2f0,0.8967699260386582,0.8967699260386582,Pearson r,5050
+v_max,combined_r1f0__combined_r2f0,combined_r1f0,combined_r2f0,-0.963167685339442,0.963167685339442,absolute Pearson r,100
+v_min,combined_r1f0__combined_r2f0,combined_r1f0,combined_r2f0,-0.9097439660970829,0.9097439660970829,absolute Pearson r,100
+fc_edge_loading,combined_r1f0__combined_r2f0,combined_r1f0,combined_r2f0,0.9573811506838159,0.9573811506838159,Pearson r,4950
+loading_max,combined_r1f0__combined_r2f0,combined_r1f0,combined_r2f0,-0.9865773081004378,0.9865773081004378,absolute Pearson r,100
+loading_min,combined_r1f0__combined_r2f0,combined_r1f0,combined_r2f0,-0.9490368806639139,0.9490368806639139,absolute Pearson r,100
+full_fc_weights,combined_r1f0__combined_r2f1,combined_r1f0,combined_r2f1,0.8819699682764709,0.8819699682764709,Pearson r,4950
+pcfc_G,combined_r1f0__combined_r2f1,combined_r1f0,combined_r2f1,0.7784438539890585,0.7784438539890585,Pearson r,5050
+v_max,combined_r1f0__combined_r2f1,combined_r1f0,combined_r2f1,-0.9025434418715549,0.9025434418715549,absolute Pearson r,100
+v_min,combined_r1f0__combined_r2f1,combined_r1f0,combined_r2f1,0.8517119640617526,0.8517119640617526,absolute Pearson r,100
+fc_edge_loading,combined_r1f0__combined_r2f1,combined_r1f0,combined_r2f1,0.9502595480545231,0.9502595480545231,Pearson r,4950
+loading_max,combined_r1f0__combined_r2f1,combined_r1f0,combined_r2f1,-0.9829221437906349,0.9829221437906349,absolute Pearson r,100
+loading_min,combined_r1f0__combined_r2f1,combined_r1f0,combined_r2f1,0.9722247629412184,0.9722247629412184,absolute Pearson r,100
+full_fc_weights,combined_r1f0__combined_r2f2,combined_r1f0,combined_r2f2,0.8771602238005552,0.8771602238005552,Pearson r,4950
+pcfc_G,combined_r1f0__combined_r2f2,combined_r1f0,combined_r2f2,0.8141689383376693,0.8141689383376693,Pearson r,5050
+v_max,combined_r1f0__combined_r2f2,combined_r1f0,combined_r2f2,0.9087080222301701,0.9087080222301701,absolute Pearson r,100
+v_min,combined_r1f0__combined_r2f2,combined_r1f0,combined_r2f2,-0.8845778291146356,0.8845778291146356,absolute Pearson r,100
+fc_edge_loading,combined_r1f0__combined_r2f2,combined_r1f0,combined_r2f2,0.9397999082970226,0.9397999082970226,Pearson r,4950
+loading_max,combined_r1f0__combined_r2f2,combined_r1f0,combined_r2f2,0.959731252932249,0.959731252932249,absolute Pearson r,100
+loading_min,combined_r1f0__combined_r2f2,combined_r1f0,combined_r2f2,-0.9451369858399674,0.9451369858399674,absolute Pearson r,100
+full_fc_weights,combined_r1f0__combined_r2f3,combined_r1f0,combined_r2f3,0.8864538530935212,0.8864538530935212,Pearson r,4950
+pcfc_G,combined_r1f0__combined_r2f3,combined_r1f0,combined_r2f3,0.808843537551226,0.808843537551226,Pearson r,5050
+v_max,combined_r1f0__combined_r2f3,combined_r1f0,combined_r2f3,0.9096391600467362,0.9096391600467362,absolute Pearson r,100
+v_min,combined_r1f0__combined_r2f3,combined_r1f0,combined_r2f3,-0.887703204872977,0.887703204872977,absolute Pearson r,100
+fc_edge_loading,combined_r1f0__combined_r2f3,combined_r1f0,combined_r2f3,0.9534713018908965,0.9534713018908965,Pearson r,4950
+loading_max,combined_r1f0__combined_r2f3,combined_r1f0,combined_r2f3,0.9678265308386791,0.9678265308386791,absolute Pearson r,100
+loading_min,combined_r1f0__combined_r2f3,combined_r1f0,combined_r2f3,-0.9659825474148206,0.9659825474148206,absolute Pearson r,100
+full_fc_weights,combined_r1f0__combined_r2f4,combined_r1f0,combined_r2f4,0.8720556394483248,0.8720556394483248,Pearson r,4950
+pcfc_G,combined_r1f0__combined_r2f4,combined_r1f0,combined_r2f4,0.775511420705865,0.775511420705865,Pearson r,5050
+v_max,combined_r1f0__combined_r2f4,combined_r1f0,combined_r2f4,0.8937659517139067,0.8937659517139067,absolute Pearson r,100
+v_min,combined_r1f0__combined_r2f4,combined_r1f0,combined_r2f4,0.8542534175742112,0.8542534175742112,absolute Pearson r,100
+fc_edge_loading,combined_r1f0__combined_r2f4,combined_r1f0,combined_r2f4,0.925256018283119,0.925256018283119,Pearson r,4950
+loading_max,combined_r1f0__combined_r2f4,combined_r1f0,combined_r2f4,0.9822892215965484,0.9822892215965484,absolute Pearson r,100
+loading_min,combined_r1f0__combined_r2f4,combined_r1f0,combined_r2f4,0.9810470131350426,0.9810470131350426,absolute Pearson r,100
+full_fc_weights,combined_r1f0__combined_r3f0,combined_r1f0,combined_r3f0,0.8797137577129406,0.8797137577129406,Pearson r,4950
+pcfc_G,combined_r1f0__combined_r3f0,combined_r1f0,combined_r3f0,0.6403032282349151,0.6403032282349151,Pearson r,5050
+v_max,combined_r1f0__combined_r3f0,combined_r1f0,combined_r3f0,-0.9199464024975368,0.9199464024975368,absolute Pearson r,100
+v_min,combined_r1f0__combined_r3f0,combined_r1f0,combined_r3f0,0.5945628991172192,0.5945628991172192,absolute Pearson r,100
+fc_edge_loading,combined_r1f0__combined_r3f0,combined_r1f0,combined_r3f0,0.9480996617385347,0.9480996617385347,Pearson r,4950
+loading_max,combined_r1f0__combined_r3f0,combined_r1f0,combined_r3f0,-0.9622246647644691,0.9622246647644691,absolute Pearson r,100
+loading_min,combined_r1f0__combined_r3f0,combined_r1f0,combined_r3f0,0.7620892897184286,0.7620892897184286,absolute Pearson r,100
+full_fc_weights,combined_r1f0__combined_r3f1,combined_r1f0,combined_r3f1,0.8904719337985877,0.8904719337985877,Pearson r,4950
+pcfc_G,combined_r1f0__combined_r3f1,combined_r1f0,combined_r3f1,0.5039981705673288,0.5039981705673288,Pearson r,5050
+v_max,combined_r1f0__combined_r3f1,combined_r1f0,combined_r3f1,-0.7655890856713101,0.7655890856713101,absolute Pearson r,100
+v_min,combined_r1f0__combined_r3f1,combined_r1f0,combined_r3f1,-0.6125327071729961,0.6125327071729961,absolute Pearson r,100
+fc_edge_loading,combined_r1f0__combined_r3f1,combined_r1f0,combined_r3f1,0.9444031466435717,0.9444031466435717,Pearson r,4950
+loading_max,combined_r1f0__combined_r3f1,combined_r1f0,combined_r3f1,-0.9478227033340482,0.9478227033340482,absolute Pearson r,100
+loading_min,combined_r1f0__combined_r3f1,combined_r1f0,combined_r3f1,-0.7515870651837944,0.7515870651837944,absolute Pearson r,100
+full_fc_weights,combined_r1f0__combined_r3f2,combined_r1f0,combined_r3f2,0.8766884232826767,0.8766884232826767,Pearson r,4950
+pcfc_G,combined_r1f0__combined_r3f2,combined_r1f0,combined_r3f2,0.9109574608639163,0.9109574608639163,Pearson r,5050
+v_max,combined_r1f0__combined_r3f2,combined_r1f0,combined_r3f2,0.9676048931603115,0.9676048931603115,absolute Pearson r,100
+v_min,combined_r1f0__combined_r3f2,combined_r1f0,combined_r3f2,-0.9340503305198348,0.9340503305198348,absolute Pearson r,100
+fc_edge_loading,combined_r1f0__combined_r3f2,combined_r1f0,combined_r3f2,0.9280996462676889,0.9280996462676889,Pearson r,4950
+loading_max,combined_r1f0__combined_r3f2,combined_r1f0,combined_r3f2,0.9799168961445133,0.9799168961445133,absolute Pearson r,100
+loading_min,combined_r1f0__combined_r3f2,combined_r1f0,combined_r3f2,-0.9722078142035665,0.9722078142035665,absolute Pearson r,100
+full_fc_weights,combined_r1f0__combined_r3f3,combined_r1f0,combined_r3f3,0.87854902326907,0.87854902326907,Pearson r,4950
+pcfc_G,combined_r1f0__combined_r3f3,combined_r1f0,combined_r3f3,0.8414747111121769,0.8414747111121769,Pearson r,5050
+v_max,combined_r1f0__combined_r3f3,combined_r1f0,combined_r3f3,0.929380016223988,0.929380016223988,absolute Pearson r,100
+v_min,combined_r1f0__combined_r3f3,combined_r1f0,combined_r3f3,0.8915557861791966,0.8915557861791966,absolute Pearson r,100
+fc_edge_loading,combined_r1f0__combined_r3f3,combined_r1f0,combined_r3f3,0.9564947419988906,0.9564947419988906,Pearson r,4950
+loading_max,combined_r1f0__combined_r3f3,combined_r1f0,combined_r3f3,0.9834039610173045,0.9834039610173045,absolute Pearson r,100
+loading_min,combined_r1f0__combined_r3f3,combined_r1f0,combined_r3f3,0.9660549040495652,0.9660549040495652,absolute Pearson r,100
+full_fc_weights,combined_r1f0__combined_r3f4,combined_r1f0,combined_r3f4,0.8852995221575889,0.8852995221575889,Pearson r,4950
+pcfc_G,combined_r1f0__combined_r3f4,combined_r1f0,combined_r3f4,0.9239303222891884,0.9239303222891884,Pearson r,5050
+v_max,combined_r1f0__combined_r3f4,combined_r1f0,combined_r3f4,-0.9759151373022946,0.9759151373022946,absolute Pearson r,100
+v_min,combined_r1f0__combined_r3f4,combined_r1f0,combined_r3f4,0.9331100197516483,0.9331100197516483,absolute Pearson r,100
+fc_edge_loading,combined_r1f0__combined_r3f4,combined_r1f0,combined_r3f4,0.9408629381995648,0.9408629381995648,Pearson r,4950
+loading_max,combined_r1f0__combined_r3f4,combined_r1f0,combined_r3f4,-0.985419898353959,0.985419898353959,absolute Pearson r,100
+loading_min,combined_r1f0__combined_r3f4,combined_r1f0,combined_r3f4,0.9909168707134604,0.9909168707134604,absolute Pearson r,100
+full_fc_weights,combined_r1f1__combined_r1f2,combined_r1f1,combined_r1f2,0.8609921387363294,0.8609921387363294,Pearson r,4950
+pcfc_G,combined_r1f1__combined_r1f2,combined_r1f1,combined_r1f2,0.5989083265752941,0.5989083265752941,Pearson r,5050
+v_max,combined_r1f1__combined_r1f2,combined_r1f1,combined_r1f2,0.784460409279036,0.784460409279036,absolute Pearson r,100
+v_min,combined_r1f1__combined_r1f2,combined_r1f1,combined_r1f2,-0.7761209394768632,0.7761209394768632,absolute Pearson r,100
+fc_edge_loading,combined_r1f1__combined_r1f2,combined_r1f1,combined_r1f2,0.9573327454866724,0.9573327454866724,Pearson r,4950
+loading_max,combined_r1f1__combined_r1f2,combined_r1f1,combined_r1f2,0.9839780729580073,0.9839780729580073,absolute Pearson r,100
+loading_min,combined_r1f1__combined_r1f2,combined_r1f1,combined_r1f2,-0.9571530595305328,0.9571530595305328,absolute Pearson r,100
+full_fc_weights,combined_r1f1__combined_r1f3,combined_r1f1,combined_r1f3,0.7545389890015844,0.7545389890015844,Pearson r,4950
+pcfc_G,combined_r1f1__combined_r1f3,combined_r1f1,combined_r1f3,0.6107755344101009,0.6107755344101009,Pearson r,5050
+v_max,combined_r1f1__combined_r1f3,combined_r1f1,combined_r1f3,-0.7762615930481581,0.7762615930481581,absolute Pearson r,100
+v_min,combined_r1f1__combined_r1f3,combined_r1f1,combined_r1f3,-0.8093281322670103,0.8093281322670103,absolute Pearson r,100
+fc_edge_loading,combined_r1f1__combined_r1f3,combined_r1f1,combined_r1f3,0.9085071948080925,0.9085071948080925,Pearson r,4950
+loading_max,combined_r1f1__combined_r1f3,combined_r1f1,combined_r1f3,-0.9721173645883042,0.9721173645883042,absolute Pearson r,100
+loading_min,combined_r1f1__combined_r1f3,combined_r1f1,combined_r1f3,-0.9695321720869097,0.9695321720869097,absolute Pearson r,100
+full_fc_weights,combined_r1f1__combined_r1f4,combined_r1f1,combined_r1f4,0.8526334804567536,0.8526334804567536,Pearson r,4950
+pcfc_G,combined_r1f1__combined_r1f4,combined_r1f1,combined_r1f4,0.8378506149807611,0.8378506149807611,Pearson r,5050
+v_max,combined_r1f1__combined_r1f4,combined_r1f1,combined_r1f4,-0.9418228973887905,0.9418228973887905,absolute Pearson r,100
+v_min,combined_r1f1__combined_r1f4,combined_r1f1,combined_r1f4,-0.8594265561942728,0.8594265561942728,absolute Pearson r,100
+fc_edge_loading,combined_r1f1__combined_r1f4,combined_r1f1,combined_r1f4,0.9306436756457236,0.9306436756457236,Pearson r,4950
+loading_max,combined_r1f1__combined_r1f4,combined_r1f1,combined_r1f4,-0.9865225598901305,0.9865225598901305,absolute Pearson r,100
+loading_min,combined_r1f1__combined_r1f4,combined_r1f1,combined_r1f4,-0.9848872055244988,0.9848872055244988,absolute Pearson r,100
+full_fc_weights,combined_r1f1__combined_r2f0,combined_r1f1,combined_r2f0,0.8778903243591547,0.8778903243591547,Pearson r,4950
+pcfc_G,combined_r1f1__combined_r2f0,combined_r1f1,combined_r2f0,0.7843667130303064,0.7843667130303064,Pearson r,5050
+v_max,combined_r1f1__combined_r2f0,combined_r1f1,combined_r2f0,0.9075668814226551,0.9075668814226551,absolute Pearson r,100
+v_min,combined_r1f1__combined_r2f0,combined_r1f1,combined_r2f0,-0.8398615933154334,0.8398615933154334,absolute Pearson r,100
+fc_edge_loading,combined_r1f1__combined_r2f0,combined_r1f1,combined_r2f0,0.9339991204911312,0.9339991204911312,Pearson r,4950
+loading_max,combined_r1f1__combined_r2f0,combined_r1f1,combined_r2f0,0.9606010393001841,0.9606010393001841,absolute Pearson r,100
+loading_min,combined_r1f1__combined_r2f0,combined_r1f1,combined_r2f0,-0.8811958292035407,0.8811958292035407,absolute Pearson r,100
+full_fc_weights,combined_r1f1__combined_r2f1,combined_r1f1,combined_r2f1,0.8848058531995405,0.8848058531995405,Pearson r,4950
+pcfc_G,combined_r1f1__combined_r2f1,combined_r1f1,combined_r2f1,0.595270489331466,0.595270489331466,Pearson r,5050
+v_max,combined_r1f1__combined_r2f1,combined_r1f1,combined_r2f1,0.7845384641816983,0.7845384641816983,absolute Pearson r,100
+v_min,combined_r1f1__combined_r2f1,combined_r1f1,combined_r2f1,0.776109505144909,0.776109505144909,absolute Pearson r,100
+fc_edge_loading,combined_r1f1__combined_r2f1,combined_r1f1,combined_r2f1,0.9535118900673832,0.9535118900673832,Pearson r,4950
+loading_max,combined_r1f1__combined_r2f1,combined_r1f1,combined_r2f1,0.9783740748972023,0.9783740748972023,absolute Pearson r,100
+loading_min,combined_r1f1__combined_r2f1,combined_r1f1,combined_r2f1,0.9422496090435443,0.9422496090435443,absolute Pearson r,100
+full_fc_weights,combined_r1f1__combined_r2f2,combined_r1f1,combined_r2f2,0.8917954032101072,0.8917954032101072,Pearson r,4950
+pcfc_G,combined_r1f1__combined_r2f2,combined_r1f1,combined_r2f2,0.8773002204796084,0.8773002204796084,Pearson r,5050
+v_max,combined_r1f1__combined_r2f2,combined_r1f1,combined_r2f2,-0.9491774173591655,0.9491774173591655,absolute Pearson r,100
+v_min,combined_r1f1__combined_r2f2,combined_r1f1,combined_r2f2,-0.904756156980012,0.904756156980012,absolute Pearson r,100
+fc_edge_loading,combined_r1f1__combined_r2f2,combined_r1f1,combined_r2f2,0.9441485167928707,0.9441485167928707,Pearson r,4950
+loading_max,combined_r1f1__combined_r2f2,combined_r1f1,combined_r2f2,-0.9902246714104644,0.9902246714104644,absolute Pearson r,100
+loading_min,combined_r1f1__combined_r2f2,combined_r1f1,combined_r2f2,-0.9804919922704939,0.9804919922704939,absolute Pearson r,100
+full_fc_weights,combined_r1f1__combined_r2f3,combined_r1f1,combined_r2f3,0.8832430800214409,0.8832430800214409,Pearson r,4950
+pcfc_G,combined_r1f1__combined_r2f3,combined_r1f1,combined_r2f3,0.8890985816849284,0.8890985816849284,Pearson r,5050
+v_max,combined_r1f1__combined_r2f3,combined_r1f1,combined_r2f3,-0.9635342901650097,0.9635342901650097,absolute Pearson r,100
+v_min,combined_r1f1__combined_r2f3,combined_r1f1,combined_r2f3,-0.9063721598251676,0.9063721598251676,absolute Pearson r,100
+fc_edge_loading,combined_r1f1__combined_r2f3,combined_r1f1,combined_r2f3,0.9493092153159977,0.9493092153159977,Pearson r,4950
+loading_max,combined_r1f1__combined_r2f3,combined_r1f1,combined_r2f3,-0.9900788563281,0.9900788563281,absolute Pearson r,100
+loading_min,combined_r1f1__combined_r2f3,combined_r1f1,combined_r2f3,-0.9886010204817494,0.9886010204817494,absolute Pearson r,100
+full_fc_weights,combined_r1f1__combined_r2f4,combined_r1f1,combined_r2f4,0.8864724989883822,0.8864724989883822,Pearson r,4950
+pcfc_G,combined_r1f1__combined_r2f4,combined_r1f1,combined_r2f4,0.6271835659120357,0.6271835659120357,Pearson r,5050
+v_max,combined_r1f1__combined_r2f4,combined_r1f1,combined_r2f4,-0.7929656799249559,0.7929656799249559,absolute Pearson r,100
+v_min,combined_r1f1__combined_r2f4,combined_r1f1,combined_r2f4,0.8040355611552541,0.8040355611552541,absolute Pearson r,100
+fc_edge_loading,combined_r1f1__combined_r2f4,combined_r1f1,combined_r2f4,0.9541587920479758,0.9541587920479758,Pearson r,4950
+loading_max,combined_r1f1__combined_r2f4,combined_r1f1,combined_r2f4,-0.9811051800219617,0.9811051800219617,absolute Pearson r,100
+loading_min,combined_r1f1__combined_r2f4,combined_r1f1,combined_r2f4,0.9785053520848447,0.9785053520848447,absolute Pearson r,100
+full_fc_weights,combined_r1f1__combined_r3f0,combined_r1f1,combined_r3f0,0.890514624128766,0.890514624128766,Pearson r,4950
+pcfc_G,combined_r1f1__combined_r3f0,combined_r1f1,combined_r3f0,0.6662589616696282,0.6662589616696282,Pearson r,5050
+v_max,combined_r1f1__combined_r3f0,combined_r1f1,combined_r3f0,0.9563694985842965,0.9563694985842965,absolute Pearson r,100
+v_min,combined_r1f1__combined_r3f0,combined_r1f1,combined_r3f0,0.5107714836805499,0.5107714836805499,absolute Pearson r,100
+fc_edge_loading,combined_r1f1__combined_r3f0,combined_r1f1,combined_r3f0,0.9403518901552936,0.9403518901552936,Pearson r,4950
+loading_max,combined_r1f1__combined_r3f0,combined_r1f1,combined_r3f0,0.985594110235789,0.985594110235789,absolute Pearson r,100
+loading_min,combined_r1f1__combined_r3f0,combined_r1f1,combined_r3f0,0.6419489118776242,0.6419489118776242,absolute Pearson r,100
+full_fc_weights,combined_r1f1__combined_r3f1,combined_r1f1,combined_r3f1,0.8802911372634544,0.8802911372634544,Pearson r,4950
+pcfc_G,combined_r1f1__combined_r3f1,combined_r1f1,combined_r3f1,0.6674650358724197,0.6674650358724197,Pearson r,5050
+v_max,combined_r1f1__combined_r3f1,combined_r1f1,combined_r3f1,0.8704719317334975,0.8704719317334975,absolute Pearson r,100
+v_min,combined_r1f1__combined_r3f1,combined_r1f1,combined_r3f1,-0.6905144322145766,0.6905144322145766,absolute Pearson r,100
+fc_edge_loading,combined_r1f1__combined_r3f1,combined_r1f1,combined_r3f1,0.9400980820437516,0.9400980820437516,Pearson r,4950
+loading_max,combined_r1f1__combined_r3f1,combined_r1f1,combined_r3f1,0.9729637050569191,0.9729637050569191,absolute Pearson r,100
+loading_min,combined_r1f1__combined_r3f1,combined_r1f1,combined_r3f1,-0.8426027291044355,0.8426027291044355,absolute Pearson r,100
+full_fc_weights,combined_r1f1__combined_r3f2,combined_r1f1,combined_r3f2,0.8934288953813596,0.8934288953813596,Pearson r,4950
+pcfc_G,combined_r1f1__combined_r3f2,combined_r1f1,combined_r3f2,0.8036926205215826,0.8036926205215826,Pearson r,5050
+v_max,combined_r1f1__combined_r3f2,combined_r1f1,combined_r3f2,-0.9076975747575549,0.9076975747575549,absolute Pearson r,100
+v_min,combined_r1f1__combined_r3f2,combined_r1f1,combined_r3f2,-0.8870325220620954,0.8870325220620954,absolute Pearson r,100
+fc_edge_loading,combined_r1f1__combined_r3f2,combined_r1f1,combined_r3f2,0.9314903265814913,0.9314903265814913,Pearson r,4950
+loading_max,combined_r1f1__combined_r3f2,combined_r1f1,combined_r3f2,-0.9839211152879717,0.9839211152879717,absolute Pearson r,100
+loading_min,combined_r1f1__combined_r3f2,combined_r1f1,combined_r3f2,-0.9324825018074077,0.9324825018074077,absolute Pearson r,100
+full_fc_weights,combined_r1f1__combined_r3f3,combined_r1f1,combined_r3f3,0.8776232824928167,0.8776232824928167,Pearson r,4950
+pcfc_G,combined_r1f1__combined_r3f3,combined_r1f1,combined_r3f3,0.8802605342130145,0.8802605342130145,Pearson r,5050
+v_max,combined_r1f1__combined_r3f3,combined_r1f1,combined_r3f3,-0.9592314616601126,0.9592314616601126,absolute Pearson r,100
+v_min,combined_r1f1__combined_r3f3,combined_r1f1,combined_r3f3,0.8877507102339538,0.8877507102339538,absolute Pearson r,100
+fc_edge_loading,combined_r1f1__combined_r3f3,combined_r1f1,combined_r3f3,0.9545264823863011,0.9545264823863011,Pearson r,4950
+loading_max,combined_r1f1__combined_r3f3,combined_r1f1,combined_r3f3,-0.9876081270565422,0.9876081270565422,absolute Pearson r,100
+loading_min,combined_r1f1__combined_r3f3,combined_r1f1,combined_r3f3,0.9829249621210777,0.9829249621210777,absolute Pearson r,100
+full_fc_weights,combined_r1f1__combined_r3f4,combined_r1f1,combined_r3f4,0.8892501287290866,0.8892501287290866,Pearson r,4950
+pcfc_G,combined_r1f1__combined_r3f4,combined_r1f1,combined_r3f4,0.8077303993614657,0.8077303993614657,Pearson r,5050
+v_max,combined_r1f1__combined_r3f4,combined_r1f1,combined_r3f4,0.9017557034847651,0.9017557034847651,absolute Pearson r,100
+v_min,combined_r1f1__combined_r3f4,combined_r1f1,combined_r3f4,0.9029346051558768,0.9029346051558768,absolute Pearson r,100
+fc_edge_loading,combined_r1f1__combined_r3f4,combined_r1f1,combined_r3f4,0.963669854306285,0.963669854306285,Pearson r,4950
+loading_max,combined_r1f1__combined_r3f4,combined_r1f1,combined_r3f4,0.9699221539449491,0.9699221539449491,absolute Pearson r,100
+loading_min,combined_r1f1__combined_r3f4,combined_r1f1,combined_r3f4,0.9666254391899681,0.9666254391899681,absolute Pearson r,100
+full_fc_weights,combined_r1f2__combined_r1f3,combined_r1f2,combined_r1f3,0.7625764587281679,0.7625764587281679,Pearson r,4950
+pcfc_G,combined_r1f2__combined_r1f3,combined_r1f2,combined_r1f3,0.8693440556928137,0.8693440556928137,Pearson r,5050
+v_max,combined_r1f2__combined_r1f3,combined_r1f2,combined_r1f3,-0.9668209062233372,0.9668209062233372,absolute Pearson r,100
+v_min,combined_r1f2__combined_r1f3,combined_r1f2,combined_r1f3,0.8754598464544754,0.8754598464544754,absolute Pearson r,100
+fc_edge_loading,combined_r1f2__combined_r1f3,combined_r1f2,combined_r1f3,0.9073058615891854,0.9073058615891854,Pearson r,4950
+loading_max,combined_r1f2__combined_r1f3,combined_r1f2,combined_r1f3,-0.9875432330283673,0.9875432330283673,absolute Pearson r,100
+loading_min,combined_r1f2__combined_r1f3,combined_r1f2,combined_r1f3,0.9204631095328317,0.9204631095328317,absolute Pearson r,100
+full_fc_weights,combined_r1f2__combined_r1f4,combined_r1f2,combined_r1f4,0.8488966606029439,0.8488966606029439,Pearson r,4950
+pcfc_G,combined_r1f2__combined_r1f4,combined_r1f2,combined_r1f4,0.6095595979227677,0.6095595979227677,Pearson r,5050
+v_max,combined_r1f2__combined_r1f4,combined_r1f2,combined_r1f4,-0.7922778825905077,0.7922778825905077,absolute Pearson r,100
+v_min,combined_r1f2__combined_r1f4,combined_r1f2,combined_r1f4,0.781921050340412,0.781921050340412,absolute Pearson r,100
+fc_edge_loading,combined_r1f2__combined_r1f4,combined_r1f2,combined_r1f4,0.9282045310153628,0.9282045310153628,Pearson r,4950
+loading_max,combined_r1f2__combined_r1f4,combined_r1f2,combined_r1f4,-0.9812959811671935,0.9812959811671935,absolute Pearson r,100
+loading_min,combined_r1f2__combined_r1f4,combined_r1f2,combined_r1f4,0.9630791301686608,0.9630791301686608,absolute Pearson r,100
+full_fc_weights,combined_r1f2__combined_r2f0,combined_r1f2,combined_r2f0,0.8839622977325711,0.8839622977325711,Pearson r,4950
+pcfc_G,combined_r1f2__combined_r2f0,combined_r1f2,combined_r2f0,0.7296859276333603,0.7296859276333603,Pearson r,5050
+v_max,combined_r1f2__combined_r2f0,combined_r1f2,combined_r2f0,0.8934664535715795,0.8934664535715795,absolute Pearson r,100
+v_min,combined_r1f2__combined_r2f0,combined_r1f2,combined_r2f0,0.7681219039153745,0.7681219039153745,absolute Pearson r,100
+fc_edge_loading,combined_r1f2__combined_r2f0,combined_r1f2,combined_r2f0,0.9479299166002595,0.9479299166002595,Pearson r,4950
+loading_max,combined_r1f2__combined_r2f0,combined_r1f2,combined_r2f0,0.979249274547981,0.979249274547981,absolute Pearson r,100
+loading_min,combined_r1f2__combined_r2f0,combined_r1f2,combined_r2f0,0.8078557357217381,0.8078557357217381,absolute Pearson r,100
+full_fc_weights,combined_r1f2__combined_r2f1,combined_r1f2,combined_r2f1,0.8820336258790035,0.8820336258790035,Pearson r,4950
+pcfc_G,combined_r1f2__combined_r2f1,combined_r1f2,combined_r2f1,0.8700748983230921,0.8700748983230921,Pearson r,5050
+v_max,combined_r1f2__combined_r2f1,combined_r1f2,combined_r2f1,0.9715376328290946,0.9715376328290946,absolute Pearson r,100
+v_min,combined_r1f2__combined_r2f1,combined_r1f2,combined_r2f1,-0.8843035342372939,0.8843035342372939,absolute Pearson r,100
+fc_edge_loading,combined_r1f2__combined_r2f1,combined_r1f2,combined_r2f1,0.9531988531343079,0.9531988531343079,Pearson r,4950
+loading_max,combined_r1f2__combined_r2f1,combined_r1f2,combined_r2f1,0.9932909323854282,0.9932909323854282,absolute Pearson r,100
+loading_min,combined_r1f2__combined_r2f1,combined_r1f2,combined_r2f1,-0.8897352756569483,0.8897352756569483,absolute Pearson r,100
+full_fc_weights,combined_r1f2__combined_r2f2,combined_r1f2,combined_r2f2,0.8766304611188945,0.8766304611188945,Pearson r,4950
+pcfc_G,combined_r1f2__combined_r2f2,combined_r1f2,combined_r2f2,0.6204592620202277,0.6204592620202277,Pearson r,5050
+v_max,combined_r1f2__combined_r2f2,combined_r1f2,combined_r2f2,-0.7842049709260647,0.7842049709260647,absolute Pearson r,100
+v_min,combined_r1f2__combined_r2f2,combined_r1f2,combined_r2f2,0.8063790104920688,0.8063790104920688,absolute Pearson r,100
+fc_edge_loading,combined_r1f2__combined_r2f2,combined_r1f2,combined_r2f2,0.9511966810298954,0.9511966810298954,Pearson r,4950
+loading_max,combined_r1f2__combined_r2f2,combined_r1f2,combined_r2f2,-0.9789735896837155,0.9789735896837155,absolute Pearson r,100
+loading_min,combined_r1f2__combined_r2f2,combined_r1f2,combined_r2f2,0.972585917459801,0.972585917459801,absolute Pearson r,100
+full_fc_weights,combined_r1f2__combined_r2f3,combined_r1f2,combined_r2f3,0.880874208595705,0.880874208595705,Pearson r,4950
+pcfc_G,combined_r1f2__combined_r2f3,combined_r1f2,combined_r2f3,0.5807697812551721,0.5807697812551721,Pearson r,5050
+v_max,combined_r1f2__combined_r2f3,combined_r1f2,combined_r2f3,-0.7774218522614414,0.7774218522614414,absolute Pearson r,100
+v_min,combined_r1f2__combined_r2f3,combined_r1f2,combined_r2f3,0.7480946914752378,0.7480946914752378,absolute Pearson r,100
+fc_edge_loading,combined_r1f2__combined_r2f3,combined_r1f2,combined_r2f3,0.9500350798033277,0.9500350798033277,Pearson r,4950
+loading_max,combined_r1f2__combined_r2f3,combined_r1f2,combined_r2f3,-0.9813910546091823,0.9813910546091823,absolute Pearson r,100
+loading_min,combined_r1f2__combined_r2f3,combined_r1f2,combined_r2f3,0.9564477606388566,0.9564477606388566,absolute Pearson r,100
+full_fc_weights,combined_r1f2__combined_r2f4,combined_r1f2,combined_r2f4,0.9009910624921723,0.9009910624921723,Pearson r,4950
+pcfc_G,combined_r1f2__combined_r2f4,combined_r1f2,combined_r2f4,0.9048305371452834,0.9048305371452834,Pearson r,5050
+v_max,combined_r1f2__combined_r2f4,combined_r1f2,combined_r2f4,-0.9737359855166712,0.9737359855166712,absolute Pearson r,100
+v_min,combined_r1f2__combined_r2f4,combined_r1f2,combined_r2f4,-0.8985411849317266,0.8985411849317266,absolute Pearson r,100
+fc_edge_loading,combined_r1f2__combined_r2f4,combined_r1f2,combined_r2f4,0.9515140344855869,0.9515140344855869,Pearson r,4950
+loading_max,combined_r1f2__combined_r2f4,combined_r1f2,combined_r2f4,-0.9937757704751706,0.9937757704751706,absolute Pearson r,100
+loading_min,combined_r1f2__combined_r2f4,combined_r1f2,combined_r2f4,-0.940187313672408,0.940187313672408,absolute Pearson r,100
+full_fc_weights,combined_r1f2__combined_r3f0,combined_r1f2,combined_r3f0,0.8837723694418458,0.8837723694418458,Pearson r,4950
+pcfc_G,combined_r1f2__combined_r3f0,combined_r1f2,combined_r3f0,0.4479147007225582,0.4479147007225582,Pearson r,5050
+v_max,combined_r1f2__combined_r3f0,combined_r1f2,combined_r3f0,0.8029253626141178,0.8029253626141178,absolute Pearson r,100
+v_min,combined_r1f2__combined_r3f0,combined_r1f2,combined_r3f0,-0.3626361097699588,0.3626361097699588,absolute Pearson r,100
+fc_edge_loading,combined_r1f2__combined_r3f0,combined_r1f2,combined_r3f0,0.9531175592401788,0.9531175592401788,Pearson r,4950
+loading_max,combined_r1f2__combined_r3f0,combined_r1f2,combined_r3f0,0.9747261734357984,0.9747261734357984,absolute Pearson r,100
+loading_min,combined_r1f2__combined_r3f0,combined_r1f2,combined_r3f0,-0.5261216676130306,0.5261216676130306,absolute Pearson r,100
+full_fc_weights,combined_r1f2__combined_r3f1,combined_r1f2,combined_r3f1,0.8827233840586173,0.8827233840586173,Pearson r,4950
+pcfc_G,combined_r1f2__combined_r3f1,combined_r1f2,combined_r3f1,0.3450353825587346,0.3450353825587346,Pearson r,5050
+v_max,combined_r1f2__combined_r3f1,combined_r1f2,combined_r3f1,0.5943529655750956,0.5943529655750956,absolute Pearson r,100
+v_min,combined_r1f2__combined_r3f1,combined_r1f2,combined_r3f1,0.5984894046274487,0.5984894046274487,absolute Pearson r,100
+fc_edge_loading,combined_r1f2__combined_r3f1,combined_r1f2,combined_r3f1,0.9365216586201738,0.9365216586201738,Pearson r,4950
+loading_max,combined_r1f2__combined_r3f1,combined_r1f2,combined_r3f1,0.959999623391858,0.959999623391858,absolute Pearson r,100
+loading_min,combined_r1f2__combined_r3f1,combined_r1f2,combined_r3f1,0.8993776363221099,0.8993776363221099,absolute Pearson r,100
+full_fc_weights,combined_r1f2__combined_r3f2,combined_r1f2,combined_r3f2,0.8952177234772672,0.8952177234772672,Pearson r,4950
+pcfc_G,combined_r1f2__combined_r3f2,combined_r1f2,combined_r3f2,0.7464415448825978,0.7464415448825978,Pearson r,5050
+v_max,combined_r1f2__combined_r3f2,combined_r1f2,combined_r3f2,-0.9027655073854104,0.9027655073854104,absolute Pearson r,100
+v_min,combined_r1f2__combined_r3f2,combined_r1f2,combined_r3f2,0.8155769497264034,0.8155769497264034,absolute Pearson r,100
+fc_edge_loading,combined_r1f2__combined_r3f2,combined_r1f2,combined_r3f2,0.9372414220341193,0.9372414220341193,Pearson r,4950
+loading_max,combined_r1f2__combined_r3f2,combined_r1f2,combined_r3f2,-0.9883729726398541,0.9883729726398541,absolute Pearson r,100
+loading_min,combined_r1f2__combined_r3f2,combined_r1f2,combined_r3f2,0.8617176996043152,0.8617176996043152,absolute Pearson r,100
+full_fc_weights,combined_r1f2__combined_r3f3,combined_r1f2,combined_r3f3,0.8904644917714415,0.8904644917714415,Pearson r,4950
+pcfc_G,combined_r1f2__combined_r3f3,combined_r1f2,combined_r3f3,0.6427612893943639,0.6427612893943639,Pearson r,5050
+v_max,combined_r1f2__combined_r3f3,combined_r1f2,combined_r3f3,-0.7992603427624748,0.7992603427624748,absolute Pearson r,100
+v_min,combined_r1f2__combined_r3f3,combined_r1f2,combined_r3f3,-0.8132994522680463,0.8132994522680463,absolute Pearson r,100
+fc_edge_loading,combined_r1f2__combined_r3f3,combined_r1f2,combined_r3f3,0.9649464900041027,0.9649464900041027,Pearson r,4950
+loading_max,combined_r1f2__combined_r3f3,combined_r1f2,combined_r3f3,-0.9895796342832196,0.9895796342832196,absolute Pearson r,100
+loading_min,combined_r1f2__combined_r3f3,combined_r1f2,combined_r3f3,-0.9704478726666123,0.9704478726666123,absolute Pearson r,100
+full_fc_weights,combined_r1f2__combined_r3f4,combined_r1f2,combined_r3f4,0.8801047373907147,0.8801047373907147,Pearson r,4950
+pcfc_G,combined_r1f2__combined_r3f4,combined_r1f2,combined_r3f4,0.7589862401679884,0.7589862401679884,Pearson r,5050
+v_max,combined_r1f2__combined_r3f4,combined_r1f2,combined_r3f4,0.895038221783593,0.895038221783593,absolute Pearson r,100
+v_min,combined_r1f2__combined_r3f4,combined_r1f2,combined_r3f4,-0.8355192164762175,0.8355192164762175,absolute Pearson r,100
+fc_edge_loading,combined_r1f2__combined_r3f4,combined_r1f2,combined_r3f4,0.9551319382208245,0.9551319382208245,Pearson r,4950
+loading_max,combined_r1f2__combined_r3f4,combined_r1f2,combined_r3f4,0.9850944755514948,0.9850944755514948,absolute Pearson r,100
+loading_min,combined_r1f2__combined_r3f4,combined_r1f2,combined_r3f4,-0.9080431265844361,0.9080431265844361,absolute Pearson r,100
+full_fc_weights,combined_r1f3__combined_r1f4,combined_r1f3,combined_r1f4,0.761717899945506,0.761717899945506,Pearson r,4950
+pcfc_G,combined_r1f3__combined_r1f4,combined_r1f3,combined_r1f4,0.5904007656403096,0.5904007656403096,Pearson r,5050
+v_max,combined_r1f3__combined_r1f4,combined_r1f3,combined_r1f4,0.787664737161429,0.787664737161429,absolute Pearson r,100
+v_min,combined_r1f3__combined_r1f4,combined_r1f3,combined_r1f4,0.7499004483532825,0.7499004483532825,absolute Pearson r,100
+fc_edge_loading,combined_r1f3__combined_r1f4,combined_r1f3,combined_r1f4,0.8949284148757595,0.8949284148757595,Pearson r,4950
+loading_max,combined_r1f3__combined_r1f4,combined_r1f3,combined_r1f4,0.9751119787597161,0.9751119787597161,absolute Pearson r,100
+loading_min,combined_r1f3__combined_r1f4,combined_r1f3,combined_r1f4,0.965463230120411,0.965463230120411,absolute Pearson r,100
+full_fc_weights,combined_r1f3__combined_r2f0,combined_r1f3,combined_r2f0,0.7810443972732763,0.7810443972732763,Pearson r,4950
+pcfc_G,combined_r1f3__combined_r2f0,combined_r1f3,combined_r2f0,0.7682974103766257,0.7682974103766257,Pearson r,5050
+v_max,combined_r1f3__combined_r2f0,combined_r1f3,combined_r2f0,-0.8867832981248199,0.8867832981248199,absolute Pearson r,100
+v_min,combined_r1f3__combined_r2f0,combined_r1f3,combined_r2f0,0.86657733008855,0.86657733008855,absolute Pearson r,100
+fc_edge_loading,combined_r1f3__combined_r2f0,combined_r1f3,combined_r2f0,0.8897369070760719,0.8897369070760719,Pearson r,4950
+loading_max,combined_r1f3__combined_r2f0,combined_r1f3,combined_r2f0,-0.9858153965632578,0.9858153965632578,absolute Pearson r,100
+loading_min,combined_r1f3__combined_r2f0,combined_r1f3,combined_r2f0,0.9493815938167923,0.9493815938167923,absolute Pearson r,100
+full_fc_weights,combined_r1f3__combined_r2f1,combined_r1f3,combined_r2f1,0.7891357624471607,0.7891357624471607,Pearson r,4950
+pcfc_G,combined_r1f3__combined_r2f1,combined_r1f3,combined_r2f1,0.9093953267085391,0.9093953267085391,Pearson r,5050
+v_max,combined_r1f3__combined_r2f1,combined_r1f3,combined_r2f1,-0.9659331027328113,0.9659331027328113,absolute Pearson r,100
+v_min,combined_r1f3__combined_r2f1,combined_r1f3,combined_r2f1,-0.9378891390795533,0.9378891390795533,absolute Pearson r,100
+fc_edge_loading,combined_r1f3__combined_r2f1,combined_r1f3,combined_r2f1,0.9270376658846612,0.9270376658846612,Pearson r,4950
+loading_max,combined_r1f3__combined_r2f1,combined_r1f3,combined_r2f1,-0.9879749820403598,0.9879749820403598,absolute Pearson r,100
+loading_min,combined_r1f3__combined_r2f1,combined_r1f3,combined_r2f1,-0.9819814965820413,0.9819814965820413,absolute Pearson r,100
+full_fc_weights,combined_r1f3__combined_r2f2,combined_r1f3,combined_r2f2,0.7843269686420385,0.7843269686420385,Pearson r,4950
+pcfc_G,combined_r1f3__combined_r2f2,combined_r1f3,combined_r2f2,0.6011184143473192,0.6011184143473192,Pearson r,5050
+v_max,combined_r1f3__combined_r2f2,combined_r1f3,combined_r2f2,0.7760291899681645,0.7760291899681645,absolute Pearson r,100
+v_min,combined_r1f3__combined_r2f2,combined_r1f3,combined_r2f2,0.7802927787429749,0.7802927787429749,absolute Pearson r,100
+fc_edge_loading,combined_r1f3__combined_r2f2,combined_r1f3,combined_r2f2,0.8922096632900031,0.8922096632900031,Pearson r,4950
+loading_max,combined_r1f3__combined_r2f2,combined_r1f3,combined_r2f2,0.9615986021157565,0.9615986021157565,absolute Pearson r,100
+loading_min,combined_r1f3__combined_r2f2,combined_r1f3,combined_r2f2,0.9522162464651148,0.9522162464651148,absolute Pearson r,100
+full_fc_weights,combined_r1f3__combined_r2f3,combined_r1f3,combined_r2f3,0.7877218428098619,0.7877218428098619,Pearson r,4950
+pcfc_G,combined_r1f3__combined_r2f3,combined_r1f3,combined_r2f3,0.5867297553174008,0.5867297553174008,Pearson r,5050
+v_max,combined_r1f3__combined_r2f3,combined_r1f3,combined_r2f3,0.7804698535207996,0.7804698535207996,absolute Pearson r,100
+v_min,combined_r1f3__combined_r2f3,combined_r1f3,combined_r2f3,0.7493372488172975,0.7493372488172975,absolute Pearson r,100
+fc_edge_loading,combined_r1f3__combined_r2f3,combined_r1f3,combined_r2f3,0.911105323509986,0.911105323509986,Pearson r,4950
+loading_max,combined_r1f3__combined_r2f3,combined_r1f3,combined_r2f3,0.9803304093520292,0.9803304093520292,absolute Pearson r,100
+loading_min,combined_r1f3__combined_r2f3,combined_r1f3,combined_r2f3,0.9698357175169339,0.9698357175169339,absolute Pearson r,100
+full_fc_weights,combined_r1f3__combined_r2f4,combined_r1f3,combined_r2f4,0.7951554134885273,0.7951554134885273,Pearson r,4950
+pcfc_G,combined_r1f3__combined_r2f4,combined_r1f3,combined_r2f4,0.9139159383243012,0.9139159383243012,Pearson r,5050
+v_max,combined_r1f3__combined_r2f4,combined_r1f3,combined_r2f4,0.966424806839884,0.966424806839884,absolute Pearson r,100
+v_min,combined_r1f3__combined_r2f4,combined_r1f3,combined_r2f4,-0.943804676077734,0.943804676077734,absolute Pearson r,100
+fc_edge_loading,combined_r1f3__combined_r2f4,combined_r1f3,combined_r2f4,0.9130419252416324,0.9130419252416324,Pearson r,4950
+loading_max,combined_r1f3__combined_r2f4,combined_r1f3,combined_r2f4,0.9888978961987711,0.9888978961987711,absolute Pearson r,100
+loading_min,combined_r1f3__combined_r2f4,combined_r1f3,combined_r2f4,-0.9817606998065479,0.9817606998065479,absolute Pearson r,100
+full_fc_weights,combined_r1f3__combined_r3f0,combined_r1f3,combined_r3f0,0.8024710426990777,0.8024710426990777,Pearson r,4950
+pcfc_G,combined_r1f3__combined_r3f0,combined_r1f3,combined_r3f0,0.4831595209596097,0.4831595209596097,Pearson r,5050
+v_max,combined_r1f3__combined_r3f0,combined_r1f3,combined_r3f0,-0.790475124247186,0.790475124247186,absolute Pearson r,100
+v_min,combined_r1f3__combined_r3f0,combined_r1f3,combined_r3f0,-0.5506627439442167,0.5506627439442167,absolute Pearson r,100
+fc_edge_loading,combined_r1f3__combined_r3f0,combined_r1f3,combined_r3f0,0.9201951626691399,0.9201951626691399,Pearson r,4950
+loading_max,combined_r1f3__combined_r3f0,combined_r1f3,combined_r3f0,-0.9671984343988078,0.9671984343988078,absolute Pearson r,100
+loading_min,combined_r1f3__combined_r3f0,combined_r1f3,combined_r3f0,-0.7723519084159209,0.7723519084159209,absolute Pearson r,100
+full_fc_weights,combined_r1f3__combined_r3f1,combined_r1f3,combined_r3f1,0.7927929813305573,0.7927929813305573,Pearson r,4950
+pcfc_G,combined_r1f3__combined_r3f1,combined_r1f3,combined_r3f1,0.304823129907505,0.304823129907505,Pearson r,5050
+v_max,combined_r1f3__combined_r3f1,combined_r1f3,combined_r3f1,-0.5902647531542468,0.5902647531542468,absolute Pearson r,100
+v_min,combined_r1f3__combined_r3f1,combined_r1f3,combined_r3f1,0.49973149805688155,0.49973149805688155,absolute Pearson r,100
+fc_edge_loading,combined_r1f3__combined_r3f1,combined_r1f3,combined_r3f1,0.8656705937542619,0.8656705937542619,Pearson r,4950
+loading_max,combined_r1f3__combined_r3f1,combined_r1f3,combined_r3f1,-0.9522241462924288,0.9522241462924288,absolute Pearson r,100
+loading_min,combined_r1f3__combined_r3f1,combined_r1f3,combined_r3f1,0.7793887280170725,0.7793887280170725,absolute Pearson r,100
+full_fc_weights,combined_r1f3__combined_r3f2,combined_r1f3,combined_r3f2,0.7856557653871596,0.7856557653871596,Pearson r,4950
+pcfc_G,combined_r1f3__combined_r3f2,combined_r1f3,combined_r3f2,0.7965320576248249,0.7965320576248249,Pearson r,5050
+v_max,combined_r1f3__combined_r3f2,combined_r1f3,combined_r3f2,0.8937977202005892,0.8937977202005892,absolute Pearson r,100
+v_min,combined_r1f3__combined_r3f2,combined_r1f3,combined_r3f2,0.8939039172845865,0.8939039172845865,absolute Pearson r,100
+fc_edge_loading,combined_r1f3__combined_r3f2,combined_r1f3,combined_r3f2,0.9180662775060681,0.9180662775060681,Pearson r,4950
+loading_max,combined_r1f3__combined_r3f2,combined_r1f3,combined_r3f2,0.9863761684139118,0.9863761684139118,absolute Pearson r,100
+loading_min,combined_r1f3__combined_r3f2,combined_r1f3,combined_r3f2,0.9798416704854176,0.9798416704854176,absolute Pearson r,100
+full_fc_weights,combined_r1f3__combined_r3f3,combined_r1f3,combined_r3f3,0.7812302143276679,0.7812302143276679,Pearson r,4950
+pcfc_G,combined_r1f3__combined_r3f3,combined_r1f3,combined_r3f3,0.6203023340997159,0.6203023340997159,Pearson r,5050
+v_max,combined_r1f3__combined_r3f3,combined_r1f3,combined_r3f3,0.7909457300347583,0.7909457300347583,absolute Pearson r,100
+v_min,combined_r1f3__combined_r3f3,combined_r1f3,combined_r3f3,-0.7940753760566481,0.7940753760566481,absolute Pearson r,100
+fc_edge_loading,combined_r1f3__combined_r3f3,combined_r1f3,combined_r3f3,0.9152214450337007,0.9152214450337007,Pearson r,4950
+loading_max,combined_r1f3__combined_r3f3,combined_r1f3,combined_r3f3,0.9846448950223918,0.9846448950223918,absolute Pearson r,100
+loading_min,combined_r1f3__combined_r3f3,combined_r1f3,combined_r3f3,-0.9537508456769531,0.9537508456769531,absolute Pearson r,100
+full_fc_weights,combined_r1f3__combined_r3f4,combined_r1f3,combined_r3f4,0.7858537879209188,0.7858537879209188,Pearson r,4950
+pcfc_G,combined_r1f3__combined_r3f4,combined_r1f3,combined_r3f4,0.8091101661746309,0.8091101661746309,Pearson r,5050
+v_max,combined_r1f3__combined_r3f4,combined_r1f3,combined_r3f4,-0.9025473753612072,0.9025473753612072,absolute Pearson r,100
+v_min,combined_r1f3__combined_r3f4,combined_r1f3,combined_r3f4,-0.8940984503096218,0.8940984503096218,absolute Pearson r,100
+fc_edge_loading,combined_r1f3__combined_r3f4,combined_r1f3,combined_r3f4,0.9086845699307159,0.9086845699307159,Pearson r,4950
+loading_max,combined_r1f3__combined_r3f4,combined_r1f3,combined_r3f4,-0.9783661642846702,0.9783661642846702,absolute Pearson r,100
+loading_min,combined_r1f3__combined_r3f4,combined_r1f3,combined_r3f4,-0.9810782050499364,0.9810782050499364,absolute Pearson r,100
+full_fc_weights,combined_r1f4__combined_r2f0,combined_r1f4,combined_r2f0,0.8702026785283941,0.8702026785283941,Pearson r,4950
+pcfc_G,combined_r1f4__combined_r2f0,combined_r1f4,combined_r2f0,0.7815343584394299,0.7815343584394299,Pearson r,5050
+v_max,combined_r1f4__combined_r2f0,combined_r1f4,combined_r2f0,-0.9109205522116944,0.9109205522116944,absolute Pearson r,100
+v_min,combined_r1f4__combined_r2f0,combined_r1f4,combined_r2f0,0.8244511981244498,0.8244511981244498,absolute Pearson r,100
+fc_edge_loading,combined_r1f4__combined_r2f0,combined_r1f4,combined_r2f0,0.9307612080805782,0.9307612080805782,Pearson r,4950
+loading_max,combined_r1f4__combined_r2f0,combined_r1f4,combined_r2f0,-0.9726871205791564,0.9726871205791564,absolute Pearson r,100
+loading_min,combined_r1f4__combined_r2f0,combined_r1f4,combined_r2f0,0.8749496866203046,0.8749496866203046,absolute Pearson r,100
+full_fc_weights,combined_r1f4__combined_r2f1,combined_r1f4,combined_r2f1,0.8847698583769904,0.8847698583769904,Pearson r,4950
+pcfc_G,combined_r1f4__combined_r2f1,combined_r1f4,combined_r2f1,0.6060974426175867,0.6060974426175867,Pearson r,5050
+v_max,combined_r1f4__combined_r2f1,combined_r1f4,combined_r2f1,-0.8029584688472645,0.8029584688472645,absolute Pearson r,100
+v_min,combined_r1f4__combined_r2f1,combined_r1f4,combined_r2f1,-0.7527593785462822,0.7527593785462822,absolute Pearson r,100
+fc_edge_loading,combined_r1f4__combined_r2f1,combined_r1f4,combined_r2f1,0.9474183034626407,0.9474183034626407,Pearson r,4950
+loading_max,combined_r1f4__combined_r2f1,combined_r1f4,combined_r2f1,-0.9812324460020306,0.9812324460020306,absolute Pearson r,100
+loading_min,combined_r1f4__combined_r2f1,combined_r1f4,combined_r2f1,-0.9428232426887438,0.9428232426887438,absolute Pearson r,100
+full_fc_weights,combined_r1f4__combined_r2f2,combined_r1f4,combined_r2f2,0.8861499302981978,0.8861499302981978,Pearson r,4950
+pcfc_G,combined_r1f4__combined_r2f2,combined_r1f4,combined_r2f2,0.8860698031571902,0.8860698031571902,Pearson r,5050
+v_max,combined_r1f4__combined_r2f2,combined_r1f4,combined_r2f2,0.9556797719381087,0.9556797719381087,absolute Pearson r,100
+v_min,combined_r1f4__combined_r2f2,combined_r1f4,combined_r2f2,0.9112163493385591,0.9112163493385591,absolute Pearson r,100
+fc_edge_loading,combined_r1f4__combined_r2f2,combined_r1f4,combined_r2f2,0.9342594213085328,0.9342594213085328,Pearson r,4950
+loading_max,combined_r1f4__combined_r2f2,combined_r1f4,combined_r2f2,0.9893680225115155,0.9893680225115155,absolute Pearson r,100
+loading_min,combined_r1f4__combined_r2f2,combined_r1f4,combined_r2f2,0.9874955103324509,0.9874955103324509,absolute Pearson r,100
+full_fc_weights,combined_r1f4__combined_r2f3,combined_r1f4,combined_r2f3,0.8760762905860368,0.8760762905860368,Pearson r,4950
+pcfc_G,combined_r1f4__combined_r2f3,combined_r1f4,combined_r2f3,0.8625581699625539,0.8625581699625539,Pearson r,5050
+v_max,combined_r1f4__combined_r2f3,combined_r1f4,combined_r2f3,0.945167225538526,0.945167225538526,absolute Pearson r,100
+v_min,combined_r1f4__combined_r2f3,combined_r1f4,combined_r2f3,0.8955176467488093,0.8955176467488093,absolute Pearson r,100
+fc_edge_loading,combined_r1f4__combined_r2f3,combined_r1f4,combined_r2f3,0.9034421510209353,0.9034421510209353,Pearson r,4950
+loading_max,combined_r1f4__combined_r2f3,combined_r1f4,combined_r2f3,0.9866758417222828,0.9866758417222828,absolute Pearson r,100
+loading_min,combined_r1f4__combined_r2f3,combined_r1f4,combined_r2f3,0.9932247725011739,0.9932247725011739,absolute Pearson r,100
+full_fc_weights,combined_r1f4__combined_r2f4,combined_r1f4,combined_r2f4,0.8809154942761639,0.8809154942761639,Pearson r,4950
+pcfc_G,combined_r1f4__combined_r2f4,combined_r1f4,combined_r2f4,0.6108533204354913,0.6108533204354913,Pearson r,5050
+v_max,combined_r1f4__combined_r2f4,combined_r1f4,combined_r2f4,0.8058035762478631,0.8058035762478631,absolute Pearson r,100
+v_min,combined_r1f4__combined_r2f4,combined_r1f4,combined_r2f4,-0.7508879582660203,0.7508879582660203,absolute Pearson r,100
+fc_edge_loading,combined_r1f4__combined_r2f4,combined_r1f4,combined_r2f4,0.9345101746862552,0.9345101746862552,Pearson r,4950
+loading_max,combined_r1f4__combined_r2f4,combined_r1f4,combined_r2f4,0.9832856611527128,0.9832856611527128,absolute Pearson r,100
+loading_min,combined_r1f4__combined_r2f4,combined_r1f4,combined_r2f4,-0.9642751772997422,0.9642751772997422,absolute Pearson r,100
+full_fc_weights,combined_r1f4__combined_r3f0,combined_r1f4,combined_r3f0,0.8837987513503179,0.8837987513503179,Pearson r,4950
+pcfc_G,combined_r1f4__combined_r3f0,combined_r1f4,combined_r3f0,0.6784025844024762,0.6784025844024762,Pearson r,5050
+v_max,combined_r1f4__combined_r3f0,combined_r1f4,combined_r3f0,-0.9573684699164903,0.9573684699164903,absolute Pearson r,100
+v_min,combined_r1f4__combined_r3f0,combined_r1f4,combined_r3f0,-0.5616595673413394,0.5616595673413394,absolute Pearson r,100
+fc_edge_loading,combined_r1f4__combined_r3f0,combined_r1f4,combined_r3f0,0.942235686125236,0.942235686125236,Pearson r,4950
+loading_max,combined_r1f4__combined_r3f0,combined_r1f4,combined_r3f0,-0.9828594118573482,0.9828594118573482,absolute Pearson r,100
+loading_min,combined_r1f4__combined_r3f0,combined_r1f4,combined_r3f0,-0.6520696187201515,0.6520696187201515,absolute Pearson r,100
+full_fc_weights,combined_r1f4__combined_r3f1,combined_r1f4,combined_r3f1,0.8850329378812176,0.8850329378812176,Pearson r,4950
+pcfc_G,combined_r1f4__combined_r3f1,combined_r1f4,combined_r3f1,0.6998893310743487,0.6998893310743487,Pearson r,5050
+v_max,combined_r1f4__combined_r3f1,combined_r1f4,combined_r3f1,-0.881547455237696,0.881547455237696,absolute Pearson r,100
+v_min,combined_r1f4__combined_r3f1,combined_r1f4,combined_r3f1,0.7652695682082592,0.7652695682082592,absolute Pearson r,100
+fc_edge_loading,combined_r1f4__combined_r3f1,combined_r1f4,combined_r3f1,0.9301773016661772,0.9301773016661772,Pearson r,4950
+loading_max,combined_r1f4__combined_r3f1,combined_r1f4,combined_r3f1,-0.9822831065721676,0.9822831065721676,absolute Pearson r,100
+loading_min,combined_r1f4__combined_r3f1,combined_r1f4,combined_r3f1,0.8879351764264339,0.8879351764264339,absolute Pearson r,100
+full_fc_weights,combined_r1f4__combined_r3f2,combined_r1f4,combined_r3f2,0.8794063764094564,0.8794063764094564,Pearson r,4950
+pcfc_G,combined_r1f4__combined_r3f2,combined_r1f4,combined_r3f2,0.7865258660956784,0.7865258660956784,Pearson r,5050
+v_max,combined_r1f4__combined_r3f2,combined_r1f4,combined_r3f2,0.9087722156257869,0.9087722156257869,absolute Pearson r,100
+v_min,combined_r1f4__combined_r3f2,combined_r1f4,combined_r3f2,0.8443282183976668,0.8443282183976668,absolute Pearson r,100
+fc_edge_loading,combined_r1f4__combined_r3f2,combined_r1f4,combined_r3f2,0.8974933118436295,0.8974933118436295,Pearson r,4950
+loading_max,combined_r1f4__combined_r3f2,combined_r1f4,combined_r3f2,0.9827567947304763,0.9827567947304763,absolute Pearson r,100
+loading_min,combined_r1f4__combined_r3f2,combined_r1f4,combined_r3f2,0.9258723653421321,0.9258723653421321,absolute Pearson r,100
+full_fc_weights,combined_r1f4__combined_r3f3,combined_r1f4,combined_r3f3,0.8768910945010814,0.8768910945010814,Pearson r,4950
+pcfc_G,combined_r1f4__combined_r3f3,combined_r1f4,combined_r3f3,0.8783069359076066,0.8783069359076066,Pearson r,5050
+v_max,combined_r1f4__combined_r3f3,combined_r1f4,combined_r3f3,0.9620862739064389,0.9620862739064389,absolute Pearson r,100
+v_min,combined_r1f4__combined_r3f3,combined_r1f4,combined_r3f3,-0.8819069384006334,0.8819069384006334,absolute Pearson r,100
+fc_edge_loading,combined_r1f4__combined_r3f3,combined_r1f4,combined_r3f3,0.9291491077316437,0.9291491077316437,Pearson r,4950
+loading_max,combined_r1f4__combined_r3f3,combined_r1f4,combined_r3f3,0.9900681886283736,0.9900681886283736,absolute Pearson r,100
+loading_min,combined_r1f4__combined_r3f3,combined_r1f4,combined_r3f3,-0.9799194455398818,0.9799194455398818,absolute Pearson r,100
+full_fc_weights,combined_r1f4__combined_r3f4,combined_r1f4,combined_r3f4,0.8820790375000389,0.8820790375000389,Pearson r,4950
+pcfc_G,combined_r1f4__combined_r3f4,combined_r1f4,combined_r3f4,0.7768033162259211,0.7768033162259211,Pearson r,5050
+v_max,combined_r1f4__combined_r3f4,combined_r1f4,combined_r3f4,-0.8916699883744416,0.8916699883744416,absolute Pearson r,100
+v_min,combined_r1f4__combined_r3f4,combined_r1f4,combined_r3f4,-0.8588745676629007,0.8588745676629007,absolute Pearson r,100
+fc_edge_loading,combined_r1f4__combined_r3f4,combined_r1f4,combined_r3f4,0.9434393511479907,0.9434393511479907,Pearson r,4950
+loading_max,combined_r1f4__combined_r3f4,combined_r1f4,combined_r3f4,-0.9693812340181106,0.9693812340181106,absolute Pearson r,100
+loading_min,combined_r1f4__combined_r3f4,combined_r1f4,combined_r3f4,-0.9528664084092254,0.9528664084092254,absolute Pearson r,100
+full_fc_weights,combined_r2f0__combined_r2f1,combined_r2f0,combined_r2f1,0.8446312460683337,0.8446312460683337,Pearson r,4950
+pcfc_G,combined_r2f0__combined_r2f1,combined_r2f0,combined_r2f1,0.735762710746439,0.735762710746439,Pearson r,5050
+v_max,combined_r2f0__combined_r2f1,combined_r2f0,combined_r2f1,0.8777595819266855,0.8777595819266855,absolute Pearson r,100
+v_min,combined_r2f0__combined_r2f1,combined_r2f0,combined_r2f1,-0.833042586226195,0.833042586226195,absolute Pearson r,100
+fc_edge_loading,combined_r2f0__combined_r2f1,combined_r2f0,combined_r2f1,0.9251580929510563,0.9251580929510563,Pearson r,4950
+loading_max,combined_r2f0__combined_r2f1,combined_r2f0,combined_r2f1,0.9788419707452164,0.9788419707452164,absolute Pearson r,100
+loading_min,combined_r2f0__combined_r2f1,combined_r2f0,combined_r2f1,-0.9650061420101483,0.9650061420101483,absolute Pearson r,100
+full_fc_weights,combined_r2f0__combined_r2f2,combined_r2f0,combined_r2f2,0.8475156371404594,0.8475156371404594,Pearson r,4950
+pcfc_G,combined_r2f0__combined_r2f2,combined_r2f0,combined_r2f2,0.732320873890128,0.732320873890128,Pearson r,5050
+v_max,combined_r2f0__combined_r2f2,combined_r2f0,combined_r2f2,-0.8846441316669785,0.8846441316669785,absolute Pearson r,100
+v_min,combined_r2f0__combined_r2f2,combined_r2f0,combined_r2f2,0.7764557355218967,0.7764557355218967,absolute Pearson r,100
+fc_edge_loading,combined_r2f0__combined_r2f2,combined_r2f0,combined_r2f2,0.9180790831209064,0.9180790831209064,Pearson r,4950
+loading_max,combined_r2f0__combined_r2f2,combined_r2f0,combined_r2f2,-0.9545420559146112,0.9545420559146112,absolute Pearson r,100
+loading_min,combined_r2f0__combined_r2f2,combined_r2f0,combined_r2f2,0.8382515163957509,0.8382515163957509,absolute Pearson r,100
+full_fc_weights,combined_r2f0__combined_r2f3,combined_r2f0,combined_r2f3,0.8508877798472818,0.8508877798472818,Pearson r,4950
+pcfc_G,combined_r2f0__combined_r2f3,combined_r2f0,combined_r2f3,0.7580222525261986,0.7580222525261986,Pearson r,5050
+v_max,combined_r2f0__combined_r2f3,combined_r2f0,combined_r2f3,-0.8993439248146952,0.8993439248146952,absolute Pearson r,100
+v_min,combined_r2f0__combined_r2f3,combined_r2f0,combined_r2f3,0.820272534198607,0.820272534198607,absolute Pearson r,100
+fc_edge_loading,combined_r2f0__combined_r2f3,combined_r2f0,combined_r2f3,0.9107402165192728,0.9107402165192728,Pearson r,4950
+loading_max,combined_r2f0__combined_r2f3,combined_r2f0,combined_r2f3,-0.9649997768762463,0.9649997768762463,absolute Pearson r,100
+loading_min,combined_r2f0__combined_r2f3,combined_r2f0,combined_r2f3,0.8899835956145054,0.8899835956145054,absolute Pearson r,100
+full_fc_weights,combined_r2f0__combined_r2f4,combined_r2f0,combined_r2f4,0.8540375029411044,0.8540375029411044,Pearson r,4950
+pcfc_G,combined_r2f0__combined_r2f4,combined_r2f0,combined_r2f4,0.7519909472042193,0.7519909472042193,Pearson r,5050
+v_max,combined_r2f0__combined_r2f4,combined_r2f0,combined_r2f4,-0.8856318453898909,0.8856318453898909,absolute Pearson r,100
+v_min,combined_r2f0__combined_r2f4,combined_r2f0,combined_r2f4,-0.8353146699658839,0.8353146699658839,absolute Pearson r,100
+fc_edge_loading,combined_r2f0__combined_r2f4,combined_r2f0,combined_r2f4,0.9073017470183254,0.9073017470183254,Pearson r,4950
+loading_max,combined_r2f0__combined_r2f4,combined_r2f0,combined_r2f4,-0.9862818041485312,0.9862818041485312,absolute Pearson r,100
+loading_min,combined_r2f0__combined_r2f4,combined_r2f0,combined_r2f4,-0.9260267611399035,0.9260267611399035,absolute Pearson r,100
+full_fc_weights,combined_r2f0__combined_r3f0,combined_r2f0,combined_r3f0,0.8851683189512508,0.8851683189512508,Pearson r,4950
+pcfc_G,combined_r2f0__combined_r3f0,combined_r2f0,combined_r3f0,0.688293852291959,0.688293852291959,Pearson r,5050
+v_max,combined_r2f0__combined_r3f0,combined_r2f0,combined_r3f0,0.9139772919646549,0.9139772919646549,absolute Pearson r,100
+v_min,combined_r2f0__combined_r3f0,combined_r2f0,combined_r3f0,-0.6927159607099568,0.6927159607099568,absolute Pearson r,100
+fc_edge_loading,combined_r2f0__combined_r3f0,combined_r2f0,combined_r3f0,0.9535069468176143,0.9535069468176143,Pearson r,4950
+loading_max,combined_r2f0__combined_r3f0,combined_r2f0,combined_r3f0,0.9667299034980112,0.9667299034980112,absolute Pearson r,100
+loading_min,combined_r2f0__combined_r3f0,combined_r2f0,combined_r3f0,-0.9069003482585457,0.9069003482585457,absolute Pearson r,100
+full_fc_weights,combined_r2f0__combined_r3f1,combined_r2f0,combined_r3f1,0.8861201499647752,0.8861201499647752,Pearson r,4950
+pcfc_G,combined_r2f0__combined_r3f1,combined_r2f0,combined_r3f1,0.47232395491096413,0.47232395491096413,Pearson r,5050
+v_max,combined_r2f0__combined_r3f1,combined_r2f0,combined_r3f1,0.7644283837530056,0.7644283837530056,absolute Pearson r,100
+v_min,combined_r2f0__combined_r3f1,combined_r2f0,combined_r3f1,0.5152623764357955,0.5152623764357955,absolute Pearson r,100
+fc_edge_loading,combined_r2f0__combined_r3f1,combined_r2f0,combined_r3f1,0.9232005994519047,0.9232005994519047,Pearson r,4950
+loading_max,combined_r2f0__combined_r3f1,combined_r2f0,combined_r3f1,0.9472553586699793,0.9472553586699793,absolute Pearson r,100
+loading_min,combined_r2f0__combined_r3f1,combined_r2f0,combined_r3f1,0.6134683895572545,0.6134683895572545,absolute Pearson r,100
+full_fc_weights,combined_r2f0__combined_r3f2,combined_r2f0,combined_r3f2,0.8855442519249763,0.8855442519249763,Pearson r,4950
+pcfc_G,combined_r2f0__combined_r3f2,combined_r2f0,combined_r3f2,0.8937031485037601,0.8937031485037601,Pearson r,5050
+v_max,combined_r2f0__combined_r3f2,combined_r2f0,combined_r3f2,-0.9601885394237191,0.9601885394237191,absolute Pearson r,100
+v_min,combined_r2f0__combined_r3f2,combined_r2f0,combined_r3f2,0.9289246590723312,0.9289246590723312,absolute Pearson r,100
+fc_edge_loading,combined_r2f0__combined_r3f2,combined_r2f0,combined_r3f2,0.9120177478507739,0.9120177478507739,Pearson r,4950
+loading_max,combined_r2f0__combined_r3f2,combined_r2f0,combined_r3f2,-0.9833252731077649,0.9833252731077649,absolute Pearson r,100
+loading_min,combined_r2f0__combined_r3f2,combined_r2f0,combined_r3f2,0.9833626544219128,0.9833626544219128,absolute Pearson r,100
+full_fc_weights,combined_r2f0__combined_r3f3,combined_r2f0,combined_r3f3,0.872146368132777,0.872146368132777,Pearson r,4950
+pcfc_G,combined_r2f0__combined_r3f3,combined_r2f0,combined_r3f3,0.7850483924289426,0.7850483924289426,Pearson r,5050
+v_max,combined_r2f0__combined_r3f3,combined_r2f0,combined_r3f3,-0.9206494641754543,0.9206494641754543,absolute Pearson r,100
+v_min,combined_r2f0__combined_r3f3,combined_r2f0,combined_r3f3,-0.8006981191861173,0.8006981191861173,absolute Pearson r,100
+fc_edge_loading,combined_r2f0__combined_r3f3,combined_r2f0,combined_r3f3,0.94524741298259,0.94524741298259,Pearson r,4950
+loading_max,combined_r2f0__combined_r3f3,combined_r2f0,combined_r3f3,-0.9806208581101447,0.9806208581101447,absolute Pearson r,100
+loading_min,combined_r2f0__combined_r3f3,combined_r2f0,combined_r3f3,-0.8637898527691649,0.8637898527691649,absolute Pearson r,100
+full_fc_weights,combined_r2f0__combined_r3f4,combined_r2f0,combined_r3f4,0.8723385143643071,0.8723385143643071,Pearson r,4950
+pcfc_G,combined_r2f0__combined_r3f4,combined_r2f0,combined_r3f4,0.8916292049510499,0.8916292049510499,Pearson r,5050
+v_max,combined_r2f0__combined_r3f4,combined_r2f0,combined_r3f4,0.9490781761805814,0.9490781761805814,absolute Pearson r,100
+v_min,combined_r2f0__combined_r3f4,combined_r2f0,combined_r3f4,-0.9346549418821982,0.9346549418821982,absolute Pearson r,100
+fc_edge_loading,combined_r2f0__combined_r3f4,combined_r2f0,combined_r3f4,0.924230236778544,0.924230236778544,Pearson r,4950
+loading_max,combined_r2f0__combined_r3f4,combined_r2f0,combined_r3f4,0.9717360429953735,0.9717360429953735,absolute Pearson r,100
+loading_min,combined_r2f0__combined_r3f4,combined_r2f0,combined_r3f4,-0.960983852821249,0.960983852821249,absolute Pearson r,100
+full_fc_weights,combined_r2f1__combined_r2f2,combined_r2f1,combined_r2f2,0.8541398963938585,0.8541398963938585,Pearson r,4950
+pcfc_G,combined_r2f1__combined_r2f2,combined_r2f1,combined_r2f2,0.5977683885047698,0.5977683885047698,Pearson r,5050
+v_max,combined_r2f1__combined_r2f2,combined_r2f1,combined_r2f2,-0.7847848066333879,0.7847848066333879,absolute Pearson r,100
+v_min,combined_r2f1__combined_r2f2,combined_r2f1,combined_r2f2,-0.7661283216914467,0.7661283216914467,absolute Pearson r,100
+fc_edge_loading,combined_r2f1__combined_r2f2,combined_r2f1,combined_r2f2,0.9321077591704314,0.9321077591704314,Pearson r,4950
+loading_max,combined_r2f1__combined_r2f2,combined_r2f1,combined_r2f2,-0.9703535399085841,0.9703535399085841,absolute Pearson r,100
+loading_min,combined_r2f1__combined_r2f2,combined_r2f1,combined_r2f2,-0.9217064122421165,0.9217064122421165,absolute Pearson r,100
+full_fc_weights,combined_r2f1__combined_r2f3,combined_r2f1,combined_r2f3,0.8594870107220229,0.8594870107220229,Pearson r,4950
+pcfc_G,combined_r2f1__combined_r2f3,combined_r2f1,combined_r2f3,0.5809224010216669,0.5809224010216669,Pearson r,5050
+v_max,combined_r2f1__combined_r2f3,combined_r2f1,combined_r2f3,-0.7769192592378658,0.7769192592378658,absolute Pearson r,100
+v_min,combined_r2f1__combined_r2f3,combined_r2f1,combined_r2f3,-0.7449644877773695,0.7449644877773695,absolute Pearson r,100
+fc_edge_loading,combined_r2f1__combined_r2f3,combined_r2f1,combined_r2f3,0.9284434509327083,0.9284434509327083,Pearson r,4950
+loading_max,combined_r2f1__combined_r2f3,combined_r2f1,combined_r2f3,-0.9795059363526079,0.9795059363526079,absolute Pearson r,100
+loading_min,combined_r2f1__combined_r2f3,combined_r2f1,combined_r2f3,-0.9508104335010721,0.9508104335010721,absolute Pearson r,100
+full_fc_weights,combined_r2f1__combined_r2f4,combined_r2f1,combined_r2f4,0.8665586381170218,0.8665586381170218,Pearson r,4950
+pcfc_G,combined_r2f1__combined_r2f4,combined_r2f1,combined_r2f4,0.8402846956602216,0.8402846956602216,Pearson r,5050
+v_max,combined_r2f1__combined_r2f4,combined_r2f1,combined_r2f4,-0.9534287306330075,0.9534287306330075,absolute Pearson r,100
+v_min,combined_r2f1__combined_r2f4,combined_r2f1,combined_r2f4,0.8710051747484484,0.8710051747484484,absolute Pearson r,100
+fc_edge_loading,combined_r2f1__combined_r2f4,combined_r2f1,combined_r2f4,0.9396568469332577,0.9396568469332577,Pearson r,4950
+loading_max,combined_r2f1__combined_r2f4,combined_r2f1,combined_r2f4,-0.9873376517075696,0.9873376517075696,absolute Pearson r,100
+loading_min,combined_r2f1__combined_r2f4,combined_r2f1,combined_r2f4,0.9649787732528974,0.9649787732528974,absolute Pearson r,100
+full_fc_weights,combined_r2f1__combined_r3f0,combined_r2f1,combined_r3f0,0.8876166396951837,0.8876166396951837,Pearson r,4950
+pcfc_G,combined_r2f1__combined_r3f0,combined_r2f1,combined_r3f0,0.5222255260062549,0.5222255260062549,Pearson r,5050
+v_max,combined_r2f1__combined_r3f0,combined_r2f1,combined_r3f0,0.7976867795298228,0.7976867795298228,absolute Pearson r,100
+v_min,combined_r2f1__combined_r3f0,combined_r2f1,combined_r3f0,0.6164538782847544,0.6164538782847544,absolute Pearson r,100
+fc_edge_loading,combined_r2f1__combined_r3f0,combined_r2f1,combined_r3f0,0.9538784720473786,0.9538784720473786,Pearson r,4950
+loading_max,combined_r2f1__combined_r3f0,combined_r2f1,combined_r3f0,0.9643245444595723,0.9643245444595723,absolute Pearson r,100
+loading_min,combined_r2f1__combined_r3f0,combined_r2f1,combined_r3f0,0.8349027919278045,0.8349027919278045,absolute Pearson r,100
+full_fc_weights,combined_r2f1__combined_r3f1,combined_r2f1,combined_r3f1,0.8823279035243241,0.8823279035243241,Pearson r,4950
+pcfc_G,combined_r2f1__combined_r3f1,combined_r2f1,combined_r3f1,0.3255918072462254,0.3255918072462254,Pearson r,5050
+v_max,combined_r2f1__combined_r3f1,combined_r2f1,combined_r3f1,0.601017544251076,0.601017544251076,absolute Pearson r,100
+v_min,combined_r2f1__combined_r3f1,combined_r2f1,combined_r3f1,-0.5393601406640974,0.5393601406640974,absolute Pearson r,100
+fc_edge_loading,combined_r2f1__combined_r3f1,combined_r2f1,combined_r3f1,0.9219186714798772,0.9219186714798772,Pearson r,4950
+loading_max,combined_r2f1__combined_r3f1,combined_r2f1,combined_r3f1,0.9609782085878903,0.9609782085878903,absolute Pearson r,100
+loading_min,combined_r2f1__combined_r3f1,combined_r2f1,combined_r3f1,-0.7446294330618098,0.7446294330618098,absolute Pearson r,100
+full_fc_weights,combined_r2f1__combined_r3f2,combined_r2f1,combined_r3f2,0.8913933715391984,0.8913933715391984,Pearson r,4950
+pcfc_G,combined_r2f1__combined_r3f2,combined_r2f1,combined_r3f2,0.77256149491205,0.77256149491205,Pearson r,5050
+v_max,combined_r2f1__combined_r3f2,combined_r2f1,combined_r3f2,-0.8988357206179177,0.8988357206179177,absolute Pearson r,100
+v_min,combined_r2f1__combined_r3f2,combined_r2f1,combined_r3f2,-0.859957724158261,0.859957724158261,absolute Pearson r,100
+fc_edge_loading,combined_r2f1__combined_r3f2,combined_r2f1,combined_r3f2,0.9356717544232899,0.9356717544232899,Pearson r,4950
+loading_max,combined_r2f1__combined_r3f2,combined_r2f1,combined_r3f2,-0.9831101120109327,0.9831101120109327,absolute Pearson r,100
+loading_min,combined_r2f1__combined_r3f2,combined_r2f1,combined_r3f2,-0.9898152532131025,0.9898152532131025,absolute Pearson r,100
+full_fc_weights,combined_r2f1__combined_r3f3,combined_r2f1,combined_r3f3,0.8839747659713065,0.8839747659713065,Pearson r,4950
+pcfc_G,combined_r2f1__combined_r3f3,combined_r2f1,combined_r3f3,0.6204656712402863,0.6204656712402863,Pearson r,5050
+v_max,combined_r2f1__combined_r3f3,combined_r2f1,combined_r3f3,-0.7968295745757015,0.7968295745757015,absolute Pearson r,100
+v_min,combined_r2f1__combined_r3f3,combined_r2f1,combined_r3f3,0.785832067505331,0.785832067505331,absolute Pearson r,100
+fc_edge_loading,combined_r2f1__combined_r3f3,combined_r2f1,combined_r3f3,0.955023590921033,0.955023590921033,Pearson r,4950
+loading_max,combined_r2f1__combined_r3f3,combined_r2f1,combined_r3f3,-0.9867236174060469,0.9867236174060469,absolute Pearson r,100
+loading_min,combined_r2f1__combined_r3f3,combined_r2f1,combined_r3f3,0.9290161864625148,0.9290161864625148,absolute Pearson r,100
+full_fc_weights,combined_r2f1__combined_r3f4,combined_r2f1,combined_r3f4,0.8862005488833594,0.8862005488833594,Pearson r,4950
+pcfc_G,combined_r2f1__combined_r3f4,combined_r2f1,combined_r3f4,0.7825710072069012,0.7825710072069012,Pearson r,5050
+v_max,combined_r2f1__combined_r3f4,combined_r2f1,combined_r3f4,0.9048058962079116,0.9048058962079116,absolute Pearson r,100
+v_min,combined_r2f1__combined_r3f4,combined_r2f1,combined_r3f4,0.8612615704036083,0.8612615704036083,absolute Pearson r,100
+fc_edge_loading,combined_r2f1__combined_r3f4,combined_r2f1,combined_r3f4,0.9484798582548237,0.9484798582548237,Pearson r,4950
+loading_max,combined_r2f1__combined_r3f4,combined_r2f1,combined_r3f4,0.9900003674753646,0.9900003674753646,absolute Pearson r,100
+loading_min,combined_r2f1__combined_r3f4,combined_r2f1,combined_r3f4,0.9773715563009835,0.9773715563009835,absolute Pearson r,100
+full_fc_weights,combined_r2f2__combined_r2f3,combined_r2f2,combined_r2f3,0.8546127744483533,0.8546127744483533,Pearson r,4950
+pcfc_G,combined_r2f2__combined_r2f3,combined_r2f2,combined_r2f3,0.848165657242023,0.848165657242023,Pearson r,5050
+v_max,combined_r2f2__combined_r2f3,combined_r2f2,combined_r2f3,0.928166918978781,0.928166918978781,absolute Pearson r,100
+v_min,combined_r2f2__combined_r2f3,combined_r2f2,combined_r2f3,0.9081933206414209,0.9081933206414209,absolute Pearson r,100
+fc_edge_loading,combined_r2f2__combined_r2f3,combined_r2f2,combined_r2f3,0.9058718237965164,0.9058718237965164,Pearson r,4950
+loading_max,combined_r2f2__combined_r2f3,combined_r2f2,combined_r2f3,0.981863886001446,0.981863886001446,absolute Pearson r,100
+loading_min,combined_r2f2__combined_r2f3,combined_r2f2,combined_r2f3,0.9832796066128326,0.9832796066128326,absolute Pearson r,100
+full_fc_weights,combined_r2f2__combined_r2f4,combined_r2f2,combined_r2f4,0.8541907095556899,0.8541907095556899,Pearson r,4950
+pcfc_G,combined_r2f2__combined_r2f4,combined_r2f2,combined_r2f4,0.6177973751503362,0.6177973751503362,Pearson r,5050
+v_max,combined_r2f2__combined_r2f4,combined_r2f2,combined_r2f4,0.7936895354856407,0.7936895354856407,absolute Pearson r,100
+v_min,combined_r2f2__combined_r2f4,combined_r2f2,combined_r2f4,-0.7692997167730838,0.7692997167730838,absolute Pearson r,100
+fc_edge_loading,combined_r2f2__combined_r2f4,combined_r2f2,combined_r2f4,0.9000624556980564,0.9000624556980564,Pearson r,4950
+loading_max,combined_r2f2__combined_r2f4,combined_r2f2,combined_r2f4,0.9778691486947081,0.9778691486947081,absolute Pearson r,100
+loading_min,combined_r2f2__combined_r2f4,combined_r2f2,combined_r2f4,-0.9566395012876592,0.9566395012876592,absolute Pearson r,100
+full_fc_weights,combined_r2f2__combined_r3f0,combined_r2f2,combined_r3f0,0.8880770331099442,0.8880770331099442,Pearson r,4950
+pcfc_G,combined_r2f2__combined_r3f0,combined_r2f2,combined_r3f0,0.6598472390438186,0.6598472390438186,Pearson r,5050
+v_max,combined_r2f2__combined_r3f0,combined_r2f2,combined_r3f0,-0.9544300020611911,0.9544300020611911,absolute Pearson r,100
+v_min,combined_r2f2__combined_r3f0,combined_r2f2,combined_r3f0,-0.5062068253045892,0.5062068253045892,absolute Pearson r,100
+fc_edge_loading,combined_r2f2__combined_r3f0,combined_r2f2,combined_r3f0,0.9428747890549183,0.9428747890549183,Pearson r,4950
+loading_max,combined_r2f2__combined_r3f0,combined_r2f2,combined_r3f0,-0.9863594101013321,0.9863594101013321,absolute Pearson r,100
+loading_min,combined_r2f2__combined_r3f0,combined_r2f2,combined_r3f0,-0.5933953617231097,0.5933953617231097,absolute Pearson r,100
+full_fc_weights,combined_r2f2__combined_r3f1,combined_r2f2,combined_r3f1,0.8823665583892064,0.8823665583892064,Pearson r,4950
+pcfc_G,combined_r2f2__combined_r3f1,combined_r2f2,combined_r3f1,0.6963333257400478,0.6963333257400478,Pearson r,5050
+v_max,combined_r2f2__combined_r3f1,combined_r2f2,combined_r3f1,-0.8794348973050573,0.8794348973050573,absolute Pearson r,100
+v_min,combined_r2f2__combined_r3f1,combined_r2f2,combined_r3f1,0.7497367354207728,0.7497367354207728,absolute Pearson r,100
+fc_edge_loading,combined_r2f2__combined_r3f1,combined_r2f2,combined_r3f1,0.9170692391602623,0.9170692391602623,Pearson r,4950
+loading_max,combined_r2f2__combined_r3f1,combined_r2f2,combined_r3f1,-0.9746898364205243,0.9746898364205243,absolute Pearson r,100
+loading_min,combined_r2f2__combined_r3f1,combined_r2f2,combined_r3f1,0.894214024187115,0.894214024187115,absolute Pearson r,100
+full_fc_weights,combined_r2f2__combined_r3f2,combined_r2f2,combined_r3f2,0.8754650596977182,0.8754650596977182,Pearson r,4950
+pcfc_G,combined_r2f2__combined_r3f2,combined_r2f2,combined_r3f2,0.7926472290967114,0.7926472290967114,Pearson r,5050
+v_max,combined_r2f2__combined_r3f2,combined_r2f2,combined_r3f2,0.9048928497880985,0.9048928497880985,absolute Pearson r,100
+v_min,combined_r2f2__combined_r3f2,combined_r2f2,combined_r3f2,0.8595563531017164,0.8595563531017164,absolute Pearson r,100
+fc_edge_loading,combined_r2f2__combined_r3f2,combined_r2f2,combined_r3f2,0.9196107419059023,0.9196107419059023,Pearson r,4950
+loading_max,combined_r2f2__combined_r3f2,combined_r2f2,combined_r3f2,0.9799293739308964,0.9799293739308964,absolute Pearson r,100
+loading_min,combined_r2f2__combined_r3f2,combined_r2f2,combined_r3f2,0.9011207399324536,0.9011207399324536,absolute Pearson r,100
+full_fc_weights,combined_r2f2__combined_r3f3,combined_r2f2,combined_r3f3,0.8865702425537673,0.8865702425537673,Pearson r,4950
+pcfc_G,combined_r2f2__combined_r3f3,combined_r2f2,combined_r3f3,0.8927238878424446,0.8927238878424446,Pearson r,5050
+v_max,combined_r2f2__combined_r3f3,combined_r2f2,combined_r3f3,0.9490596446901697,0.9490596446901697,absolute Pearson r,100
+v_min,combined_r2f2__combined_r3f3,combined_r2f2,combined_r3f3,-0.9347158984462137,0.9347158984462137,absolute Pearson r,100
+fc_edge_loading,combined_r2f2__combined_r3f3,combined_r2f2,combined_r3f3,0.9271895198047018,0.9271895198047018,Pearson r,4950
+loading_max,combined_r2f2__combined_r3f3,combined_r2f2,combined_r3f3,0.9839170785040371,0.9839170785040371,absolute Pearson r,100
+loading_min,combined_r2f2__combined_r3f3,combined_r2f2,combined_r3f3,-0.9878528573070128,0.9878528573070128,absolute Pearson r,100
+full_fc_weights,combined_r2f2__combined_r3f4,combined_r2f2,combined_r3f4,0.886554042867502,0.886554042867502,Pearson r,4950
+pcfc_G,combined_r2f2__combined_r3f4,combined_r2f2,combined_r3f4,0.7719654685316073,0.7719654685316073,Pearson r,5050
+v_max,combined_r2f2__combined_r3f4,combined_r2f2,combined_r3f4,-0.8893608962550096,0.8893608962550096,absolute Pearson r,100
+v_min,combined_r2f2__combined_r3f4,combined_r2f2,combined_r3f4,-0.8518094807750123,0.8518094807750123,absolute Pearson r,100
+fc_edge_loading,combined_r2f2__combined_r3f4,combined_r2f2,combined_r3f4,0.946285731887846,0.946285731887846,Pearson r,4950
+loading_max,combined_r2f2__combined_r3f4,combined_r2f2,combined_r3f4,-0.9630445180551708,0.9630445180551708,absolute Pearson r,100
+loading_min,combined_r2f2__combined_r3f4,combined_r2f2,combined_r3f4,-0.9345670116207825,0.9345670116207825,absolute Pearson r,100
+full_fc_weights,combined_r2f3__combined_r2f4,combined_r2f3,combined_r2f4,0.8565739111707362,0.8565739111707362,Pearson r,4950
+pcfc_G,combined_r2f3__combined_r2f4,combined_r2f3,combined_r2f4,0.5554576001860283,0.5554576001860283,Pearson r,5050
+v_max,combined_r2f3__combined_r2f4,combined_r2f3,combined_r2f4,0.7682552903164809,0.7682552903164809,absolute Pearson r,100
+v_min,combined_r2f3__combined_r2f4,combined_r2f3,combined_r2f4,-0.713355086039939,0.713355086039939,absolute Pearson r,100
+fc_edge_loading,combined_r2f3__combined_r2f4,combined_r2f3,combined_r2f4,0.9258057979604043,0.9258057979604043,Pearson r,4950
+loading_max,combined_r2f3__combined_r2f4,combined_r2f3,combined_r2f4,0.9751332149217378,0.9751332149217378,absolute Pearson r,100
+loading_min,combined_r2f3__combined_r2f4,combined_r2f3,combined_r2f4,-0.9654324108673782,0.9654324108673782,absolute Pearson r,100
+full_fc_weights,combined_r2f3__combined_r3f0,combined_r2f3,combined_r3f0,0.8850278385801599,0.8850278385801599,Pearson r,4950
+pcfc_G,combined_r2f3__combined_r3f0,combined_r2f3,combined_r3f0,0.6739478369218445,0.6739478369218445,Pearson r,5050
+v_max,combined_r2f3__combined_r3f0,combined_r2f3,combined_r3f0,-0.9496747324500099,0.9496747324500099,absolute Pearson r,100
+v_min,combined_r2f3__combined_r3f0,combined_r2f3,combined_r3f0,-0.5924333536576635,0.5924333536576635,absolute Pearson r,100
+fc_edge_loading,combined_r2f3__combined_r3f0,combined_r2f3,combined_r3f0,0.9154113545836449,0.9154113545836449,Pearson r,4950
+loading_max,combined_r2f3__combined_r3f0,combined_r2f3,combined_r3f0,-0.9774685250262751,0.9774685250262751,absolute Pearson r,100
+loading_min,combined_r2f3__combined_r3f0,combined_r2f3,combined_r3f0,-0.6769145588679882,0.6769145588679882,absolute Pearson r,100
+full_fc_weights,combined_r2f3__combined_r3f1,combined_r2f3,combined_r3f1,0.8799991391299689,0.8799991391299689,Pearson r,4950
+pcfc_G,combined_r2f3__combined_r3f1,combined_r2f3,combined_r3f1,0.7118068767187006,0.7118068767187006,Pearson r,5050
+v_max,combined_r2f3__combined_r3f1,combined_r2f3,combined_r3f1,-0.8934321678219033,0.8934321678219033,absolute Pearson r,100
+v_min,combined_r2f3__combined_r3f1,combined_r2f3,combined_r3f1,0.7505552234669353,0.7505552234669353,absolute Pearson r,100
+fc_edge_loading,combined_r2f3__combined_r3f1,combined_r2f3,combined_r3f1,0.9234789879902604,0.9234789879902604,Pearson r,4950
+loading_max,combined_r2f3__combined_r3f1,combined_r2f3,combined_r3f1,-0.9804573575306115,0.9804573575306115,absolute Pearson r,100
+loading_min,combined_r2f3__combined_r3f1,combined_r2f3,combined_r3f1,0.8668811859801259,0.8668811859801259,absolute Pearson r,100
+full_fc_weights,combined_r2f3__combined_r3f2,combined_r2f3,combined_r3f2,0.8902504965411374,0.8902504965411374,Pearson r,4950
+pcfc_G,combined_r2f3__combined_r3f2,combined_r2f3,combined_r3f2,0.7794244635146347,0.7794244635146347,Pearson r,5050
+v_max,combined_r2f3__combined_r3f2,combined_r2f3,combined_r3f2,0.8948959770277765,0.8948959770277765,absolute Pearson r,100
+v_min,combined_r2f3__combined_r3f2,combined_r2f3,combined_r3f2,0.862237280322368,0.862237280322368,absolute Pearson r,100
+fc_edge_loading,combined_r2f3__combined_r3f2,combined_r2f3,combined_r3f2,0.9366736403406266,0.9366736403406266,Pearson r,4950
+loading_max,combined_r2f3__combined_r3f2,combined_r2f3,combined_r3f2,0.980525097340859,0.980525097340859,absolute Pearson r,100
+loading_min,combined_r2f3__combined_r3f2,combined_r2f3,combined_r3f2,0.9391528089060031,0.9391528089060031,absolute Pearson r,100
+full_fc_weights,combined_r2f3__combined_r3f3,combined_r2f3,combined_r3f3,0.8815750623787056,0.8815750623787056,Pearson r,4950
+pcfc_G,combined_r2f3__combined_r3f3,combined_r2f3,combined_r3f3,0.8572339072377829,0.8572339072377829,Pearson r,5050
+v_max,combined_r2f3__combined_r3f3,combined_r2f3,combined_r3f3,0.9491277871219085,0.9491277871219085,absolute Pearson r,100
+v_min,combined_r2f3__combined_r3f3,combined_r2f3,combined_r3f3,-0.8811484528877156,0.8811484528877156,absolute Pearson r,100
+fc_edge_loading,combined_r2f3__combined_r3f3,combined_r2f3,combined_r3f3,0.9499876777902411,0.9499876777902411,Pearson r,4950
+loading_max,combined_r2f3__combined_r3f3,combined_r2f3,combined_r3f3,0.9886741437872394,0.9886741437872394,absolute Pearson r,100
+loading_min,combined_r2f3__combined_r3f3,combined_r2f3,combined_r3f3,-0.9783424376858941,0.9783424376858941,absolute Pearson r,100
+full_fc_weights,combined_r2f3__combined_r3f4,combined_r2f3,combined_r3f4,0.8929049105409976,0.8929049105409976,Pearson r,4950
+pcfc_G,combined_r2f3__combined_r3f4,combined_r2f3,combined_r3f4,0.7927308683662312,0.7927308683662312,Pearson r,5050
+v_max,combined_r2f3__combined_r3f4,combined_r2f3,combined_r3f4,-0.8942781121159789,0.8942781121159789,absolute Pearson r,100
+v_min,combined_r2f3__combined_r3f4,combined_r2f3,combined_r3f4,-0.8857348921635873,0.8857348921635873,absolute Pearson r,100
+fc_edge_loading,combined_r2f3__combined_r3f4,combined_r2f3,combined_r3f4,0.9372254596648179,0.9372254596648179,Pearson r,4950
+loading_max,combined_r2f3__combined_r3f4,combined_r2f3,combined_r3f4,-0.9741843358095362,0.9741843358095362,absolute Pearson r,100
+loading_min,combined_r2f3__combined_r3f4,combined_r2f3,combined_r3f4,-0.9627316573340032,0.9627316573340032,absolute Pearson r,100
+full_fc_weights,combined_r2f4__combined_r3f0,combined_r2f4,combined_r3f0,0.884431333491409,0.884431333491409,Pearson r,4950
+pcfc_G,combined_r2f4__combined_r3f0,combined_r2f4,combined_r3f0,0.4703634602026678,0.4703634602026678,Pearson r,5050
+v_max,combined_r2f4__combined_r3f0,combined_r2f4,combined_r3f0,-0.8108563547733474,0.8108563547733474,absolute Pearson r,100
+v_min,combined_r2f4__combined_r3f0,combined_r2f4,combined_r3f0,0.4209190804141377,0.4209190804141377,absolute Pearson r,100
+fc_edge_loading,combined_r2f4__combined_r3f0,combined_r2f4,combined_r3f0,0.932977205258565,0.932977205258565,Pearson r,4950
+loading_max,combined_r2f4__combined_r3f0,combined_r2f4,combined_r3f0,-0.9795806250126501,0.9795806250126501,absolute Pearson r,100
+loading_min,combined_r2f4__combined_r3f0,combined_r2f4,combined_r3f0,0.7078474116049492,0.7078474116049492,absolute Pearson r,100
+full_fc_weights,combined_r2f4__combined_r3f1,combined_r2f4,combined_r3f1,0.8942362436984773,0.8942362436984773,Pearson r,4950
+pcfc_G,combined_r2f4__combined_r3f1,combined_r2f4,combined_r3f1,0.31217902335448827,0.31217902335448827,Pearson r,5050
+v_max,combined_r2f4__combined_r3f1,combined_r2f4,combined_r3f1,-0.6000072454681794,0.6000072454681794,absolute Pearson r,100
+v_min,combined_r2f4__combined_r3f1,combined_r2f4,combined_r3f1,-0.4857955336928035,0.4857955336928035,absolute Pearson r,100
+fc_edge_loading,combined_r2f4__combined_r3f1,combined_r2f4,combined_r3f1,0.925055511450718,0.925055511450718,Pearson r,4950
+loading_max,combined_r2f4__combined_r3f1,combined_r2f4,combined_r3f1,-0.957768571704301,0.957768571704301,absolute Pearson r,100
+loading_min,combined_r2f4__combined_r3f1,combined_r2f4,combined_r3f1,-0.7697333556153426,0.7697333556153426,absolute Pearson r,100
+full_fc_weights,combined_r2f4__combined_r3f2,combined_r2f4,combined_r3f2,0.8854564034948558,0.8854564034948558,Pearson r,4950
+pcfc_G,combined_r2f4__combined_r3f2,combined_r2f4,combined_r3f2,0.779089425839269,0.779089425839269,Pearson r,5050
+v_max,combined_r2f4__combined_r3f2,combined_r2f4,combined_r3f2,0.8979047794503233,0.8979047794503233,absolute Pearson r,100
+v_min,combined_r2f4__combined_r3f2,combined_r2f4,combined_r3f2,-0.8727679509302179,0.8727679509302179,absolute Pearson r,100
+fc_edge_loading,combined_r2f4__combined_r3f2,combined_r2f4,combined_r3f2,0.895973721429407,0.895973721429407,Pearson r,4950
+loading_max,combined_r2f4__combined_r3f2,combined_r2f4,combined_r3f2,0.9905946435934673,0.9905946435934673,absolute Pearson r,100
+loading_min,combined_r2f4__combined_r3f2,combined_r2f4,combined_r3f2,-0.9621030119537977,0.9621030119537977,absolute Pearson r,100
+full_fc_weights,combined_r2f4__combined_r3f3,combined_r2f4,combined_r3f3,0.8880567428113547,0.8880567428113547,Pearson r,4950
+pcfc_G,combined_r2f4__combined_r3f3,combined_r2f4,combined_r3f3,0.6414738408793762,0.6414738408793762,Pearson r,5050
+v_max,combined_r2f4__combined_r3f3,combined_r2f4,combined_r3f3,0.8081070118741178,0.8081070118741178,absolute Pearson r,100
+v_min,combined_r2f4__combined_r3f3,combined_r2f4,combined_r3f3,0.7923044998822381,0.7923044998822381,absolute Pearson r,100
+fc_edge_loading,combined_r2f4__combined_r3f3,combined_r2f4,combined_r3f3,0.9488690809512924,0.9488690809512924,Pearson r,4950
+loading_max,combined_r2f4__combined_r3f3,combined_r2f4,combined_r3f3,0.990777798050032,0.990777798050032,absolute Pearson r,100
+loading_min,combined_r2f4__combined_r3f3,combined_r2f4,combined_r3f3,0.9717861284061525,0.9717861284061525,absolute Pearson r,100
+full_fc_weights,combined_r2f4__combined_r3f4,combined_r2f4,combined_r3f4,0.8880855277285946,0.8880855277285946,Pearson r,4950
+pcfc_G,combined_r2f4__combined_r3f4,combined_r2f4,combined_r3f4,0.7790660404579117,0.7790660404579117,Pearson r,5050
+v_max,combined_r2f4__combined_r3f4,combined_r2f4,combined_r3f4,-0.8911412917564404,0.8911412917564404,absolute Pearson r,100
+v_min,combined_r2f4__combined_r3f4,combined_r2f4,combined_r3f4,0.8736201320676356,0.8736201320676356,absolute Pearson r,100
+fc_edge_loading,combined_r2f4__combined_r3f4,combined_r2f4,combined_r3f4,0.9552155336585255,0.9552155336585255,Pearson r,4950
+loading_max,combined_r2f4__combined_r3f4,combined_r2f4,combined_r3f4,-0.9786540859674328,0.9786540859674328,absolute Pearson r,100
+loading_min,combined_r2f4__combined_r3f4,combined_r2f4,combined_r3f4,0.9849738017611152,0.9849738017611152,absolute Pearson r,100
+full_fc_weights,combined_r3f0__combined_r3f1,combined_r3f0,combined_r3f1,0.8609169907489913,0.8609169907489913,Pearson r,4950
+pcfc_G,combined_r3f0__combined_r3f1,combined_r3f0,combined_r3f1,0.4965904652609211,0.4965904652609211,Pearson r,5050
+v_max,combined_r3f0__combined_r3f1,combined_r3f0,combined_r3f1,0.8592007492408088,0.8592007492408088,absolute Pearson r,100
+v_min,combined_r3f0__combined_r3f1,combined_r3f0,combined_r3f1,-0.38528577294540506,0.38528577294540506,absolute Pearson r,100
+fc_edge_loading,combined_r3f0__combined_r3f1,combined_r3f0,combined_r3f1,0.8903704183169747,0.8903704183169747,Pearson r,4950
+loading_max,combined_r3f0__combined_r3f1,combined_r3f0,combined_r3f1,0.9671578354600179,0.9671578354600179,absolute Pearson r,100
+loading_min,combined_r3f0__combined_r3f1,combined_r3f0,combined_r3f1,-0.35779159052655557,0.35779159052655557,absolute Pearson r,100
+full_fc_weights,combined_r3f0__combined_r3f2,combined_r3f0,combined_r3f2,0.8620112606570717,0.8620112606570717,Pearson r,4950
+pcfc_G,combined_r3f0__combined_r3f2,combined_r3f0,combined_r3f2,0.612911699456891,0.612911699456891,Pearson r,5050
+v_max,combined_r3f0__combined_r3f2,combined_r3f0,combined_r3f2,-0.9051286479552281,0.9051286479552281,absolute Pearson r,100
+v_min,combined_r3f0__combined_r3f2,combined_r3f0,combined_r3f2,-0.5925417645393525,0.5925417645393525,absolute Pearson r,100
+fc_edge_loading,combined_r3f0__combined_r3f2,combined_r3f0,combined_r3f2,0.9273233679884633,0.9273233679884633,Pearson r,4950
+loading_max,combined_r3f0__combined_r3f2,combined_r3f0,combined_r3f2,-0.9816703651057852,0.9816703651057852,absolute Pearson r,100
+loading_min,combined_r3f0__combined_r3f2,combined_r3f0,combined_r3f2,-0.857809013067897,0.857809013067897,absolute Pearson r,100
+full_fc_weights,combined_r3f0__combined_r3f3,combined_r3f0,combined_r3f3,0.8544462987466058,0.8544462987466058,Pearson r,4950
+pcfc_G,combined_r3f0__combined_r3f3,combined_r3f0,combined_r3f3,0.6555755486484286,0.6555755486484286,Pearson r,5050
+v_max,combined_r3f0__combined_r3f3,combined_r3f0,combined_r3f3,-0.9533465500323787,0.9533465500323787,absolute Pearson r,100
+v_min,combined_r3f0__combined_r3f3,combined_r3f0,combined_r3f3,0.4975683916462988,0.4975683916462988,absolute Pearson r,100
+fc_edge_loading,combined_r3f0__combined_r3f3,combined_r3f0,combined_r3f3,0.9390435543875407,0.9390435543875407,Pearson r,4950
+loading_max,combined_r3f0__combined_r3f3,combined_r3f0,combined_r3f3,-0.9797749985338778,0.9797749985338778,absolute Pearson r,100
+loading_min,combined_r3f0__combined_r3f3,combined_r3f0,combined_r3f3,0.6166261445373189,0.6166261445373189,absolute Pearson r,100
+full_fc_weights,combined_r3f0__combined_r3f4,combined_r3f0,combined_r3f4,0.8645449704288035,0.8645449704288035,Pearson r,4950
+pcfc_G,combined_r3f0__combined_r3f4,combined_r3f0,combined_r3f4,0.6088523124258832,0.6088523124258832,Pearson r,5050
+v_max,combined_r3f0__combined_r3f4,combined_r3f0,combined_r3f4,0.8870858450161103,0.8870858450161103,absolute Pearson r,100
+v_min,combined_r3f0__combined_r3f4,combined_r3f0,combined_r3f4,0.601856174719225,0.601856174719225,absolute Pearson r,100
+fc_edge_loading,combined_r3f0__combined_r3f4,combined_r3f0,combined_r3f4,0.938801248639383,0.938801248639383,Pearson r,4950
+loading_max,combined_r3f0__combined_r3f4,combined_r3f0,combined_r3f4,0.947146830060074,0.947146830060074,absolute Pearson r,100
+loading_min,combined_r3f0__combined_r3f4,combined_r3f0,combined_r3f4,0.7815103271958028,0.7815103271958028,absolute Pearson r,100
+full_fc_weights,combined_r3f1__combined_r3f2,combined_r3f1,combined_r3f2,0.8620445335519197,0.8620445335519197,Pearson r,4950
+pcfc_G,combined_r3f1__combined_r3f2,combined_r3f1,combined_r3f2,0.4549372486466085,0.4549372486466085,Pearson r,5050
+v_max,combined_r3f1__combined_r3f2,combined_r3f1,combined_r3f2,-0.7430677014124699,0.7430677014124699,absolute Pearson r,100
+v_min,combined_r3f1__combined_r3f2,combined_r3f1,combined_r3f2,0.5443254666944449,0.5443254666944449,absolute Pearson r,100
+fc_edge_loading,combined_r3f1__combined_r3f2,combined_r3f1,combined_r3f2,0.8650996778725019,0.8650996778725019,Pearson r,4950
+loading_max,combined_r3f1__combined_r3f2,combined_r3f1,combined_r3f2,-0.9517495966816487,0.9517495966816487,absolute Pearson r,100
+loading_min,combined_r3f1__combined_r3f2,combined_r3f1,combined_r3f2,0.6953968936611086,0.6953968936611086,absolute Pearson r,100
+full_fc_weights,combined_r3f1__combined_r3f3,combined_r3f1,combined_r3f3,0.8582117170626494,0.8582117170626494,Pearson r,4950
+pcfc_G,combined_r3f1__combined_r3f3,combined_r3f1,combined_r3f3,0.6607050444232128,0.6607050444232128,Pearson r,5050
+v_max,combined_r3f1__combined_r3f3,combined_r3f1,combined_r3f3,-0.8688713438842444,0.8688713438842444,absolute Pearson r,100
+v_min,combined_r3f1__combined_r3f3,combined_r3f1,combined_r3f3,-0.6965346347577949,0.6965346347577949,absolute Pearson r,100
+fc_edge_loading,combined_r3f1__combined_r3f3,combined_r3f1,combined_r3f3,0.9223750431457481,0.9223750431457481,Pearson r,4950
+loading_max,combined_r3f1__combined_r3f3,combined_r3f1,combined_r3f3,-0.976340454793917,0.976340454793917,absolute Pearson r,100
+loading_min,combined_r3f1__combined_r3f3,combined_r3f1,combined_r3f3,-0.8495300456850429,0.8495300456850429,absolute Pearson r,100
+full_fc_weights,combined_r3f1__combined_r3f4,combined_r3f1,combined_r3f4,0.8540826160763059,0.8540826160763059,Pearson r,4950
+pcfc_G,combined_r3f1__combined_r3f4,combined_r3f1,combined_r3f4,0.46207189909478835,0.46207189909478835,Pearson r,5050
+v_max,combined_r3f1__combined_r3f4,combined_r3f1,combined_r3f4,0.7256094735985748,0.7256094735985748,absolute Pearson r,100
+v_min,combined_r3f1__combined_r3f4,combined_r3f1,combined_r3f4,-0.6053369355853859,0.6053369355853859,absolute Pearson r,100
+fc_edge_loading,combined_r3f1__combined_r3f4,combined_r3f1,combined_r3f4,0.9216267093805162,0.9216267093805162,Pearson r,4950
+loading_max,combined_r3f1__combined_r3f4,combined_r3f1,combined_r3f4,0.9493975087893328,0.9493975087893328,absolute Pearson r,100
+loading_min,combined_r3f1__combined_r3f4,combined_r3f1,combined_r3f4,-0.7323361818292303,0.7323361818292303,absolute Pearson r,100
+full_fc_weights,combined_r3f2__combined_r3f3,combined_r3f2,combined_r3f3,0.8539840546298829,0.8539840546298829,Pearson r,4950
+pcfc_G,combined_r3f2__combined_r3f3,combined_r3f2,combined_r3f3,0.764869687023922,0.764869687023922,Pearson r,5050
+v_max,combined_r3f2__combined_r3f3,combined_r3f2,combined_r3f3,0.904293275745917,0.904293275745917,absolute Pearson r,100
+v_min,combined_r3f2__combined_r3f3,combined_r3f2,combined_r3f3,-0.8201056865262898,0.8201056865262898,absolute Pearson r,100
+fc_edge_loading,combined_r3f2__combined_r3f3,combined_r3f2,combined_r3f3,0.9116310285073346,0.9116310285073346,Pearson r,4950
+loading_max,combined_r3f2__combined_r3f3,combined_r3f2,combined_r3f3,0.9856687823592516,0.9856687823592516,absolute Pearson r,100
+loading_min,combined_r3f2__combined_r3f3,combined_r3f2,combined_r3f3,-0.9097706854840863,0.9097706854840863,absolute Pearson r,100
+full_fc_weights,combined_r3f2__combined_r3f4,combined_r3f2,combined_r3f4,0.861760443726909,0.861760443726909,Pearson r,4950
+pcfc_G,combined_r3f2__combined_r3f4,combined_r3f2,combined_r3f4,0.9126465250314597,0.9126465250314597,Pearson r,5050
+v_max,combined_r3f2__combined_r3f4,combined_r3f2,combined_r3f4,-0.9681479234122874,0.9681479234122874,absolute Pearson r,100
+v_min,combined_r3f2__combined_r3f4,combined_r3f2,combined_r3f4,-0.9368228664958291,0.9368228664958291,absolute Pearson r,100
+fc_edge_loading,combined_r3f2__combined_r3f4,combined_r3f2,combined_r3f4,0.8993413826958555,0.8993413826958555,Pearson r,4950
+loading_max,combined_r3f2__combined_r3f4,combined_r3f2,combined_r3f4,-0.9743703893769453,0.9743703893769453,absolute Pearson r,100
+loading_min,combined_r3f2__combined_r3f4,combined_r3f2,combined_r3f4,-0.981051132200616,0.981051132200616,absolute Pearson r,100
+full_fc_weights,combined_r3f3__combined_r3f4,combined_r3f3,combined_r3f4,0.8520857126548166,0.8520857126548166,Pearson r,4950
+pcfc_G,combined_r3f3__combined_r3f4,combined_r3f3,combined_r3f4,0.7859536573180365,0.7859536573180365,Pearson r,5050
+v_max,combined_r3f3__combined_r3f4,combined_r3f3,combined_r3f4,-0.90452466969758,0.90452466969758,absolute Pearson r,100
+v_min,combined_r3f3__combined_r3f4,combined_r3f3,combined_r3f4,0.8448545438223096,0.8448545438223096,absolute Pearson r,100
+fc_edge_loading,combined_r3f3__combined_r3f4,combined_r3f3,combined_r3f4,0.9426549459169973,0.9426549459169973,Pearson r,4950
+loading_max,combined_r3f3__combined_r3f4,combined_r3f3,combined_r3f4,-0.9815640476965884,0.9815640476965884,absolute Pearson r,100
+loading_min,combined_r3f3__combined_r3f4,combined_r3f3,combined_r3f4,0.9545816368165773,0.9545816368165773,absolute Pearson r,100

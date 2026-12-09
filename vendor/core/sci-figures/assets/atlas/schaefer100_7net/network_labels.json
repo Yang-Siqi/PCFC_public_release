@@ -1,0 +1,29 @@
+{
+  "order": [
+    "Vis",
+    "SomMot",
+    "DorsAttn",
+    "SalVentAttn",
+    "Limbic",
+    "Cont",
+    "Default"
+  ],
+  "short": {
+    "Vis": "Visual",
+    "SomMot": "Somatomotor",
+    "DorsAttn": "Dorsal attn.",
+    "SalVentAttn": "Salience/VA",
+    "Limbic": "Limbic",
+    "Cont": "Control",
+    "Default": "Default"
+  },
+  "abbrev": {
+    "Vis": "VIS",
+    "SomMot": "SMN",
+    "DorsAttn": "DAN",
+    "SalVentAttn": "VAN",
+    "Limbic": "LIM",
+    "Cont": "FPN",
+    "Default": "DMN"
+  }
+}

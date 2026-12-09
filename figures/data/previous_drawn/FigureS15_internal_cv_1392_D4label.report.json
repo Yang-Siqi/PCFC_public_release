@@ -1,0 +1,176 @@
+{
+  "points": [
+    {
+      "model": "meanFC",
+      "label": "Mean FC",
+      "n_features": 1,
+      "auc": 0.6596009083645233,
+      "ci_low": 0.637951869296438,
+      "ci_high": 0.6813602338197569,
+      "printed": "0.660",
+      "printed_ci": "0.638 to 0.681",
+      "marker": "o",
+      "colour": "#1A1A1A",
+      "filled": false
+    },
+    {
+      "model": "ROI_meanFC",
+      "label": "ROI mean FC",
+      "n_features": 100,
+      "auc": 0.6896147861558518,
+      "ci_low": 0.6655493818074771,
+      "ci_high": 0.711381891585012,
+      "printed": "0.690",
+      "printed_ci": "0.666 to 0.711",
+      "marker": "o",
+      "colour": "#1A1A1A",
+      "filled": false
+    },
+    {
+      "model": "ROI_variance",
+      "label": "Relative ROI variance",
+      "n_features": 100,
+      "auc": 0.7057929265318138,
+      "ci_low": 0.6818442217923377,
+      "ci_high": 0.7289216851002985,
+      "printed": "0.706",
+      "printed_ci": "0.682 to 0.729",
+      "marker": "o",
+      "colour": "#1A1A1A",
+      "filled": false
+    },
+    {
+      "model": "fullFC",
+      "label": "Edgewise FC",
+      "n_features": 4950,
+      "auc": 0.7459102569494092,
+      "ci_low": 0.7230229404096051,
+      "ci_high": 0.7669070398250557,
+      "printed": "0.746",
+      "printed_ci": "0.723 to 0.767",
+      "marker": "D",
+      "colour": "#000000",
+      "filled": true
+    },
+    {
+      "model": "PCFC_L2",
+      "label": "PCFC",
+      "n_features": 2,
+      "auc": 0.7485133941713277,
+      "ci_low": 0.7257576012447958,
+      "ci_high": 0.7722013120820892,
+      "printed": "0.749",
+      "printed_ci": "0.726 to 0.772",
+      "marker": "o",
+      "colour": "#BD4DA3",
+      "filled": true
+    },
+    {
+      "model": "vmax_only",
+      "label": "$v_{\\mathrm{max}}$ only",
+      "n_features": 1,
+      "auc": 0.7161571134194037,
+      "ci_low": 0.6910468795996468,
+      "ci_high": 0.7401784137263973,
+      "printed": "0.716",
+      "printed_ci": "0.691 to 0.740",
+      "marker": "^",
+      "colour": "#BD4DA3",
+      "filled": true
+    },
+    {
+      "model": "vmin_only",
+      "label": "$v_{\\mathrm{min}}$ only",
+      "n_features": 1,
+      "auc": 0.6877959544135582,
+      "ci_low": 0.6629384646116321,
+      "ci_high": 0.712554722654443,
+      "printed": "0.688",
+      "printed_ci": "0.663 to 0.713",
+      "marker": "^",
+      "colour": "#BD4DA3",
+      "filled": false
+    }
+  ],
+  "covariates": {
+    "auc": 0.658635771058497,
+    "ci_low": 0.6364409247655495,
+    "ci_high": 0.6804588607594937,
+    "printed": "0.659"
+  },
+  "controls_not_drawn": {
+    "hemisphere": {
+      "label": "Hemisphere q_h",
+      "n_features": 1,
+      "auc": 0.6671516884646116,
+      "ci_low": 0.645552010177047,
+      "ci_high": 0.6896528449472223,
+      "printed": "0.667"
+    },
+    "global_hemi2": {
+      "label": "Global + q_h",
+      "n_features": 2,
+      "auc": 0.6658332982884058,
+      "ci_low": 0.6441948778333824,
+      "ci_high": 0.6880619979814122,
+      "printed": "0.666"
+    },
+    "template_PC2": {
+      "label": "Template-PC2",
+      "n_features": 2,
+      "auc": 0.6623428234997266,
+      "ci_low": 0.6403288090331806,
+      "ci_high": 0.6838928781698137,
+      "printed": "0.662"
+    },
+    "edge_PC2": {
+      "label": "Edge-PC2",
+      "n_features": 2,
+      "auc": 0.6640207746330796,
+      "ci_low": 0.6414235775263888,
+      "ci_high": 0.6860328966735355,
+      "printed": "0.664"
+    }
+  },
+  "block": "Internal CV",
+  "n": 1392,
+  "n_ASD": 602,
+  "n_TD": 790,
+  "xlim": [
+    0.45,
+    0.84
+  ],
+  "row_pitch_mm": 5.0,
+  "axis_box_mm": [
+    31.0,
+    3.0,
+    80.0,
+    35.5
+  ],
+  "canvas_mm": [
+    120.0,
+    52.0
+  ],
+  "key_y_mm": 48.1,
+  "layout_check": {
+    "offcanvas": [],
+    "overlaps": [],
+    "min_font_pt": 6.0,
+    "below_floor": [],
+    "ok": true
+  },
+  "outputs": [
+    "<authors' release folder>\\fig1_information_audit\\figures\\FigureS15_internal_cv_1392_D4label.png",
+    "<authors' release folder>\\fig1_information_audit\\figures\\FigureS15_internal_cv_1392_D4label.pdf",
+    "<authors' release folder>\\fig1_information_audit\\figures\\FigureS15_internal_cv_1392_D4label.svg"
+  ],
+  "sources": [
+    "data/auc_v2_three_blocks.csv (block Internal CV, primary_in_figure, score covariate_plus)"
+  ],
+  "colours": {
+    "PCFC": "#BD4DA3",
+    "Full_FC": "#000000",
+    "palette": "<authors' release folder>\\common\\palette.py"
+  },
+  "style": "house"
+}

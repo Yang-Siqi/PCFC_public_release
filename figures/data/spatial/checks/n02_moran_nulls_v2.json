@@ -1,0 +1,20 @@
+{
+  "brainspace": "0.1.22",
+  "distances": "<authors' project folder>\\gene_hetero_stiff_converge\\hcp_allen_brain_adult\\data\\derived\\schaefer100_moran_distances.npz",
+  "distances_sha256": "1fc6e2a7ae26b8612d6eb3b51227fcb9740ebaee300ec1e94f89e1a31a6045af",
+  "moran": {
+    "mode": "independent",
+    "n_rep": 100000,
+    "master_seed": 20260901,
+    "seed_left": 4238863871,
+    "seed_right": 813519892,
+    "seed_rule": "numpy SeedSequence(master).spawn(2): child 0 -> left, child 1 -> right; seed = child.generate_state(1)[0]",
+    "package": "brainspace 0.1.22 MoranRandomization(procedure='singleton', joint=True, tol=1e-6)",
+    "weights": "1 / fsaverage-10k geodesic parcel distance, diagonal 1 before inversion, per hemisphere",
+    "distances": "<authors' project folder>\\gene_hetero_stiff_converge\\hcp_allen_brain_adult\\data\\derived\\schaefer100_moran_distances.npz"
+  },
+  "n_tests_compared": 80,
+  "max_abs_diff_null_r_vs_stage1": 1.942890293094024e-16,
+  "reproduces_stage1": true,
+  "output": "<scratch folder>"
+}

@@ -1,0 +1,5 @@
+block,sample,atlas,model,n,n_ASD,AUC,ci_low,ci_high,bootstrap,source
+Leave-site-out,1348,Schaefer-200,covariates,1348,581,0.6109302174239891,0.5824305416862083,0.6382279350218905,"2000 site x Dx stratified participant resamples, seed 20261027 (f1_common.boot_indices)",unit files data/private/units/loso_*.npz
+Leave-site-out,1348,Schaefer-200,fullFC,1348,581,0.7037836576329531,0.6773148844212761,0.7302133847365622,"2000 site x Dx stratified participant resamples, seed 20261027 (f1_common.boot_indices)",unit files data/private/units/loso_*.npz
+Leave-site-out,1348,Schaefer-200,PCFC_L2,1348,581,0.7159979085647863,0.6895518561487521,0.7430408166471062,"2000 site x Dx stratified participant resamples, seed 20261027 (f1_common.boot_indices)",unit files data/private/units/loso_*.npz
+Leave-site-out,1348,Schaefer-200,PCFC_L2_c100,1348,581,0.7250727626467875,0.6989211268617027,0.7518401039434325,"2000 site x Dx stratified participant resamples, seed 20261027 (f1_common.boot_indices)",unit files data/private/units/loso_*.npz
